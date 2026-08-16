@@ -1,0 +1,127 @@
+{
+  "fixture": "demo-rod",
+  "privacy": "demo-fiction",
+  "core_order": ["birth", "baptism", "marriage", "death", "burial"],
+  "types": [
+    {
+      "id": "birth",
+      "label_ru": "Рождение",
+      "group": "core",
+      "gedcom_tag": "BIRT",
+      "gedcom_even_type": null,
+      "notes": "Витальная точка входа в книгу: дата и место рождения персоны рода Петровых."
+    },
+    {
+      "id": "baptism",
+      "label_ru": "Крещение",
+      "group": "core",
+      "gedcom_tag": "BAPM",
+      "gedcom_even_type": null,
+      "notes": "Церковный обряд младенчества; в GEDCOM синоним christening не плодим отдельным id, а считаем тем же крещением."
+    },
+    {
+      "id": "marriage",
+      "label_ru": "Брак",
+      "group": "core",
+      "gedcom_tag": "MARR",
+      "gedcom_even_type": null,
+      "notes": "Свадьба или венчание семьи: якорь супружеской линии в росписи Петровых."
+    },
+    {
+      "id": "death",
+      "label_ru": "Смерть",
+      "group": "core",
+      "gedcom_tag": "DEAT",
+      "gedcom_even_type": null,
+      "notes": "Закрытие жизненного круга: дата и место смерти, если они известны книге."
+    },
+    {
+      "id": "burial",
+      "label_ru": "Погребение",
+      "group": "core",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "notes": "Отдельно от смерти, когда есть кладбище, отпевание или запись о похоронах."
+    },
+    {
+      "id": "occupation",
+      "label_ru": "Занятие",
+      "group": "life",
+      "gedcom_tag": "OCCU",
+      "gedcom_even_type": null,
+      "notes": "Ремесло, должность или служба, которыми человек кормил семью в губернии или городе."
+    },
+    {
+      "id": "residence",
+      "label_ru": "Проживание",
+      "group": "life",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "notes": "Где жили длительно — двор, село, город — без обязательного факта переезда."
+    },
+    {
+      "id": "confirmation",
+      "label_ru": "Конфирмация",
+      "group": "life",
+      "gedcom_tag": "CONF",
+      "gedcom_even_type": null,
+      "notes": "Поздний церковный обряд (GEDCOM CONF); у православных Петровых миропомазание чаще совпадает с крещением и отдельной строкой не дублируется."
+    },
+    {
+      "id": "education",
+      "label_ru": "Образование",
+      "group": "life",
+      "gedcom_tag": "EDUC",
+      "gedcom_even_type": null,
+      "notes": "Учёба: церковно-приходская школа, гимназия, училище или институт, если это важно сюжету жизни."
+    },
+    {
+      "id": "census",
+      "label_ru": "Перепись",
+      "group": "life",
+      "gedcom_tag": "CENS",
+      "gedcom_even_type": null,
+      "notes": "Фиксация состава двора в ревизии, метрике или советской переписи — снимок семьи на дату."
+    },
+    {
+      "id": "relocation",
+      "label_ru": "Переезд",
+      "group": "life",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "relocation",
+      "notes": "Смена места жительства (село ↔ город, губерния, эвакуация), когда важен сам факт переезда, а не только адрес."
+    },
+    {
+      "id": "military",
+      "label_ru": "Армия",
+      "group": "life",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "military",
+      "notes": "Призыв, служба или увольнение в запас — мирный военный след, не обязательно боевой."
+    },
+    {
+      "id": "war",
+      "label_ru": "Война",
+      "group": "life",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "war",
+      "notes": "Участие в войне, тыл, ранение или пропажа без вести — отдельный тип от обычной армейской службы."
+    },
+    {
+      "id": "arrest",
+      "label_ru": "Арест",
+      "group": "life",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "arrest",
+      "notes": "Задержание, ссылка или заключение как вымышленный сюжет демо-книги, не из чужих реальных биографий."
+    },
+    {
+      "id": "divorce",
+      "label_ru": "Развод",
+      "group": "life",
+      "gedcom_tag": "DIV",
+      "gedcom_even_type": null,
+      "notes": "Расторжение брака, когда семья в книге расходится и это нужно показать на ленте."
+    }
+  ]
+}

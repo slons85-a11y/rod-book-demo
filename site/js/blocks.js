@@ -66,6 +66,7 @@
     return s.replace(/\b(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)\b/gi, (m) => MONTHS_RU[m.toUpperCase()] || m);
   }
 
+  // Подписи демо: fixtures/demo-rod/vault/events/types.json (не fetch в runtime).
   const EVENT_TYPES_RU = {
     birth: "Рождение",
     death: "Смерть",
@@ -77,6 +78,13 @@
     event: "Событие",
     occupation: "Занятие",
     residence: "Проживание",
+    confirmation: "Конфирмация",
+    education: "Образование",
+    census: "Перепись",
+    relocation: "Переезд",
+    military: "Армия",
+    war: "Война",
+    arrest: "Арест",
     person_event: "Событие персоны",
     family_event: "Событие семьи",
   };
@@ -715,23 +723,26 @@
     timeline(core, order, opts) {
       opts = opts || {};
       const line = opts.line || "all";
-      const type = opts.type || "all";
+      let typesSel = Array.isArray(opts.types) ? opts.types.filter(Boolean) : [];
+      if (!Array.isArray(opts.types) && opts.type && opts.type !== "all") {
+        typesSel = [opts.type];
+      }
+      const dir = opts.dir === "desc" ? "desc" : "asc";
       const rootId = (order && order.root_person_id) || (core.meta && core.meta.root_person_id);
       const filtered = window.BookTimeline
-        ? window.BookTimeline.filterEvents(core, { rootId: rootId, line: line, type: type })
+        ? window.BookTimeline.filterEvents(core, { rootId: rootId, line: line, types: typesSel, dir: dir })
         : { events: eventsArray(core).filter((e) => e.date), types: [], rootMissing: false };
-      const types = (filtered.types || []).slice().sort((a, b) =>
-        formatEventType(a).localeCompare(formatEventType(b), "ru")
-      );
-      const typeOpts = [`<option value="all" ${type === "all" ? "selected" : ""}>Все типы</option>`]
-        .concat(
-          types.map(
-            (t) =>
-              `<option value="${escapeHtml(t)}" ${t === type ? "selected" : ""}>${escapeHtml(
-                formatEventType(t) || t
-              )}</option>`
-          )
-        )
+      const typeIds = window.BookTimeline && window.BookTimeline.orderedTypes
+        ? window.BookTimeline.orderedTypes(filtered.types || [], formatEventType)
+        : (filtered.types || []).slice();
+      const allOn = typesSel.length === 0;
+      const typeBoxes = typeIds
+        .map((t) => {
+          const checked = !allOn && typesSel.indexOf(t) !== -1;
+          return `<label class="timeline-types__opt"><input type="checkbox" name="timeline-type" value="${escapeHtml(
+            t
+          )}" ${checked ? "checked" : ""}>${escapeHtml(formatEventType(t) || t)}</label>`;
+        })
         .join("");
       const toolbar = `<div class="toolbar toolbar-filters">
           <label>Охват
@@ -741,10 +752,22 @@
               <option value="side" ${line === "side" ? "selected" : ""}>Боковые</option>
             </select>
           </label>
-          <label>Тип
-            <select id="timeline-type">${typeOpts}</select>
+          <label>Направление
+            <select id="timeline-dir">
+              <option value="asc" ${dir === "asc" ? "selected" : ""}>Сначала старые</option>
+              <option value="desc" ${dir === "desc" ? "selected" : ""}>Сначала новые</option>
+            </select>
           </label>
         </div>
+        <fieldset class="timeline-types">
+          <legend>Тип</legend>
+          <div class="timeline-types__list">
+            <label class="timeline-types__opt"><input type="checkbox" id="timeline-type-all" ${
+              allOn ? "checked" : ""
+            }>Все типы</label>
+            ${typeBoxes}
+          </div>
+        </fieldset>
         <p class="muted">Прямая линия — корень, предки и потомки</p>`;
       const items = filtered.events || [];
       let body;
@@ -756,22 +779,35 @@
           ? `<p class="empty">Нет событий по выбранным фильтрам</p>`
           : `<p class="empty">Нет датированных событий.</p>`;
       } else {
-        const rows = items
-          .map((e) => {
-            const who = e.person_id
-              ? personLink(core.people[e.person_id])
-              : e.family_id
-                ? `<a href="#/family/${e.family_id}">Семья ${escapeHtml(e.family_id)}</a>`
-                : "";
-            return `<div class="timeline-item">
-            <div><strong>${escapeHtml(formatDate(e.date))}</strong></div>
-            <div>${escapeHtml(formatEventType(e.type))} · ${who}
-              ${e.place ? `<div class="muted">${escapeHtml(e.place)}</div>` : ""}
-            </div>
-          </div>`;
+        const parseParts = window.BookTimeline && window.BookTimeline.parseDateParts;
+        const groups = [];
+        items.forEach((e) => {
+          const parts = parseParts ? parseParts(e.date) : null;
+          const y = parts ? String(parts.y) : "";
+          const last = groups[groups.length - 1];
+          if (last && last.y === y) last.items.push(e);
+          else groups.push({ y: y, items: [e] });
+        });
+        const sections = groups
+          .map((g) => {
+            const lis = g.items
+              .map((e) => {
+                const who = e.person_id
+                  ? personLink(core.people[e.person_id])
+                  : e.family_id
+                    ? `<a href="#/family/${e.family_id}">Семья ${escapeHtml(e.family_id)}</a>`
+                    : "";
+                return `<li class="tl-event">${escapeHtml(formatEventType(e.type))} · ${who}
+                  ${e.place ? `<div class="muted">${escapeHtml(e.place)}</div>` : ""}</li>`;
+              })
+              .join("");
+            return `<section class="tl-year">
+              <h3 class="tl-year__mark">${escapeHtml(g.y || "без даты")}</h3>
+              <ol class="tl-year__list">${lis}</ol>
+            </section>`;
           })
           .join("");
-        body = `<p class="muted">${items.length} событий</p>${rows}`;
+        body = `<p class="muted">${items.length} событий</p><div class="tl-flow">${sections}</div>`;
       }
       return `<div class="panel"><h2>Лента времени</h2>${toolbar}${body}</div>`;
     },
@@ -902,9 +938,12 @@
       if (!items.length) {
         return `<div class="panel"><h2>События</h2><p class="empty">Нет событий в срезе.</p></div>`;
       }
-      const rows = items
-        .slice()
-        .sort(compareEvents)
+      const dir = params && params.dir === "desc" ? "desc" : "asc";
+      const sorted =
+        window.BookTimeline && window.BookTimeline.sortEvents
+          ? window.BookTimeline.sortEvents(items, dir)
+          : items.slice().sort(compareEvents);
+      const rows = sorted
         .map((e) => {
           const who = e.person_id
             ? personLink(core.people[e.person_id])
@@ -920,6 +959,14 @@
         })
         .join("");
       return `<div class="panel"><h2>События</h2>
+        <div class="toolbar toolbar-filters">
+          <label>Направление
+            <select id="events-dir">
+              <option value="asc" ${dir === "asc" ? "selected" : ""}>Сначала старые</option>
+              <option value="desc" ${dir === "desc" ? "selected" : ""}>Сначала новые</option>
+            </select>
+          </label>
+        </div>
         <p class="muted">${items.length} событий</p>
         <ul class="list">${rows}</ul></div>`;
     },
@@ -932,6 +979,13 @@
       const st = snap.stats || {};
       const n = st.placesOnMap || 0;
       const m = st.placesTotal || 0;
+      if (!m) {
+        return `<div class="panel"><h2>Карта</h2><p class="empty">В этой книге нет мест.</p></div>`;
+      }
+      const legend =
+        st.pinCount > 0
+          ? `<p class="muted map-legend">Крупнее точка — больше родившихся. Пунктирный кружок — губерния или уезд.</p>`
+          : "";
       const tail = snap.unmatched || [];
       const tailHtml = tail.length
         ? `<div class="map-tail"><h3>Не на карте (${tail.length})</h3>
@@ -949,9 +1003,170 @@
         <h2>Карта</h2>
         <p class="muted">Схема по местам книги, не точная география.</p>
         <p class="muted">На карте ${n} из ${m} мест</p>
+        ${legend}
         <div id="map-viz" class="map-viz-shell"></div>
         ${tailHtml}
       </div>`;
+    },
+
+    records(core, order) {
+      if (!window.BookRecords || typeof window.BookRecords.compute !== "function") {
+        return `<div class="panel"><h2>Семейные рекорды</h2><p class="empty">Модуль рекордов не загружен.</p></div>`;
+      }
+      const snap = window.BookRecords.compute(core);
+      const extra = snap.extra || {};
+      const people = core.people || {};
+
+      function personCell(id) {
+        const p = id && people[id];
+        return p ? personLink(p) : '<span class="muted">—</span>';
+      }
+      function familyLabel(husbId, wifeId, familyId) {
+        const names = [husbId && people[husbId] && people[husbId].name, wifeId && people[wifeId] && people[wifeId].name]
+          .filter(Boolean)
+          .join(" + ");
+        const text = escapeHtml(names || familyId);
+        return `<a href="#/family/${encodeURIComponent(familyId)}">${text}</a>`;
+      }
+      function extraNote(n) {
+        return n ? `<p class="muted">ещё ${n} с тем же результатом</p>` : "";
+      }
+
+      const life = snap.longest_life || [];
+      const kids = snap.most_children || [];
+      const marr = snap.longest_marriage || [];
+      const old = snap.oldest_at_marriage;
+
+      let sections = "";
+      if (life.length) {
+        const rows = life
+          .map((r) => {
+            const years = r.birthYear && r.deathYear ? `${escapeHtml(r.birthYear)} — ${escapeHtml(r.deathYear)}` : "";
+            return `<li><span>${personCell(r.personId)}</span>
+              <span class="muted">${r.age} лет${years ? " · " + years : ""}</span></li>`;
+          })
+          .join("");
+        sections += `<div class="stats-section"><h3>Дольше всех жили</h3>
+          <ul class="list">${rows}</ul>${extraNote(extra.longest_life)}</div>`;
+      }
+      if (kids.length) {
+        const rows = kids
+          .map(
+            (r) =>
+              `<li><span>${familyLabel(r.husbId, r.wifeId, r.familyId)}</span>
+              <span class="muted">${r.childCount} дет.</span></li>`
+          )
+          .join("");
+        sections += `<div class="stats-section"><h3>Самая многодетная семья</h3>
+          <ul class="list">${rows}</ul>${extraNote(extra.most_children)}</div>`;
+      }
+      if (marr.length) {
+        const rows = marr
+          .map((r) => {
+            const span = r.marrYear && r.endYear ? `${escapeHtml(r.marrYear)} — ${escapeHtml(r.endYear)}` : "";
+            return `<li><span>${familyLabel(r.husbId, r.wifeId, r.familyId)}</span>
+              <span class="muted">${r.years} лет${span ? " · " + span : ""}</span></li>`;
+          })
+          .join("");
+        sections += `<div class="stats-section"><h3>Самый долгий брак</h3>
+          <ul class="list">${rows}</ul>${extraNote(extra.longest_marriage)}</div>`;
+      }
+      if (old && (old.husb || old.wife)) {
+        let inner = "";
+        if (old.husb && old.husb.length) {
+          inner += `<p class="muted">Жених</p><ul class="list">${old.husb
+            .map(
+              (r) =>
+                `<li><span>${personCell(r.personId)}</span><span class="muted">${r.age} лет</span></li>`
+            )
+            .join("")}</ul>${extraNote(old.husbExtra)}`;
+        }
+        if (old.wife && old.wife.length) {
+          inner += `<p class="muted">Невеста</p><ul class="list">${old.wife
+            .map(
+              (r) =>
+                `<li><span>${personCell(r.personId)}</span><span class="muted">${r.age} лет</span></li>`
+            )
+            .join("")}</ul>${extraNote(old.wifeExtra)}`;
+        }
+        sections += `<div class="stats-section"><h3>Старшие в браке</h3>${inner}</div>`;
+      }
+
+      const statsLink = hasBlock(order, "stats")
+        ? `<p><a href="#/stats">← Статистика</a></p>`
+        : "";
+      const body = sections
+        ? sections
+        : `<p class="empty">Недостаточно полных дат, чтобы назвать рекорды.</p>`;
+      return `<div class="panel">
+        <h2>Семейные рекорды</h2>
+        <p class="muted">По этому срезу книги. Нет даты смерти не значит, что человек жив. Не архивные дела.</p>
+        ${body}
+        ${statsLink}
+      </div>`;
+    },
+
+    churches(core, order, params) {
+      if (!window.BookChurches || typeof window.BookChurches.list !== "function") {
+        return `<div class="panel"><h2>Церкви</h2><p class="empty">Модуль церквей не загружен.</p></div>`;
+      }
+      const snap = window.BookChurches.list(core);
+      const temples = snap.temples || [];
+      const mapNote = hasBlock(order, "map")
+        ? "Приходы по местам и обрядам книги. На карте храм не отдельная точка — см. населённый пункт."
+        : "Приходы по местам и обрядам книги.";
+
+      function templeHref(t) {
+        const id = t.placeId || t.key;
+        return `#/churches/${encodeURIComponent(id)}`;
+      }
+
+      if (params && params.id) {
+        const raw = params.id;
+        const temple = temples.find(
+          (t) => t.placeId === raw || t.key === raw || t.placeId === decodeURIComponent(raw) || t.key === decodeURIComponent(raw)
+        );
+        if (!temple) {
+          return `<div class="panel"><h2>Церковь</h2><p class="empty">Не найдена.</p>
+            <p><a href="#/churches">← Все церкви</a></p></div>`;
+        }
+        const rites = (temple.rites || [])
+          .map((r) => {
+            const who = r.personId && core.people[r.personId]
+              ? personLink(core.people[r.personId])
+              : '<span class="muted">—</span>';
+            return `<li><span>${escapeHtml(formatEventType(r.type))} · ${who}</span>
+              <span class="muted">${escapeHtml(formatDate(r.date) || "—")}</span></li>`;
+          })
+          .join("");
+        const placeLink =
+          hasBlock(order, "places") && temple.placeId
+            ? `<p><a href="#/place/${encodeURIComponent(temple.placeId)}">Карточка места</a></p>`
+            : "";
+        return `<div class="panel">
+          <h2>${escapeHtml(temple.name)}</h2>
+          <p class="muted">${temple.riteCount} обрядов</p>
+          <ul class="list">${rites || '<li class="empty">—</li>'}</ul>
+          ${placeLink}
+          <p><a href="#/churches">← Все церкви</a></p>
+        </div>`;
+      }
+
+      if (!temples.length) {
+        return `<div class="panel"><h2>Церкви</h2>
+          <p class="muted">${escapeHtml(mapNote)}</p>
+          <p class="empty">В срезе нет церквей и обрядов при храме.</p></div>`;
+      }
+      const rows = temples
+        .map(
+          (t) =>
+            `<li><a href="${templeHref(t)}">${escapeHtml(t.name)}</a>
+            <span class="muted">${t.riteCount} обрядов</span></li>`
+        )
+        .join("");
+      return `<div class="panel"><h2>Церкви</h2>
+        <p class="muted">${escapeHtml(mapNote)}</p>
+        <ul class="list">${rows}</ul></div>`;
     },
   };
 

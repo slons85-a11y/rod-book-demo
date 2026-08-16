@@ -5,100 +5,144 @@ window.CORE_DATA = {
     "root_person_id": "I53",
     "person_count": 100,
     "family_count": 40,
-    "event_count": 254,
+    "event_count": 366,
     "place_count": 13,
     "source": "local:tools/generate_demo_rod_gedcom.py",
     "subset": true,
     "max_people": 100
   },
   "people": {
-    "I54": {
-      "id": "I54",
-      "name": "Мария Петровна Петрова",
-      "given": "Мария Петровна",
+    "I30": {
+      "id": "I30",
+      "name": "Прасковья Николаевна Петрова",
+      "given": "Прасковья Николаевна",
       "surname": "Петрова",
       "sex": "F",
-      "birth_date": "11 AUG 1937",
-      "birth_place": "Самара, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
+      "birth_date": "2 FEB 1910",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "4 AUG 2000",
+      "death_place": "с. Красный Яр, Самарская губ.",
       "famc": [
-        "F9"
+        "F6"
       ],
-      "fams": [
-        "F24"
-      ],
+      "fams": [],
       "events": [
         {
           "type": "birth",
-          "date": "11 AUG 1937",
-          "place": "Самара, Самарская губ.",
+          "date": "2 FEB 1910",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "baptism",
+          "date": "20 MAY 1910",
+          "place": "Вознесенский собор, Самара",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "4 AUG 2000",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "confirmation",
+          "date": "20 MAR 1925",
+          "place": "Вознесенский собор, Самара",
           "value": ""
         }
       ],
-      "maiden_surname": "Петрова"
+      "maiden_surname": "Соколова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Прасковья Николаевна Петрова почти век прожила в Красном Яре: февраль 1910 — август 2000. Сестра Павла и Ивана Николаевичей. Супруга в записи нет, занятия нет — жизнь в семье, в родном селе."
+        ]
+      }
     },
-    "I50": {
-      "id": "I50",
-      "name": "Ульяна Фёдоровна Иванова",
-      "given": "Ульяна Фёдоровна",
+    "I2": {
+      "id": "I2",
+      "name": "Прасковья Васильевна Иванова",
+      "given": "Прасковья Васильевна",
       "surname": "Иванова",
       "sex": "F",
-      "birth_date": "24 SEP 1911",
-      "birth_place": "Казань, Казанская губ.",
-      "death_date": "9 FEB 1990",
-      "death_place": "Казань, Казанская губ.",
+      "birth_date": "15 AUG 1825",
+      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "death_date": "19 DEC 1898",
+      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
       "famc": [],
       "fams": [
-        "F20"
+        "F1"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "24 SEP 1911",
-          "place": "Казань, Казанская губ.",
+          "date": "15 AUG 1825",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
           "value": ""
         },
         {
           "type": "death",
-          "date": "9 FEB 1990",
-          "place": "Казань, Казанская губ.",
+          "date": "19 DEC 1898",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "21 DEC 1898",
+          "place": "церковь Рождества Христова, с. Рождествено",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "3 MAY 1860",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "census",
+          "date": "28 JAN 1897",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
           "value": ""
         }
       ],
-      "maiden_surname": "Иванова"
+      "maiden_surname": "Иванова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Прасковья Васильевна Иванова, жена Тихона Егоровича Петрова, родилась в августе 1825 года в селе Рождествено. Дочери — Прасковья и Елена Тихоновны. Умерла в декабре 1898 года в том же селе, пережив мужа на семь лет. Хозяйство вела в семье, без отдельной должности."
+        ]
+      }
     },
-    "I34": {
-      "id": "I34",
-      "name": "Егор Тимофеевич Петров",
-      "given": "Егор Тимофеевич",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "27 NOV 1906",
-      "birth_place": "Самара, Самарская губ.",
-      "death_date": "1 OCT 1985",
-      "death_place": "Самара, Самарская губ.",
-      "famc": [
-        "F7"
-      ],
+    "I98": {
+      "id": "I98",
+      "name": "Ольга Романовна Морозова",
+      "given": "Ольга Романовна",
+      "surname": "Морозова",
+      "sex": "F",
+      "birth_date": "11 APR 1946",
+      "birth_place": "Бугуруслан, Самарская губ.",
+      "death_date": "1 OCT 1988",
+      "death_place": "Бугуруслан, Самарская губ.",
+      "famc": [],
       "fams": [
-        "F14"
+        "F40"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "27 NOV 1906",
-          "place": "Самара, Самарская губ.",
+          "date": "11 APR 1946",
+          "place": "Бугуруслан, Самарская губ.",
           "value": ""
         },
         {
           "type": "death",
-          "date": "1 OCT 1985",
-          "place": "Самара, Самарская губ.",
+          "date": "1 OCT 1988",
+          "place": "Бугуруслан, Самарская губ.",
           "value": ""
         }
       ],
-      "maiden_surname": ""
+      "maiden_surname": "Морозова"
     },
     "I86": {
       "id": "I86",
@@ -142,529 +186,31 @@ window.CORE_DATA = {
       ],
       "maiden_surname": ""
     },
-    "I21": {
-      "id": "I21",
-      "name": "Иван Григорьевич Петров",
-      "given": "Иван Григорьевич",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "20 OCT 1917",
-      "birth_place": "Казань, Казанская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F4"
-      ],
-      "fams": [],
-      "events": [
-        {
-          "type": "birth",
-          "date": "20 OCT 1917",
-          "place": "Казань, Казанская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I32": {
-      "id": "I32",
-      "name": "Ирина Алексеевна Смирнова",
-      "given": "Ирина Алексеевна",
-      "surname": "Смирнова",
-      "sex": "F",
-      "birth_date": "16 SEP 1909",
-      "birth_place": "Сызрань, Симбирская губ.",
-      "death_date": "2 OCT 1981",
-      "death_place": "Сызрань, Симбирская губ.",
-      "famc": [],
-      "fams": [
-        "F12"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "16 SEP 1909",
-          "place": "Сызрань, Симбирская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "2 OCT 1981",
-          "place": "Сызрань, Симбирская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Смирнова"
-    },
-    "I82": {
-      "id": "I82",
-      "name": "Варвара Егоровна Петрова",
-      "given": "Варвара Егоровна",
+    "I100": {
+      "id": "I100",
+      "name": "Надежда Николаевна Петрова",
+      "given": "Надежда Николаевна",
       "surname": "Петрова",
       "sex": "F",
-      "birth_date": "3 AUG 1938",
-      "birth_place": "Санкт-Петербург",
-      "death_date": "12 SEP 1998",
-      "death_place": "Санкт-Петербург",
-      "famc": [
-        "F14"
-      ],
-      "fams": [
-        "F35"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "3 AUG 1938",
-          "place": "Санкт-Петербург",
-          "value": ""
-        },
-        {
-          "type": "baptism",
-          "date": "28 APR 1938",
-          "place": "церковь Николая Чудотворца, Сызрань",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "12 SEP 1998",
-          "place": "Санкт-Петербург",
-          "value": ""
-        },
-        {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "учитель"
-        }
-      ],
-      "maiden_surname": "Петрова"
-    },
-    "I3": {
-      "id": "I3",
-      "name": "Прасковья Тихоновна Петрова",
-      "given": "Прасковья Тихоновна",
-      "surname": "Петрова",
-      "sex": "F",
-      "birth_date": "27 APR 1850",
-      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
-      "death_date": "15 MAY 1883",
-      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
-      "famc": [
-        "F1"
-      ],
-      "fams": [
-        "F2"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "27 APR 1850",
-          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "15 MAY 1883",
-          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Петрова"
-    },
-    "I90": {
-      "id": "I90",
-      "name": "Наталья Михайловна Попова",
-      "given": "Наталья Михайловна",
-      "surname": "Попова",
-      "sex": "F",
-      "birth_date": "24 DEC 1946",
-      "birth_place": "Москва",
-      "death_date": "20 AUG 2007",
-      "death_place": "Москва",
-      "famc": [
-        "F15"
-      ],
-      "fams": [],
-      "events": [
-        {
-          "type": "birth",
-          "date": "24 DEC 1946",
-          "place": "Москва",
-          "value": ""
-        },
-        {
-          "type": "baptism",
-          "date": "21 JUL 1946",
-          "place": "церковь Рождества Христова, с. Рождествено",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "20 AUG 2007",
-          "place": "Москва",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Попова"
-    },
-    "I1": {
-      "id": "I1",
-      "name": "Тихон Егорович Петров",
-      "given": "Тихон Егорович",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "23 AUG 1820",
-      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
-      "death_date": "26 OCT 1891",
-      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
-      "famc": [],
-      "fams": [
-        "F1"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "23 AUG 1820",
-          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "baptism",
-          "date": "24 MAR 1820",
-          "place": "Вознесенский собор, Самара",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "26 OCT 1891",
-          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I88": {
-      "id": "I88",
-      "name": "Тимофей Михайлович Попов",
-      "given": "Тимофей Михайлович",
-      "surname": "Попов",
-      "sex": "M",
-      "birth_date": "5 SEP 1944",
-      "birth_place": "Москва",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F15"
-      ],
-      "fams": [
-        "F37"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "5 SEP 1944",
-          "place": "Москва",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I96": {
-      "id": "I96",
-      "name": "Тихон Дмитриевич Петров",
-      "given": "Тихон Дмитриевич",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "5 APR 1944",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F16"
-      ],
-      "fams": [
-        "F40"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "5 APR 1944",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I53": {
-      "id": "I53",
-      "name": "Пётр Петрович Петров",
-      "given": "Пётр Петрович",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "11 JUN 1939",
-      "birth_place": "Казань, Казанская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F9"
-      ],
-      "fams": [
-        "F23"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "11 JUN 1939",
-          "place": "Казань, Казанская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I81": {
-      "id": "I81",
-      "name": "Дмитрий Егорович Петров",
-      "given": "Дмитрий Егорович",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "24 MAY 1945",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F14"
-      ],
-      "fams": [
-        "F34"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "24 MAY 1945",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I87": {
-      "id": "I87",
-      "name": "Клавдия Ивановна Кузнецова",
-      "given": "Клавдия Ивановна",
-      "surname": "Кузнецова",
-      "sex": "F",
-      "birth_date": "10 JAN 1941",
-      "birth_place": "Бугуруслан, Самарская губ.",
-      "death_date": "4 FEB 2005",
-      "death_place": "Бугуруслан, Самарская губ.",
-      "famc": [],
-      "fams": [
-        "F36"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "10 JAN 1941",
-          "place": "Бугуруслан, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "4 FEB 2005",
-          "place": "Бугуруслан, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Кузнецова"
-    },
-    "I23": {
-      "id": "I23",
-      "name": "Дмитрий Кузьмич Морозов",
-      "given": "Дмитрий Кузьмич",
-      "surname": "Морозов",
-      "sex": "M",
-      "birth_date": "10 JUL 1916",
-      "birth_place": "Казань, Казанская губ.",
-      "death_date": "20 JAN 1967",
-      "death_place": "Казань, Казанская губ.",
-      "famc": [],
-      "fams": [
-        "F10"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "10 JUL 1916",
-          "place": "Казань, Казанская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "20 JAN 1967",
-          "place": "Казань, Казанская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I85": {
-      "id": "I85",
-      "name": "Надежда Тихоновна Иванова",
-      "given": "Надежда Тихоновна",
-      "surname": "Иванова",
-      "sex": "F",
-      "birth_date": "1 AUG 1949",
+      "birth_date": "5 JAN 1938",
       "birth_place": "Самара, Самарская губ.",
-      "death_date": "11 SEP 2015",
-      "death_place": "Самара, Самарская губ.",
-      "famc": [],
-      "fams": [
-        "F34"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "1 AUG 1949",
-          "place": "Самара, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "11 SEP 2015",
-          "place": "Самара, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Иванова"
-    },
-    "I97": {
-      "id": "I97",
-      "name": "Прасковья Дмитриевна Петрова",
-      "given": "Прасковья Дмитриевна",
-      "surname": "Петрова",
-      "sex": "F",
-      "birth_date": "7 SEP 1946",
-      "birth_place": "с. Красный Яр, Самарская губ.",
       "death_date": "",
       "death_place": "",
       "famc": [
-        "F16"
+        "F17"
       ],
       "fams": [],
       "events": [
         {
           "type": "birth",
-          "date": "7 SEP 1946",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Петрова"
-    },
-    "I28": {
-      "id": "I28",
-      "name": "Ульяна Михайловна Морозова",
-      "given": "Ульяна Михайловна",
-      "surname": "Морозова",
-      "sex": "F",
-      "birth_date": "19 NOV 1911",
-      "birth_place": "Казань, Казанская губ.",
-      "death_date": "14 APR 1967",
-      "death_place": "Казань, Казанская губ.",
-      "famc": [],
-      "fams": [
-        "F11"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "19 NOV 1911",
-          "place": "Казань, Казанская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "14 APR 1967",
-          "place": "Казань, Казанская губ.",
-          "value": ""
-        },
-        {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "мещанин"
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I18": {
-      "id": "I18",
-      "name": "Надежда Романовна Морозова",
-      "given": "Надежда Романовна",
-      "surname": "Морозова",
-      "sex": "F",
-      "birth_date": "11 AUG 1887",
-      "birth_place": "Бугуруслан, Самарская губ.",
-      "death_date": "27 FEB 1952",
-      "death_place": "Бугуруслан, Самарская губ.",
-      "famc": [],
-      "fams": [
-        "F8"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "11 AUG 1887",
-          "place": "Бугуруслан, Самарская губ.",
+          "date": "5 JAN 1938",
+          "place": "Самара, Самарская губ.",
           "value": ""
         },
         {
           "type": "baptism",
-          "date": "9 JAN 1887",
-          "place": "церковь Николая Чудотворца, Сызрань",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "27 FEB 1952",
-          "place": "Бугуруслан, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "учитель"
-        }
-      ],
-      "maiden_surname": "Морозова"
-    },
-    "I93": {
-      "id": "I93",
-      "name": "Елена Петровна Кузнецова",
-      "given": "Елена Петровна",
-      "surname": "Кузнецова",
-      "sex": "F",
-      "birth_date": "18 JUN 1943",
-      "birth_place": "Сызрань, Симбирская губ.",
-      "death_date": "12 NOV 1984",
-      "death_place": "Сызрань, Симбирская губ.",
-      "famc": [],
-      "fams": [
-        "F37"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "18 JUN 1943",
-          "place": "Сызрань, Симбирская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "12 NOV 1984",
-          "place": "Сызрань, Симбирская губ.",
+          "date": "19 APR 1938",
+          "place": "Вознесенский собор, Самара",
           "value": ""
         },
         {
@@ -672,165 +218,15 @@ window.CORE_DATA = {
           "date": "",
           "place": "",
           "value": "купец"
-        }
-      ],
-      "maiden_surname": "Кузнецова"
-    },
-    "I73": {
-      "id": "I73",
-      "name": "Яков Павлович Петров",
-      "given": "Яков Павлович",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "9 JUL 1947",
-      "birth_place": "Сызрань, Симбирская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F12"
-      ],
-      "fams": [
-        "F32"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "9 JUL 1947",
-          "place": "Сызрань, Симбирская губ.",
-          "value": ""
         },
         {
-          "type": "baptism",
-          "date": "25 NOV 1947",
-          "place": "церковь Рождества Христова, с. Рождествено",
+          "type": "residence",
+          "date": "11 JAN 1960",
+          "place": "Самара, Самарская губ.",
           "value": ""
         }
       ],
-      "maiden_surname": ""
-    },
-    "I70": {
-      "id": "I70",
-      "name": "Варвара Егоровна Кузнецова",
-      "given": "Варвара Егоровна",
-      "surname": "Кузнецова",
-      "sex": "F",
-      "birth_date": "15 FEB 1952",
-      "birth_place": "Москва",
-      "death_date": "10 OCT 2012",
-      "death_place": "Москва",
-      "famc": [],
-      "fams": [
-        "F29"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "15 FEB 1952",
-          "place": "Москва",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "10 OCT 2012",
-          "place": "Москва",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Кузнецова"
-    },
-    "I9": {
-      "id": "I9",
-      "name": "Николай Иванович Соколов",
-      "given": "Николай Иванович",
-      "surname": "Соколов",
-      "sex": "M",
-      "birth_date": "13 APR 1887",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "22 MAY 1944",
-      "death_place": "с. Красный Яр, Самарская губ.",
-      "famc": [
-        "F2"
-      ],
-      "fams": [
-        "F6"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "13 APR 1887",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "22 MAY 1944",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I92": {
-      "id": "I92",
-      "name": "Яков Михайлович Попов",
-      "given": "Яков Михайлович",
-      "surname": "Попов",
-      "sex": "M",
-      "birth_date": "28 APR 1944",
-      "birth_place": "Москва",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F15"
-      ],
-      "fams": [
-        "F39"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "28 APR 1944",
-          "place": "Москва",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I52": {
-      "id": "I52",
-      "name": "Варвара Ильинична Иванова",
-      "given": "Варвара Ильинична",
-      "surname": "Иванова",
-      "sex": "F",
-      "birth_date": "24 MAY 1924",
-      "birth_place": "Бугуруслан, Самарская губ.",
-      "death_date": "15 MAR 1977",
-      "death_place": "Бугуруслан, Самарская губ.",
-      "famc": [],
-      "fams": [
-        "F22"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "24 MAY 1924",
-          "place": "Бугуруслан, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "baptism",
-          "date": "19 OCT 1924",
-          "place": "церковь Николая Чудотворца, Сызрань",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "15 MAR 1977",
-          "place": "Бугуруслан, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Иванова"
+      "maiden_surname": "Петрова"
     },
     "I46": {
       "id": "I46",
@@ -852,232 +248,6 @@ window.CORE_DATA = {
         {
           "type": "birth",
           "date": "8 FEB 1912",
-          "place": "Самара, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I41": {
-      "id": "I41",
-      "name": "Ульяна Яковлевна Кузнецова",
-      "given": "Ульяна Яковлевна",
-      "surname": "Кузнецова",
-      "sex": "F",
-      "birth_date": "22 JAN 1914",
-      "birth_place": "Сызрань, Симбирская губ.",
-      "death_date": "14 AUG 1963",
-      "death_place": "Сызрань, Симбирская губ.",
-      "famc": [],
-      "fams": [
-        "F16"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "22 JAN 1914",
-          "place": "Сызрань, Симбирская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "14 AUG 1963",
-          "place": "Сызрань, Симбирская губ.",
-          "value": ""
-        },
-        {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "солдат"
-        }
-      ],
-      "maiden_surname": "Кузнецова"
-    },
-    "I49": {
-      "id": "I49",
-      "name": "Агриппина Сергеевна Иванова",
-      "given": "Агриппина Сергеевна",
-      "surname": "Иванова",
-      "sex": "F",
-      "birth_date": "8 AUG 1911",
-      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
-      "death_date": "13 MAR 1973",
-      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
-      "famc": [],
-      "fams": [
-        "F19"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "8 AUG 1911",
-          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "13 MAR 1973",
-          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "солдат"
-        }
-      ],
-      "maiden_surname": "Иванова"
-    },
-    "I17": {
-      "id": "I17",
-      "name": "Зинаида Сергеевна Попова",
-      "given": "Зинаида Сергеевна",
-      "surname": "Попова",
-      "sex": "F",
-      "birth_date": "4 AUG 1880",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "10 OCT 1936",
-      "death_place": "с. Красный Яр, Самарская губ.",
-      "famc": [],
-      "fams": [
-        "F7"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "4 AUG 1880",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "10 OCT 1936",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Попова"
-    },
-    "I36": {
-      "id": "I36",
-      "name": "Василий Тимофеевич Петров",
-      "given": "Василий Тимофеевич",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "6 MAY 1910",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "21 JUL 1987",
-      "death_place": "с. Красный Яр, Самарская губ.",
-      "famc": [
-        "F7"
-      ],
-      "fams": [],
-      "events": [
-        {
-          "type": "birth",
-          "date": "6 MAY 1910",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "21 JUL 1987",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I15": {
-      "id": "I15",
-      "name": "Анна Ивановна Соколова",
-      "given": "Анна Ивановна",
-      "surname": "Соколова",
-      "sex": "F",
-      "birth_date": "6 JUN 1889",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F3"
-      ],
-      "fams": [],
-      "events": [
-        {
-          "type": "birth",
-          "date": "6 JUN 1889",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Соколова"
-    },
-    "I62": {
-      "id": "I62",
-      "name": "Яков Дмитриевич Морозов",
-      "given": "Яков Дмитриевич",
-      "surname": "Морозов",
-      "sex": "M",
-      "birth_date": "28 NOV 1939",
-      "birth_place": "Казань, Казанская губ.",
-      "death_date": "21 JUN 2015",
-      "death_place": "Казань, Казанская губ.",
-      "famc": [
-        "F10"
-      ],
-      "fams": [
-        "F28"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "28 NOV 1939",
-          "place": "Казань, Казанская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "21 JUN 2015",
-          "place": "Казань, Казанская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I26": {
-      "id": "I26",
-      "name": "Павел Михайлович Морозов",
-      "given": "Павел Михайлович",
-      "surname": "Морозов",
-      "sex": "M",
-      "birth_date": "10 AUG 1910",
-      "birth_place": "Самара, Самарская губ.",
-      "death_date": "28 DEC 1960",
-      "death_place": "Самара, Самарская губ.",
-      "famc": [
-        "F5"
-      ],
-      "fams": [
-        "F11"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "10 AUG 1910",
-          "place": "Самара, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "baptism",
-          "date": "23 MAY 1910",
-          "place": "Вознесенский собор, Самара",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "28 DEC 1960",
           "place": "Самара, Самарская губ.",
           "value": ""
         }
@@ -1118,521 +288,57 @@ window.CORE_DATA = {
           "value": "купец"
         }
       ],
-      "maiden_surname": "Петрова"
+      "maiden_surname": "Петрова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Прасковья Ивановна Петрова в записи — купец. Родилась в августе 1945 года в селе Красный Яр. Сестра Николая и Ильи Ивановичей; супруга нет. Умерла в декабре 2015 года в Красном Яре."
+        ]
+      }
     },
-    "I98": {
-      "id": "I98",
-      "name": "Ольга Романовна Морозова",
-      "given": "Ольга Романовна",
-      "surname": "Морозова",
-      "sex": "F",
-      "birth_date": "11 APR 1946",
-      "birth_place": "Бугуруслан, Самарская губ.",
-      "death_date": "1 OCT 1988",
-      "death_place": "Бугуруслан, Самарская губ.",
-      "famc": [],
-      "fams": [
-        "F40"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "11 APR 1946",
-          "place": "Бугуруслан, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "1 OCT 1988",
-          "place": "Бугуруслан, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Морозова"
-    },
-    "I76": {
-      "id": "I76",
-      "name": "Екатерина Тихоновна Морозова",
-      "given": "Екатерина Тихоновна",
-      "surname": "Морозова",
-      "sex": "F",
-      "birth_date": "25 NOV 1949",
-      "birth_place": "Москва",
-      "death_date": "22 NOV 2015",
-      "death_place": "Москва",
-      "famc": [],
-      "fams": [
-        "F32"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "25 NOV 1949",
-          "place": "Москва",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "22 NOV 2015",
-          "place": "Москва",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Морозова"
-    },
-    "I79": {
-      "id": "I79",
-      "name": "Илья Иванович Петров",
-      "given": "Илья Иванович",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "24 JUN 1947",
-      "birth_place": "Самара, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F13"
-      ],
-      "fams": [
-        "F33"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "24 JUN 1947",
-          "place": "Самара, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I40": {
-      "id": "I40",
-      "name": "Михаил Тихонович Попов",
-      "given": "Михаил Тихонович",
-      "surname": "Попов",
-      "sex": "M",
-      "birth_date": "9 JUN 1905",
-      "birth_place": "Москва",
-      "death_date": "28 JUL 1945",
-      "death_place": "Москва",
-      "famc": [],
-      "fams": [
-        "F15"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "9 JUN 1905",
-          "place": "Москва",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "28 JUL 1945",
-          "place": "Москва",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I2": {
-      "id": "I2",
-      "name": "Прасковья Васильевна Иванова",
-      "given": "Прасковья Васильевна",
-      "surname": "Иванова",
-      "sex": "F",
-      "birth_date": "15 AUG 1825",
-      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
-      "death_date": "19 DEC 1898",
-      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
-      "famc": [],
-      "fams": [
-        "F1"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "15 AUG 1825",
-          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "19 DEC 1898",
-          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Иванова"
-    },
-    "I99": {
-      "id": "I99",
-      "name": "Кузьма Николаевич Петров",
-      "given": "Кузьма Николаевич",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "5 MAR 1936",
-      "birth_place": "Самара, Самарская губ.",
-      "death_date": "4 MAR 2009",
-      "death_place": "Самара, Самарская губ.",
-      "famc": [
-        "F17"
-      ],
-      "fams": [],
-      "events": [
-        {
-          "type": "birth",
-          "date": "5 MAR 1936",
-          "place": "Самара, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "4 MAR 2009",
-          "place": "Самара, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I59": {
-      "id": "I59",
-      "name": "Ульяна Егоровна Кузнецова",
-      "given": "Ульяна Егоровна",
-      "surname": "Кузнецова",
-      "sex": "F",
-      "birth_date": "4 AUG 1947",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "1 AUG 2015",
-      "death_place": "с. Красный Яр, Самарская губ.",
-      "famc": [],
-      "fams": [
-        "F25"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "4 AUG 1947",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "1 AUG 2015",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Кузнецова"
-    },
-    "I11": {
-      "id": "I11",
-      "name": "Варвара Алексеевна Иванова",
-      "given": "Варвара Алексеевна",
-      "surname": "Иванова",
-      "sex": "F",
-      "birth_date": "18 DEC 1891",
-      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
-      "death_date": "15 DEC 1945",
-      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
-      "famc": [],
-      "fams": [
-        "F4"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "18 DEC 1891",
-          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "15 DEC 1945",
-          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Иванова"
-    },
-    "I48": {
-      "id": "I48",
-      "name": "Ирина Алексеевна Кузнецова",
-      "given": "Ирина Алексеевна",
-      "surname": "Кузнецова",
-      "sex": "F",
-      "birth_date": "17 MAY 1914",
-      "birth_place": "Санкт-Петербург",
-      "death_date": "27 JUL 1954",
-      "death_place": "Санкт-Петербург",
-      "famc": [],
-      "fams": [
-        "F18"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "17 MAY 1914",
-          "place": "Санкт-Петербург",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "27 JUL 1954",
-          "place": "Санкт-Петербург",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Кузнецова"
-    },
-    "I94": {
-      "id": "I94",
-      "name": "Николай Романович Попов",
-      "given": "Николай Романович",
-      "surname": "Попов",
-      "sex": "M",
-      "birth_date": "4 APR 1949",
-      "birth_place": "Санкт-Петербург",
-      "death_date": "3 AUG 2002",
-      "death_place": "Санкт-Петербург",
-      "famc": [],
-      "fams": [
-        "F38"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "4 APR 1949",
-          "place": "Санкт-Петербург",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "3 AUG 2002",
-          "place": "Санкт-Петербург",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I30": {
-      "id": "I30",
-      "name": "Прасковья Николаевна Петрова",
-      "given": "Прасковья Николаевна",
+    "I3": {
+      "id": "I3",
+      "name": "Прасковья Тихоновна Петрова",
+      "given": "Прасковья Тихоновна",
       "surname": "Петрова",
       "sex": "F",
-      "birth_date": "2 FEB 1910",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "4 AUG 2000",
-      "death_place": "с. Красный Яр, Самарская губ.",
+      "birth_date": "27 APR 1850",
+      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "death_date": "15 MAY 1883",
+      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
       "famc": [
-        "F6"
+        "F1"
       ],
-      "fams": [],
-      "events": [
-        {
-          "type": "birth",
-          "date": "2 FEB 1910",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "baptism",
-          "date": "20 MAY 1910",
-          "place": "Вознесенский собор, Самара",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "4 AUG 2000",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Соколова"
-    },
-    "I31": {
-      "id": "I31",
-      "name": "Иван Николаевич Петров",
-      "given": "Иван Николаевич",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "23 MAY 1912",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F6"
-      ],
-      "fams": [
-        "F13"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "23 MAY 1912",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I12": {
-      "id": "I12",
-      "name": "Михаил Павлович Морозов",
-      "given": "Михаил Павлович",
-      "surname": "Морозов",
-      "sex": "M",
-      "birth_date": "8 MAY 1882",
-      "birth_place": "Сызрань, Симбирская губ.",
-      "death_date": "18 DEC 1944",
-      "death_place": "Сызрань, Симбирская губ.",
-      "famc": [],
-      "fams": [
-        "F5"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "8 MAY 1882",
-          "place": "Сызрань, Симбирская губ.",
-          "value": ""
-        },
-        {
-          "type": "baptism",
-          "date": "11 APR 1882",
-          "place": "церковь Рождества Христова, с. Рождествено",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "18 DEC 1944",
-          "place": "Сызрань, Симбирская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I77": {
-      "id": "I77",
-      "name": "Николай Иванович Петров",
-      "given": "Николай Иванович",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "4 NOV 1935",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "2 NOV 2015",
-      "death_place": "с. Красный Яр, Самарская губ.",
-      "famc": [
-        "F13"
-      ],
-      "fams": [],
-      "events": [
-        {
-          "type": "birth",
-          "date": "4 NOV 1935",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "2 NOV 2015",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I33": {
-      "id": "I33",
-      "name": "Софья Романовна Иванова",
-      "given": "Софья Романовна",
-      "surname": "Иванова",
-      "sex": "F",
-      "birth_date": "11 DEC 1915",
-      "birth_place": "Сызрань, Симбирская губ.",
-      "death_date": "3 JAN 1985",
-      "death_place": "Сызрань, Симбирская губ.",
-      "famc": [],
-      "fams": [
-        "F13"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "11 DEC 1915",
-          "place": "Сызрань, Симбирская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "3 JAN 1985",
-          "place": "Сызрань, Симбирская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Иванова"
-    },
-    "I5": {
-      "id": "I5",
-      "name": "Иван Тимофеевич Соколов",
-      "given": "Иван Тимофеевич",
-      "surname": "Соколов",
-      "sex": "M",
-      "birth_date": "16 MAR 1852",
-      "birth_place": "Казань, Казанская губ.",
-      "death_date": "23 OCT 1904",
-      "death_place": "Казань, Казанская губ.",
-      "famc": [],
       "fams": [
         "F2"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "16 MAR 1852",
-          "place": "Казань, Казанская губ.",
-          "value": ""
-        },
-        {
-          "type": "baptism",
-          "date": "11 MAY 1852",
-          "place": "Вознесенский собор, Самара",
+          "date": "27 APR 1850",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
           "value": ""
         },
         {
           "type": "death",
-          "date": "23 OCT 1904",
-          "place": "Казань, Казанская губ.",
+          "date": "15 MAY 1883",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
           "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I89": {
-      "id": "I89",
-      "name": "Мария Михайловна Попова",
-      "given": "Мария Михайловна",
-      "surname": "Попова",
-      "sex": "F",
-      "birth_date": "23 DEC 1947",
-      "birth_place": "Москва",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F15"
-      ],
-      "fams": [],
-      "events": [
+        },
         {
-          "type": "birth",
-          "date": "23 DEC 1947",
-          "place": "Москва",
+          "type": "burial",
+          "date": "17 MAY 1883",
+          "place": "церковь Рождества Христова, с. Рождествено",
           "value": ""
         }
       ],
-      "maiden_surname": "Попова"
+      "maiden_surname": "Петрова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Дочь Тихона Егоровича Петрова и Прасковьи Васильевны Ивановой, Прасковья Тихоновна родилась в апреле 1850 года в селе Рождествено. Вышла за Ивана Тимофеевича Соколова, казанского. Умерла в мае 1883 года в Рождествено, молодой, без записанного занятия."
+        ]
+      }
     },
     "I69": {
       "id": "I69",
@@ -1668,97 +374,13 @@ window.CORE_DATA = {
           "value": ""
         }
       ],
-      "maiden_surname": "Морозова"
-    },
-    "I51": {
-      "id": "I51",
-      "name": "Ольга Сергеевна Соколова",
-      "given": "Ольга Сергеевна",
-      "surname": "Соколова",
-      "sex": "F",
-      "birth_date": "11 JUL 1912",
-      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
-      "death_date": "9 SEP 1968",
-      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
-      "famc": [],
-      "fams": [
-        "F21"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "11 JUL 1912",
-          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "9 SEP 1968",
-          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Соколова"
-    },
-    "I10": {
-      "id": "I10",
-      "name": "Любовь Ивановна Соколова",
-      "given": "Любовь Ивановна",
-      "surname": "Соколова",
-      "sex": "F",
-      "birth_date": "18 AUG 1890",
-      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F2"
-      ],
-      "fams": [],
-      "events": [
-        {
-          "type": "birth",
-          "date": "18 AUG 1890",
-          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Соколова"
-    },
-    "I13": {
-      "id": "I13",
-      "name": "Елена Ильинична Морозова",
-      "given": "Елена Ильинична",
-      "surname": "Морозова",
-      "sex": "F",
-      "birth_date": "6 DEC 1890",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "19 DEC 1970",
-      "death_place": "с. Красный Яр, Самарская губ.",
-      "famc": [],
-      "fams": [
-        "F6"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "6 DEC 1890",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "baptism",
-          "date": "16 DEC 1890",
-          "place": "Вознесенский собор, Самара",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "19 DEC 1970",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Морозова"
+      "maiden_surname": "Морозова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Екатерина Павловна Петрова родилась в мае 1951 года в Самаре, младшая из четверых детей Павла и Ульяны. Супруга нет, занятия нет. Умерла в мае 2013 года в Самаре."
+        ]
+      }
     },
     "I67": {
       "id": "I67",
@@ -1800,361 +422,13 @@ window.CORE_DATA = {
           "value": "учитель"
         }
       ],
-      "maiden_surname": "Морозова"
-    },
-    "I38": {
-      "id": "I38",
-      "name": "Николай Тимофеевич Петров",
-      "given": "Николай Тимофеевич",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "11 MAR 1921",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F7"
-      ],
-      "fams": [
-        "F17"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "11 MAR 1921",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I47": {
-      "id": "I47",
-      "name": "Григорий Дмитриевич Петров",
-      "given": "Григорий Дмитриевич",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "4 AUG 1924",
-      "birth_place": "Бугуруслан, Самарская губ.",
-      "death_date": "16 MAR 1960",
-      "death_place": "Бугуруслан, Самарская губ.",
-      "famc": [
-        "F8"
-      ],
-      "fams": [
-        "F22"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "4 AUG 1924",
-          "place": "Бугуруслан, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "16 MAR 1960",
-          "place": "Бугуруслан, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I95": {
-      "id": "I95",
-      "name": "Дарья Николаевна Иванова",
-      "given": "Дарья Николаевна",
-      "surname": "Иванова",
-      "sex": "F",
-      "birth_date": "21 NOV 1946",
-      "birth_place": "Симбирск, Симбирская губ.",
-      "death_date": "2 JAN 1996",
-      "death_place": "Симбирск, Симбирская губ.",
-      "famc": [],
-      "fams": [
-        "F39"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "21 NOV 1946",
-          "place": "Симбирск, Симбирская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "2 JAN 1996",
-          "place": "Симбирск, Симбирская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Иванова"
-    },
-    "I37": {
-      "id": "I37",
-      "name": "Дмитрий Тимофеевич Петров",
-      "given": "Дмитрий Тимофеевич",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "16 FEB 1913",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "11 JUN 1942",
-      "death_place": "с. Красный Яр, Самарская губ.",
-      "famc": [
-        "F7"
-      ],
-      "fams": [
-        "F16"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "16 FEB 1913",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "11 JUN 1942",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I6": {
-      "id": "I6",
-      "name": "Иван Михайлович Соколов",
-      "given": "Иван Михайлович",
-      "surname": "Соколов",
-      "sex": "M",
-      "birth_date": "1 SEP 1856",
-      "birth_place": "Москва",
-      "death_date": "3 APR 1940",
-      "death_place": "Москва",
-      "famc": [],
-      "fams": [
-        "F3"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "1 SEP 1856",
-          "place": "Москва",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "3 APR 1940",
-          "place": "Москва",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I60": {
-      "id": "I60",
-      "name": "Михаил Дмитриевич Морозов",
-      "given": "Михаил Дмитриевич",
-      "surname": "Морозов",
-      "sex": "M",
-      "birth_date": "28 JUL 1935",
-      "birth_place": "Самара, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F10"
-      ],
-      "fams": [
-        "F26"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "28 JUL 1935",
-          "place": "Самара, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "учитель"
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I61": {
-      "id": "I61",
-      "name": "Прасковья Дмитриевна Морозова",
-      "given": "Прасковья Дмитриевна",
-      "surname": "Морозова",
-      "sex": "F",
-      "birth_date": "11 MAY 1947",
-      "birth_place": "Самара, Самарская губ.",
-      "death_date": "21 JUL 1980",
-      "death_place": "Самара, Самарская губ.",
-      "famc": [
-        "F10"
-      ],
-      "fams": [
-        "F27"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "11 MAY 1947",
-          "place": "Самара, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "21 JUL 1980",
-          "place": "Самара, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "купец"
-        }
-      ],
-      "maiden_surname": "Морозова"
-    },
-    "I75": {
-      "id": "I75",
-      "name": "Иван Петрович Иванов",
-      "given": "Иван Петрович",
-      "surname": "Иванов",
-      "sex": "M",
-      "birth_date": "26 OCT 1939",
-      "birth_place": "Санкт-Петербург",
-      "death_date": "7 NOV 1994",
-      "death_place": "Санкт-Петербург",
-      "famc": [],
-      "fams": [
-        "F31"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "26 OCT 1939",
-          "place": "Санкт-Петербург",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "7 NOV 1994",
-          "place": "Санкт-Петербург",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I4": {
-      "id": "I4",
-      "name": "Елена Тихоновна Петрова",
-      "given": "Елена Тихоновна",
-      "surname": "Петрова",
-      "sex": "F",
-      "birth_date": "19 AUG 1856",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "11 JUL 1887",
-      "death_place": "с. Красный Яр, Самарская губ.",
-      "famc": [
-        "F1"
-      ],
-      "fams": [
-        "F3"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "19 AUG 1856",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "11 JUL 1887",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "купец"
-        }
-      ],
-      "maiden_surname": "Петрова"
-    },
-    "I74": {
-      "id": "I74",
-      "name": "Дарья Григорьевна Морозова",
-      "given": "Дарья Григорьевна",
-      "surname": "Морозова",
-      "sex": "F",
-      "birth_date": "16 DEC 1944",
-      "birth_place": "Сызрань, Симбирская губ.",
-      "death_date": "25 MAY 1989",
-      "death_place": "Сызрань, Симбирская губ.",
-      "famc": [],
-      "fams": [
-        "F30"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "16 DEC 1944",
-          "place": "Сызрань, Симбирская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "25 MAY 1989",
-          "place": "Сызрань, Симбирская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Морозова"
-    },
-    "I100": {
-      "id": "I100",
-      "name": "Надежда Николаевна Петрова",
-      "given": "Надежда Николаевна",
-      "surname": "Петрова",
-      "sex": "F",
-      "birth_date": "5 JAN 1938",
-      "birth_place": "Самара, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F17"
-      ],
-      "fams": [],
-      "events": [
-        {
-          "type": "birth",
-          "date": "5 JAN 1938",
-          "place": "Самара, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "baptism",
-          "date": "19 APR 1938",
-          "place": "Вознесенский собор, Самара",
-          "value": ""
-        },
-        {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "купец"
-        }
-      ],
-      "maiden_surname": "Петрова"
+      "maiden_surname": "Морозова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Учитель Пелагея Павловна Петрова родилась в июне 1946 года в Самаре. Сестра Надежды, Егора и Екатерины. Супруга в записи нет. Умерла в марте 1990 года в Самаре."
+        ]
+      }
     },
     "I57": {
       "id": "I57",
@@ -2182,223 +456,376 @@ window.CORE_DATA = {
           "date": "5 NOV 2015",
           "place": "Казань, Казанская губ.",
           "value": ""
-        }
-      ],
-      "maiden_surname": "Иванова"
-    },
-    "I55": {
-      "id": "I55",
-      "name": "Михаил Петрович Петров",
-      "given": "Михаил Петрович",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "19 APR 1943",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F9"
-      ],
-      "fams": [
-        "F25"
-      ],
-      "events": [
+        },
         {
-          "type": "birth",
-          "date": "19 APR 1943",
-          "place": "с. Красный Яр, Самарская губ.",
+          "type": "burial",
+          "date": "7 NOV 2015",
+          "place": "Казань, Казанская губ.",
           "value": ""
         }
       ],
-      "maiden_surname": ""
+      "maiden_surname": "Иванова",
+      "editorial": {
+        "length": "long",
+        "paragraphs": [
+          "Анна Павловна Иванова родилась в июле 1941 года в Казани. Первые месяцы жизни совпали с войной: город жил тылом, семьи — ожиданием. Супруг — Пётр Петрович Петров, казанский, старше на два года. Отдельного занятия в записи нет: она была в семье. Казань для неё и место рождения, и место последнего дня.",
+          "Умерла в ноябре 2015 года в той же Казани. По мужу рядом стоят Мария, Михаил и Ольга — братья и сёстры Петра Петровича. Сама Анна в этой ветви — звено, которое держит корень дома. Долгой жизни хватило, чтобы увидеть и послевоенные дворы, и уже другой век. Родители в росписи не указаны. Тихий казанский круг — всё, что нужно этой странице книги."
+        ]
+      }
     },
-    "I66": {
-      "id": "I66",
-      "name": "Надежда Павловна Петрова",
-      "given": "Надежда Павловна",
-      "surname": "Петрова",
-      "sex": "F",
-      "birth_date": "2 JAN 1944",
+    "I26": {
+      "id": "I26",
+      "name": "Павел Михайлович Морозов",
+      "given": "Павел Михайлович",
+      "surname": "Морозов",
+      "sex": "M",
+      "birth_date": "10 AUG 1910",
       "birth_place": "Самара, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
+      "death_date": "28 DEC 1960",
+      "death_place": "Самара, Самарская губ.",
       "famc": [
+        "F5"
+      ],
+      "fams": [
         "F11"
       ],
-      "fams": [],
       "events": [
         {
           "type": "birth",
-          "date": "2 JAN 1944",
+          "date": "10 AUG 1910",
           "place": "Самара, Самарская губ.",
           "value": ""
         },
         {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "купец"
+          "type": "baptism",
+          "date": "23 MAY 1910",
+          "place": "Вознесенский собор, Самара",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "28 DEC 1960",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "30 DEC 1960",
+          "place": "Вознесенский собор, Самара",
+          "value": ""
+        },
+        {
+          "type": "confirmation",
+          "date": "12 SEP 1925",
+          "place": "Вознесенский собор, Самара",
+          "value": ""
+        },
+        {
+          "type": "census",
+          "date": "17 DEC 1926",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "military",
+          "date": "10 AUG 1930",
+          "place": "Самара, Самарская губ.",
+          "value": ""
         }
       ],
-      "maiden_surname": "Морозова"
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Самара, август 1910 года: родился Павел Михайлович Морозов. Супруга Ульяна Михайловна Морозова — казанская, в записи мещанин. Умер в декабре 1960 года в Самаре. Дети — Надежда, Пелагея, Егор и Екатерина."
+        ]
+      }
     },
-    "I83": {
-      "id": "I83",
-      "name": "Сергей Егорович Петров",
-      "given": "Сергей Егорович",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "9 JAN 1940",
-      "birth_place": "Санкт-Петербург",
-      "death_date": "12 AUG 1979",
-      "death_place": "Санкт-Петербург",
-      "famc": [
-        "F14"
-      ],
+    "I85": {
+      "id": "I85",
+      "name": "Надежда Тихоновна Иванова",
+      "given": "Надежда Тихоновна",
+      "surname": "Иванова",
+      "sex": "F",
+      "birth_date": "1 AUG 1949",
+      "birth_place": "Самара, Самарская губ.",
+      "death_date": "11 SEP 2015",
+      "death_place": "Самара, Самарская губ.",
+      "famc": [],
       "fams": [
-        "F36"
+        "F34"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "9 JAN 1940",
+          "date": "1 AUG 1949",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "11 SEP 2015",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Иванова"
+    },
+    "I48": {
+      "id": "I48",
+      "name": "Ирина Алексеевна Кузнецова",
+      "given": "Ирина Алексеевна",
+      "surname": "Кузнецова",
+      "sex": "F",
+      "birth_date": "17 MAY 1914",
+      "birth_place": "Санкт-Петербург",
+      "death_date": "27 JUL 1954",
+      "death_place": "Санкт-Петербург",
+      "famc": [],
+      "fams": [
+        "F18"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "17 MAY 1914",
           "place": "Санкт-Петербург",
           "value": ""
         },
         {
           "type": "death",
-          "date": "12 AUG 1979",
+          "date": "27 JUL 1954",
+          "place": "Санкт-Петербург",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "29 JUL 1954",
           "place": "Санкт-Петербург",
           "value": ""
         }
       ],
-      "maiden_surname": ""
+      "maiden_surname": "Кузнецова"
     },
-    "I45": {
-      "id": "I45",
-      "name": "Роман Дмитриевич Петров",
-      "given": "Роман Дмитриевич",
+    "I43": {
+      "id": "I43",
+      "name": "Михаил Дмитриевич Петров",
+      "given": "Михаил Дмитриевич",
       "surname": "Петров",
       "sex": "M",
-      "birth_date": "26 OCT 1910",
-      "birth_place": "Бугуруслан, Самарская губ.",
+      "birth_date": "9 APR 1913",
+      "birth_place": "Москва",
       "death_date": "",
       "death_place": "",
       "famc": [
         "F8"
       ],
       "fams": [
-        "F20"
+        "F18"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "26 OCT 1910",
-          "place": "Бугуруслан, Самарская губ.",
+          "date": "9 APR 1913",
+          "place": "Москва",
           "value": ""
         },
         {
-          "type": "baptism",
-          "date": "10 MAR 1910",
-          "place": "церковь Рождества Христова, с. Рождествено",
+          "type": "relocation",
+          "date": "14 JUN 1934",
+          "place": "Санкт-Петербург",
+          "value": ""
+        },
+        {
+          "type": "divorce",
+          "date": "9 SEP 1946",
+          "place": "Санкт-Петербург",
           "value": ""
         }
       ],
       "maiden_surname": ""
     },
-    "I71": {
-      "id": "I71",
-      "name": "Михаил Павлович Петров",
-      "given": "Михаил Павлович",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "23 JUL 1941",
-      "birth_place": "Самара, Самарская губ.",
-      "death_date": "4 AUG 1961",
-      "death_place": "Самара, Самарская губ.",
+    "I82": {
+      "id": "I82",
+      "name": "Варвара Егоровна Петрова",
+      "given": "Варвара Егоровна",
+      "surname": "Петрова",
+      "sex": "F",
+      "birth_date": "3 AUG 1938",
+      "birth_place": "Санкт-Петербург",
+      "death_date": "12 SEP 1998",
+      "death_place": "Санкт-Петербург",
       "famc": [
-        "F12"
+        "F14"
       ],
       "fams": [
-        "F30"
+        "F35"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "23 JUL 1941",
-          "place": "Самара, Самарская губ.",
+          "date": "3 AUG 1938",
+          "place": "Санкт-Петербург",
           "value": ""
         },
         {
           "type": "baptism",
-          "date": "7 MAY 1941",
+          "date": "28 APR 1938",
           "place": "церковь Николая Чудотворца, Сызрань",
           "value": ""
         },
         {
           "type": "death",
-          "date": "4 AUG 1961",
-          "place": "Самара, Самарская губ.",
+          "date": "12 SEP 1998",
+          "place": "Санкт-Петербург",
           "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "учитель"
+        },
+        {
+          "type": "education",
+          "date": "1 SEP 1954",
+          "place": "Санкт-Петербург",
+          "value": "педучилище"
         }
       ],
-      "maiden_surname": ""
+      "maiden_surname": "Петрова"
     },
-    "I91": {
-      "id": "I91",
-      "name": "Ирина Михайловна Попова",
-      "given": "Ирина Михайловна",
-      "surname": "Попова",
+    "I13": {
+      "id": "I13",
+      "name": "Елена Ильинична Морозова",
+      "given": "Елена Ильинична",
+      "surname": "Морозова",
       "sex": "F",
-      "birth_date": "2 MAY 1946",
+      "birth_date": "6 DEC 1890",
       "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "15 APR 2015",
+      "death_date": "19 DEC 1970",
       "death_place": "с. Красный Яр, Самарская губ.",
-      "famc": [
-        "F15"
-      ],
+      "famc": [],
       "fams": [
-        "F38"
+        "F6"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "2 MAY 1946",
+          "date": "6 DEC 1890",
           "place": "с. Красный Яр, Самарская губ.",
           "value": ""
         },
         {
+          "type": "baptism",
+          "date": "16 DEC 1890",
+          "place": "Вознесенский собор, Самара",
+          "value": ""
+        },
+        {
           "type": "death",
-          "date": "15 APR 2015",
+          "date": "19 DEC 1970",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "2 FEB 1932",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "confirmation",
+          "date": "15 JAN 1906",
+          "place": "Вознесенский собор, Самара",
+          "value": ""
+        },
+        {
+          "type": "census",
+          "date": "17 DEC 1926",
           "place": "с. Красный Яр, Самарская губ.",
           "value": ""
         }
       ],
-      "maiden_surname": "Попова"
+      "maiden_surname": "Морозова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Елена Ильинична Морозова дожила в селе Красный Яр от декабря 1890 года до декабря 1970-го. Супруг Николай Иванович Соколов умер раньше, в мае 1944 года. Занятия нет; дом и трое детей — Павел, Прасковья и Иван."
+        ]
+      }
     },
-    "I25": {
-      "id": "I25",
-      "name": "Пелагея Михайловна Морозова",
-      "given": "Пелагея Михайловна",
-      "surname": "Морозова",
+    "I49": {
+      "id": "I49",
+      "name": "Агриппина Сергеевна Иванова",
+      "given": "Агриппина Сергеевна",
+      "surname": "Иванова",
       "sex": "F",
-      "birth_date": "1 MAR 1919",
-      "birth_place": "Сызрань, Симбирская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F5"
+      "birth_date": "8 AUG 1911",
+      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "death_date": "13 MAR 1973",
+      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "famc": [],
+      "fams": [
+        "F19"
       ],
-      "fams": [],
       "events": [
         {
           "type": "birth",
-          "date": "1 MAR 1919",
-          "place": "Сызрань, Симбирская губ.",
+          "date": "8 AUG 1911",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "13 MAR 1973",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "солдат"
+        }
+      ],
+      "maiden_surname": "Иванова"
+    },
+    "I64": {
+      "id": "I64",
+      "name": "Дмитрий Павлович Волков",
+      "given": "Дмитрий Павлович",
+      "surname": "Волков",
+      "sex": "M",
+      "birth_date": "10 NOV 1945",
+      "birth_place": "Казань, Казанская губ.",
+      "death_date": "3 DEC 2015",
+      "death_place": "Казань, Казанская губ.",
+      "famc": [],
+      "fams": [
+        "F27"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "10 NOV 1945",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "3 DEC 2015",
+          "place": "Казань, Казанская губ.",
           "value": ""
         }
       ],
-      "maiden_surname": "Морозова"
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Казань, ноябрь 1945 года — рождение Дмитрия Павловича Волкова. Супруга Прасковья Дмитриевна Морозова, самарская, в записи купец. Он умер в декабре 2015 года в Казани. Отдельного занятия нет."
+        ]
+      }
     },
     "I22": {
       "id": "I22",
@@ -2426,71 +853,22 @@ window.CORE_DATA = {
           "date": "10 AUG 1968",
           "place": "Москва",
           "value": ""
-        }
-      ],
-      "maiden_surname": "Кузнецова"
-    },
-    "I8": {
-      "id": "I8",
-      "name": "Дарья Ивановна Соколова",
-      "given": "Дарья Ивановна",
-      "surname": "Соколова",
-      "sex": "F",
-      "birth_date": "16 DEC 1882",
-      "birth_place": "Самара, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F2"
-      ],
-      "fams": [
-        "F5"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "16 DEC 1882",
-          "place": "Самара, Самарская губ.",
-          "value": ""
         },
         {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "купец"
-        }
-      ],
-      "maiden_surname": "Соколова"
-    },
-    "I39": {
-      "id": "I39",
-      "name": "Прасковья Михайловна Смирнова",
-      "given": "Прасковья Михайловна",
-      "surname": "Смирнова",
-      "sex": "F",
-      "birth_date": "13 NOV 1904",
-      "birth_place": "Санкт-Петербург",
-      "death_date": "2 SEP 1970",
-      "death_place": "Санкт-Петербург",
-      "famc": [],
-      "fams": [
-        "F14"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "13 NOV 1904",
-          "place": "Санкт-Петербург",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "2 SEP 1970",
-          "place": "Санкт-Петербург",
+          "type": "burial",
+          "date": "12 AUG 1968",
+          "place": "Москва",
           "value": ""
         }
       ],
-      "maiden_surname": "Смирнова"
+      "maiden_surname": "Кузнецова",
+      "editorial": {
+        "length": "long",
+        "paragraphs": [
+          "Ирина Николаевна Кузнецова родилась в сентябре 1910 года в Москве. Супруг — Пётр Григорьевич Петров, казанский. Москва и Казань в её жизни стоят рядом: рождение в столице, семья — у Петровых. Четверо детей родились с 1937 по 1943 год, в разных местах Поволжья. Война разлучала и собирала: муж значится солдатом, а она держала дом. В январе 1946 года Петра Григорьевича не стало в Казани.",
+          "Ирина пережила его более чем на двадцать лет. Умерла в августе 1968 года в Москве — там же, где родилась. Отдельного занятия в записи нет: жизнь шла в семье. Старшая дочь Мария связала ветвь с Самарой и со Смирновыми. Сын Пётр Петрович остался казанским корнем этой книги. Михаил и Ольга дополнили послевоенное поколение."
+        ]
+      }
     },
     "I68": {
       "id": "I68",
@@ -2522,159 +900,256 @@ window.CORE_DATA = {
           "value": ""
         }
       ],
-      "maiden_surname": ""
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Егор Павлович Петров родился в октябре 1950 года в Самаре. Супруга Варвара Егоровна Кузнецова — московская. Занятия в росписи нет; дату смерти не ставим."
+        ]
+      }
     },
-    "I14": {
-      "id": "I14",
-      "name": "Тимофей Иванович Соколов",
-      "given": "Тимофей Иванович",
+    "I5": {
+      "id": "I5",
+      "name": "Иван Тимофеевич Соколов",
+      "given": "Иван Тимофеевич",
       "surname": "Соколов",
       "sex": "M",
-      "birth_date": "20 SEP 1879",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F3"
-      ],
+      "birth_date": "16 MAR 1852",
+      "birth_place": "Казань, Казанская губ.",
+      "death_date": "23 OCT 1904",
+      "death_place": "Казань, Казанская губ.",
+      "famc": [],
       "fams": [
-        "F7"
+        "F2"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "20 SEP 1879",
-          "place": "с. Красный Яр, Самарская губ.",
+          "date": "16 MAR 1852",
+          "place": "Казань, Казанская губ.",
           "value": ""
         },
         {
           "type": "baptism",
-          "date": "27 FEB 1879",
-          "place": "Казанский собор, Самара",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I42": {
-      "id": "I42",
-      "name": "Ульяна Петровна Смирнова",
-      "given": "Ульяна Петровна",
-      "surname": "Смирнова",
-      "sex": "F",
-      "birth_date": "20 JUN 1923",
-      "birth_place": "Самара, Самарская губ.",
-      "death_date": "15 NOV 1983",
-      "death_place": "Самара, Самарская губ.",
-      "famc": [],
-      "fams": [
-        "F17"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "20 JUN 1923",
-          "place": "Самара, Самарская губ.",
+          "date": "11 MAY 1852",
+          "place": "Вознесенский собор, Самара",
           "value": ""
         },
         {
           "type": "death",
-          "date": "15 NOV 1983",
-          "place": "Самара, Самарская губ.",
+          "date": "23 OCT 1904",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "25 OCT 1904",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "confirmation",
+          "date": "20 APR 1867",
+          "place": "Вознесенский собор, Самара",
+          "value": ""
+        },
+        {
+          "type": "education",
+          "date": "1 SEP 1864",
+          "place": "Казань, Казанская губ.",
+          "value": "гимназия"
+        },
+        {
+          "type": "census",
+          "date": "28 JAN 1897",
+          "place": "Казань, Казанская губ.",
           "value": ""
         }
       ],
-      "maiden_surname": "Смирнова"
+      "maiden_surname": "",
+      "editorial": {
+        "length": "long",
+        "paragraphs": [
+          "Иван Тимофеевич Соколов родился в марте 1852 года в Казани. Супруга — Прасковья Тихоновна Петрова, уроженка села Рождествено. Казань и самарское село в этом браке стоят рядом. Дети в росписи — Григорий Иванович, Дарья Ивановна, Николай Иванович и Любовь Ивановна. Отдельного занятия у Ивана нет: он вёл хозяйство, без должности. Прасковья Тихоновна умерла в мае 1883 года в Рождествено.",
+          "Иван пережил её более чем на двадцать лет. Умер в октябре 1904 года в Казани. Дочь Дарья в записи — купец; супруг её Михаил Павлович Морозов из Сызрани. Сын Николай остался при Красном Яре. Через Григория линия выходит к Петру Григорьевичу и дальше к Петру Петровичу. Казанский XIX век здесь тихий и семейный, без чужих имён."
+        ]
+      }
     },
-    "I64": {
-      "id": "I64",
-      "name": "Дмитрий Павлович Волков",
-      "given": "Дмитрий Павлович",
-      "surname": "Волков",
+    "I62": {
+      "id": "I62",
+      "name": "Яков Дмитриевич Морозов",
+      "given": "Яков Дмитриевич",
+      "surname": "Морозов",
       "sex": "M",
-      "birth_date": "10 NOV 1945",
+      "birth_date": "28 NOV 1939",
       "birth_place": "Казань, Казанская губ.",
-      "death_date": "3 DEC 2015",
-      "death_place": "Казань, Казанская губ.",
-      "famc": [],
-      "fams": [
-        "F27"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "10 NOV 1945",
-          "place": "Казань, Казанская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "3 DEC 2015",
-          "place": "Казань, Казанская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I20": {
-      "id": "I20",
-      "name": "Дарья Григорьевна Петрова",
-      "given": "Дарья Григорьевна",
-      "surname": "Петрова",
-      "sex": "F",
-      "birth_date": "3 MAY 1913",
-      "birth_place": "Казань, Казанская губ.",
-      "death_date": "18 FEB 1992",
+      "death_date": "21 JUN 2015",
       "death_place": "Казань, Казанская губ.",
       "famc": [
-        "F4"
-      ],
-      "fams": [
         "F10"
       ],
+      "fams": [
+        "F28"
+      ],
       "events": [
         {
           "type": "birth",
-          "date": "3 MAY 1913",
+          "date": "28 NOV 1939",
           "place": "Казань, Казанская губ.",
           "value": ""
         },
         {
           "type": "death",
-          "date": "18 FEB 1992",
+          "date": "21 JUN 2015",
           "place": "Казань, Казанская губ.",
           "value": ""
         }
       ],
-      "maiden_surname": "Соколова"
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Яков Дмитриевич Морозов родился в ноябре 1939 года в Казани, как и дед по матери. Супруга Ирина Ивановна Волкова — из Симбирска. Умер в июне 2015 года в Казани. Занятия нет."
+        ]
+      }
     },
-    "I7": {
-      "id": "I7",
-      "name": "Григорий Иванович Соколов",
-      "given": "Григорий Иванович",
-      "surname": "Соколов",
-      "sex": "M",
-      "birth_date": "16 JUL 1887",
-      "birth_place": "Казань, Казанская губ.",
-      "death_date": "23 APR 1919",
-      "death_place": "Казань, Казанская губ.",
+    "I27": {
+      "id": "I27",
+      "name": "Елена Михайловна Морозова",
+      "given": "Елена Михайловна",
+      "surname": "Морозова",
+      "sex": "F",
+      "birth_date": "8 NOV 1912",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
       "famc": [
-        "F2"
+        "F5"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "8 NOV 1912",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Морозова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Елена Михайловна Морозова родилась в ноябре 1912 года в селе Красный Яр — не в Самаре брата Павла и не в Сызрани сестры Пелагеи. Супруга в росписи нет, занятия нет. Даты смерти нет."
+        ]
+      }
+    },
+    "I88": {
+      "id": "I88",
+      "name": "Тимофей Михайлович Попов",
+      "given": "Тимофей Михайлович",
+      "surname": "Попов",
+      "sex": "M",
+      "birth_date": "5 SEP 1944",
+      "birth_place": "Москва",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F15"
       ],
       "fams": [
-        "F4"
+        "F37"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "16 JUL 1887",
-          "place": "Казань, Казанская губ.",
+          "date": "5 SEP 1944",
+          "place": "Москва",
+          "value": ""
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I87": {
+      "id": "I87",
+      "name": "Клавдия Ивановна Кузнецова",
+      "given": "Клавдия Ивановна",
+      "surname": "Кузнецова",
+      "sex": "F",
+      "birth_date": "10 JAN 1941",
+      "birth_place": "Бугуруслан, Самарская губ.",
+      "death_date": "4 FEB 2005",
+      "death_place": "Бугуруслан, Самарская губ.",
+      "famc": [],
+      "fams": [
+        "F36"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "10 JAN 1941",
+          "place": "Бугуруслан, Самарская губ.",
           "value": ""
         },
         {
           "type": "death",
-          "date": "23 APR 1919",
-          "place": "Казань, Казанская губ.",
+          "date": "4 FEB 2005",
+          "place": "Бугуруслан, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Кузнецова"
+    },
+    "I34": {
+      "id": "I34",
+      "name": "Егор Тимофеевич Петров",
+      "given": "Егор Тимофеевич",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "27 NOV 1906",
+      "birth_place": "Самара, Самарская губ.",
+      "death_date": "1 OCT 1985",
+      "death_place": "Самара, Самарская губ.",
+      "famc": [
+        "F7"
+      ],
+      "fams": [
+        "F14"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "27 NOV 1906",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "1 OCT 1985",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "3 OCT 1985",
+          "place": "Казанский собор, Самара",
+          "value": ""
+        },
+        {
+          "type": "census",
+          "date": "17 DEC 1926",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "military",
+          "date": "12 NOV 1928",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "arrest",
+          "date": "5 JUN 1937",
+          "place": "Самара, Самарская губ.",
           "value": ""
         }
       ],
@@ -2716,117 +1191,13 @@ window.CORE_DATA = {
           "value": "домохозяйка"
         }
       ],
-      "maiden_surname": "Петрова"
-    },
-    "I84": {
-      "id": "I84",
-      "name": "Надежда Егоровна Петрова",
-      "given": "Надежда Егоровна",
-      "surname": "Петрова",
-      "sex": "F",
-      "birth_date": "9 NOV 1942",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "12 NOV 2015",
-      "death_place": "с. Красный Яр, Самарская губ.",
-      "famc": [
-        "F14"
-      ],
-      "fams": [],
-      "events": [
-        {
-          "type": "birth",
-          "date": "9 NOV 1942",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "12 NOV 2015",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "мещанин"
-        }
-      ],
-      "maiden_surname": "Петрова"
-    },
-    "I56": {
-      "id": "I56",
-      "name": "Ольга Петровна Петрова",
-      "given": "Ольга Петровна",
-      "surname": "Петрова",
-      "sex": "F",
-      "birth_date": "2 JUL 1941",
-      "birth_place": "Казань, Казанская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F9"
-      ],
-      "fams": [],
-      "events": [
-        {
-          "type": "birth",
-          "date": "2 JUL 1941",
-          "place": "Казань, Казанская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Петрова"
-    },
-    "I43": {
-      "id": "I43",
-      "name": "Михаил Дмитриевич Петров",
-      "given": "Михаил Дмитриевич",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "9 APR 1913",
-      "birth_place": "Москва",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F8"
-      ],
-      "fams": [
-        "F18"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "9 APR 1913",
-          "place": "Москва",
-          "value": ""
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I27": {
-      "id": "I27",
-      "name": "Елена Михайловна Морозова",
-      "given": "Елена Михайловна",
-      "surname": "Морозова",
-      "sex": "F",
-      "birth_date": "8 NOV 1912",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "",
-      "death_place": "",
-      "famc": [
-        "F5"
-      ],
-      "fams": [],
-      "events": [
-        {
-          "type": "birth",
-          "date": "8 NOV 1912",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Морозова"
+      "maiden_surname": "Петрова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "В записи Надежда Павловна Петрова — домохозяйка. Родилась в октябре 1940 года в Самаре. Супруг Иван Петрович Иванов — из Санкт-Петербурга. Умерла в декабре 2015 года в Самаре."
+        ]
+      }
     },
     "I29": {
       "id": "I29",
@@ -2850,71 +1221,183 @@ window.CORE_DATA = {
           "date": "5 NOV 1911",
           "place": "с. Красный Яр, Самарская губ.",
           "value": ""
+        },
+        {
+          "type": "relocation",
+          "date": "1 JUN 1940",
+          "place": "Самара, Самарская губ.",
+          "value": ""
         }
       ],
-      "maiden_surname": ""
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Павел Николаевич Петров родился в ноябре 1911 года в селе Красный Яр. Супруга Ирина Алексеевна Смирнова — сызранская. Занятия в записи нет; дату смерти не ставим. Дети — Михаил, Надежда и Яков Павловичи."
+        ]
+      }
     },
-    "I58": {
-      "id": "I58",
-      "name": "Павел Петрович Смирнов",
-      "given": "Павел Петрович",
-      "surname": "Смирнов",
-      "sex": "M",
-      "birth_date": "5 JAN 1937",
-      "birth_place": "Сызрань, Симбирская губ.",
-      "death_date": "11 OCT 1999",
-      "death_place": "Сызрань, Симбирская губ.",
+    "I50": {
+      "id": "I50",
+      "name": "Ульяна Фёдоровна Иванова",
+      "given": "Ульяна Фёдоровна",
+      "surname": "Иванова",
+      "sex": "F",
+      "birth_date": "24 SEP 1911",
+      "birth_place": "Казань, Казанская губ.",
+      "death_date": "9 FEB 1990",
+      "death_place": "Казань, Казанская губ.",
       "famc": [],
       "fams": [
-        "F24"
+        "F20"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "5 JAN 1937",
-          "place": "Сызрань, Симбирская губ.",
+          "date": "24 SEP 1911",
+          "place": "Казань, Казанская губ.",
           "value": ""
         },
         {
           "type": "death",
-          "date": "11 OCT 1999",
-          "place": "Сызрань, Симбирская губ.",
+          "date": "9 FEB 1990",
+          "place": "Казань, Казанская губ.",
           "value": ""
         }
       ],
-      "maiden_surname": ""
+      "maiden_surname": "Иванова"
     },
-    "I44": {
-      "id": "I44",
-      "name": "Алексей Дмитриевич Петров",
-      "given": "Алексей Дмитриевич",
+    "I45": {
+      "id": "I45",
+      "name": "Роман Дмитриевич Петров",
+      "given": "Роман Дмитриевич",
       "surname": "Петров",
       "sex": "M",
-      "birth_date": "23 AUG 1909",
-      "birth_place": "Москва",
+      "birth_date": "26 OCT 1910",
+      "birth_place": "Бугуруслан, Самарская губ.",
       "death_date": "",
       "death_place": "",
       "famc": [
         "F8"
       ],
       "fams": [
-        "F19"
+        "F20"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "23 AUG 1909",
-          "place": "Москва",
+          "date": "26 OCT 1910",
+          "place": "Бугуруслан, Самарская губ.",
           "value": ""
         },
         {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "домохозяйка"
+          "type": "baptism",
+          "date": "10 MAR 1910",
+          "place": "церковь Рождества Христова, с. Рождествено",
+          "value": ""
+        },
+        {
+          "type": "relocation",
+          "date": "3 MAY 1931",
+          "place": "Казань, Казанская губ.",
+          "value": ""
         }
       ],
       "maiden_surname": ""
+    },
+    "I14": {
+      "id": "I14",
+      "name": "Тимофей Иванович Соколов",
+      "given": "Тимофей Иванович",
+      "surname": "Соколов",
+      "sex": "M",
+      "birth_date": "20 SEP 1879",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F3"
+      ],
+      "fams": [
+        "F7"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "20 SEP 1879",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "baptism",
+          "date": "27 FEB 1879",
+          "place": "Казанский собор, Самара",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "10 MAY 1915",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "confirmation",
+          "date": "12 OCT 1894",
+          "place": "Казанский собор, Самара",
+          "value": ""
+        },
+        {
+          "type": "education",
+          "date": "15 AUG 1892",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": "приходская школа"
+        },
+        {
+          "type": "census",
+          "date": "28 JAN 1897",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "relocation",
+          "date": "10 MAR 1924",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I91": {
+      "id": "I91",
+      "name": "Ирина Михайловна Попова",
+      "given": "Ирина Михайловна",
+      "surname": "Попова",
+      "sex": "F",
+      "birth_date": "2 MAY 1946",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "15 APR 2015",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "famc": [
+        "F15"
+      ],
+      "fams": [
+        "F38"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "2 MAY 1946",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "15 APR 2015",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Попова"
     },
     "I80": {
       "id": "I80",
@@ -2952,185 +1435,35 @@ window.CORE_DATA = {
       ],
       "maiden_surname": "Соколова"
     },
-    "I63": {
-      "id": "I63",
-      "name": "Прасковья Васильевна Волкова",
-      "given": "Прасковья Васильевна",
-      "surname": "Волкова",
-      "sex": "F",
-      "birth_date": "28 AUG 1939",
-      "birth_place": "Сызрань, Симбирская губ.",
-      "death_date": "3 OCT 1980",
-      "death_place": "Сызрань, Симбирская губ.",
+    "I75": {
+      "id": "I75",
+      "name": "Иван Петрович Иванов",
+      "given": "Иван Петрович",
+      "surname": "Иванов",
+      "sex": "M",
+      "birth_date": "26 OCT 1939",
+      "birth_place": "Санкт-Петербург",
+      "death_date": "7 NOV 1994",
+      "death_place": "Санкт-Петербург",
       "famc": [],
       "fams": [
-        "F26"
+        "F31"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "28 AUG 1939",
-          "place": "Сызрань, Симбирская губ.",
+          "date": "26 OCT 1939",
+          "place": "Санкт-Петербург",
           "value": ""
         },
         {
           "type": "death",
-          "date": "3 OCT 1980",
-          "place": "Сызрань, Симбирская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Волкова"
-    },
-    "I35": {
-      "id": "I35",
-      "name": "Ольга Тимофеевна Петрова",
-      "given": "Ольга Тимофеевна",
-      "surname": "Петрова",
-      "sex": "F",
-      "birth_date": "27 NOV 1907",
-      "birth_place": "с. Красный Яр, Самарская губ.",
-      "death_date": "17 AUG 1970",
-      "death_place": "с. Красный Яр, Самарская губ.",
-      "famc": [
-        "F7"
-      ],
-      "fams": [
-        "F15"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "27 NOV 1907",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        },
-        {
-          "type": "baptism",
-          "date": "25 JAN 1907",
-          "place": "Казанский собор, Самара",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "17 AUG 1970",
-          "place": "с. Красный Яр, Самарская губ.",
-          "value": ""
-        }
-      ],
-      "maiden_surname": "Соколова"
-    },
-    "I19": {
-      "id": "I19",
-      "name": "Пётр Григорьевич Петров",
-      "given": "Пётр Григорьевич",
-      "surname": "Петров",
-      "sex": "M",
-      "birth_date": "19 FEB 1906",
-      "birth_place": "Казань, Казанская губ.",
-      "death_date": "5 JAN 1946",
-      "death_place": "Казань, Казанская губ.",
-      "famc": [
-        "F4"
-      ],
-      "fams": [
-        "F9"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "19 FEB 1906",
-          "place": "Казань, Казанская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "5 JAN 1946",
-          "place": "Казань, Казанская губ.",
-          "value": ""
-        },
-        {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "солдат"
-        }
-      ],
-      "maiden_surname": ""
-    },
-    "I16": {
-      "id": "I16",
-      "name": "Дмитрий Иванович Соколов",
-      "given": "Дмитрий Иванович",
-      "surname": "Соколов",
-      "sex": "M",
-      "birth_date": "9 MAR 1885",
-      "birth_place": "Москва",
-      "death_date": "5 DEC 1945",
-      "death_place": "Москва",
-      "famc": [
-        "F3"
-      ],
-      "fams": [
-        "F8"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "9 MAR 1885",
-          "place": "Москва",
-          "value": ""
-        },
-        {
-          "type": "baptism",
-          "date": "18 JAN 1885",
-          "place": "Вознесенский собор, Самара",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "5 DEC 1945",
-          "place": "Москва",
+          "date": "7 NOV 1994",
+          "place": "Санкт-Петербург",
           "value": ""
         }
       ],
       "maiden_surname": ""
-    },
-    "I65": {
-      "id": "I65",
-      "name": "Ирина Ивановна Волкова",
-      "given": "Ирина Ивановна",
-      "surname": "Волкова",
-      "sex": "F",
-      "birth_date": "25 FEB 1941",
-      "birth_place": "Симбирск, Симбирская губ.",
-      "death_date": "15 FEB 1988",
-      "death_place": "Симбирск, Симбирская губ.",
-      "famc": [],
-      "fams": [
-        "F28"
-      ],
-      "events": [
-        {
-          "type": "birth",
-          "date": "25 FEB 1941",
-          "place": "Симбирск, Симбирская губ.",
-          "value": ""
-        },
-        {
-          "type": "death",
-          "date": "15 FEB 1988",
-          "place": "Симбирск, Симбирская губ.",
-          "value": ""
-        },
-        {
-          "type": "occupation",
-          "date": "",
-          "place": "",
-          "value": "купец"
-        }
-      ],
-      "maiden_surname": "Волкова"
     },
     "I24": {
       "id": "I24",
@@ -3170,6 +1503,2653 @@ window.CORE_DATA = {
           "date": "",
           "place": "",
           "value": "крестьянин"
+        },
+        {
+          "type": "burial",
+          "date": "10 MAR 1953",
+          "place": "Казанский собор, Самара",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Крестьянин Илья Михайлович Морозов родился в феврале 1913 года в Самаре. Сын Дарьи Ивановны Соколовой и Михаила Павловича Морозова. Супруги в записи нет. Умер в марте 1953 года в Самаре."
+        ]
+      }
+    },
+    "I23": {
+      "id": "I23",
+      "name": "Дмитрий Кузьмич Морозов",
+      "given": "Дмитрий Кузьмич",
+      "surname": "Морозов",
+      "sex": "M",
+      "birth_date": "10 JUL 1916",
+      "birth_place": "Казань, Казанская губ.",
+      "death_date": "20 JAN 1967",
+      "death_place": "Казань, Казанская губ.",
+      "famc": [],
+      "fams": [
+        "F10"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "10 JUL 1916",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "20 JAN 1967",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "22 JAN 1967",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "military",
+          "date": "10 JUL 1936",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "war",
+          "date": "22 JUN 1941",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Дмитрий Кузьмич Морозов — казанский: июль 1916 — январь 1967. Супруга Дарья Григорьевна Петрова связала его с ветвью Петра Григорьевича. Трое детей — Михаил, Прасковья и Яков. Занятия в записи нет."
+        ]
+      }
+    },
+    "I51": {
+      "id": "I51",
+      "name": "Ольга Сергеевна Соколова",
+      "given": "Ольга Сергеевна",
+      "surname": "Соколова",
+      "sex": "F",
+      "birth_date": "11 JUL 1912",
+      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "death_date": "9 SEP 1968",
+      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "famc": [],
+      "fams": [
+        "F21"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "11 JUL 1912",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "9 SEP 1968",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "11 SEP 1968",
+          "place": "церковь Рождества Христова, с. Рождествено",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Соколова"
+    },
+    "I92": {
+      "id": "I92",
+      "name": "Яков Михайлович Попов",
+      "given": "Яков Михайлович",
+      "surname": "Попов",
+      "sex": "M",
+      "birth_date": "28 APR 1944",
+      "birth_place": "Москва",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F15"
+      ],
+      "fams": [
+        "F39"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "28 APR 1944",
+          "place": "Москва",
+          "value": ""
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I53": {
+      "id": "I53",
+      "name": "Пётр Петрович Петров",
+      "given": "Пётр Петрович",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "11 JUN 1939",
+      "birth_place": "Казань, Казанская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F9"
+      ],
+      "fams": [
+        "F23"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "11 JUN 1939",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "20 MAR 1970",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "education",
+          "date": "12 SEP 1956",
+          "place": "Казань, Казанская губ.",
+          "value": "средняя школа"
+        },
+        {
+          "type": "relocation",
+          "date": "8 AUG 1962",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "long",
+        "paragraphs": [
+          "Пётр Петрович Петров родился в июне 1939 года в Казани, Казанская губерния. Отцом его был Пётр Григорьевич Петров, матерью — Ирина Николаевна Кузнецова. Детство совпало с войной: город держал тыл, а в доме считали дни писем. В январе 1946 года отца не стало в той же Казани; Петру не было ещё семи лет. Мать, урождённая в Москве, пережила мужа на два десятилетия и умерла в августе 1968 года — снова в Москве. Рядом росли Мария, Михаил и Ольга: четверо детей одной пары, с местами рождения в Казани, Самаре и селе Красный Яр.",
+          "Супруга Петра — Анна Павловна Иванова, тоже казанская, младше его на два года. Отдельного занятия в записи нет: он вёл жизнь в семье, без должности в росписи. Казань осталась и местом рождения, и привычным горизонтом. Сестра Мария связана с Самарой и с Павлом Петровичем Смирновым. Брат Михаил остался при Красном Яре и при Ульяне Егоровне Кузнецовой. Ольга в этой ветви без супруга. От Петра удобно смотреть вверх — к Тихону Егоровичу Петрову — и в стороны, к Соколовым и Морозовым."
+        ]
+      }
+    },
+    "I31": {
+      "id": "I31",
+      "name": "Иван Николаевич Петров",
+      "given": "Иван Николаевич",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "23 MAY 1912",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F6"
+      ],
+      "fams": [
+        "F13"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "23 MAY 1912",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "relocation",
+          "date": "21 NOV 1939",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "В мае 1912 года в селе Красный Яр родился Иван Николаевич Петров. Супруга Софья Романовна Иванова — из Сызрани. Занятия нет; даты смерти нет. Дети — Николай, Прасковья и Илья Ивановичи."
+        ]
+      }
+    },
+    "I66": {
+      "id": "I66",
+      "name": "Надежда Павловна Петрова",
+      "given": "Надежда Павловна",
+      "surname": "Петрова",
+      "sex": "F",
+      "birth_date": "2 JAN 1944",
+      "birth_place": "Самара, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F11"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "2 JAN 1944",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "купец"
+        }
+      ],
+      "maiden_surname": "Морозова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Надежда Павловна Петрова в записи — купец. Родилась в январе 1944 года в Самаре, дочь Павла Михайловича и Ульяны Михайловны. Супруга нет; даты смерти нет."
+        ]
+      }
+    },
+    "I33": {
+      "id": "I33",
+      "name": "Софья Романовна Иванова",
+      "given": "Софья Романовна",
+      "surname": "Иванова",
+      "sex": "F",
+      "birth_date": "11 DEC 1915",
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_date": "3 JAN 1985",
+      "death_place": "Сызрань, Симбирская губ.",
+      "famc": [],
+      "fams": [
+        "F13"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "11 DEC 1915",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "3 JAN 1985",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Иванова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Софья Романовна Иванова родилась в декабре 1915 года в Сызрани. Супруг Иван Николаевич Петров пришёл из Красного Яра. Умерла в январе 1985 года в Сызрани. Занятия в записи нет; трое детей — Николай, Прасковья и Илья."
+        ]
+      }
+    },
+    "I83": {
+      "id": "I83",
+      "name": "Сергей Егорович Петров",
+      "given": "Сергей Егорович",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "9 JAN 1940",
+      "birth_place": "Санкт-Петербург",
+      "death_date": "12 AUG 1979",
+      "death_place": "Санкт-Петербург",
+      "famc": [
+        "F14"
+      ],
+      "fams": [
+        "F36"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "9 JAN 1940",
+          "place": "Санкт-Петербург",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "12 AUG 1979",
+          "place": "Санкт-Петербург",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "14 AUG 1979",
+          "place": "Санкт-Петербург",
+          "value": ""
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I70": {
+      "id": "I70",
+      "name": "Варвара Егоровна Кузнецова",
+      "given": "Варвара Егоровна",
+      "surname": "Кузнецова",
+      "sex": "F",
+      "birth_date": "15 FEB 1952",
+      "birth_place": "Москва",
+      "death_date": "10 OCT 2012",
+      "death_place": "Москва",
+      "famc": [],
+      "fams": [
+        "F29"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "15 FEB 1952",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "10 OCT 2012",
+          "place": "Москва",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Кузнецова"
+    },
+    "I35": {
+      "id": "I35",
+      "name": "Ольга Тимофеевна Петрова",
+      "given": "Ольга Тимофеевна",
+      "surname": "Петрова",
+      "sex": "F",
+      "birth_date": "27 NOV 1907",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "17 AUG 1970",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "famc": [
+        "F7"
+      ],
+      "fams": [
+        "F15"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "27 NOV 1907",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "baptism",
+          "date": "25 JAN 1907",
+          "place": "Казанский собор, Самара",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "17 AUG 1970",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "19 AUG 1970",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "confirmation",
+          "date": "14 DEC 1922",
+          "place": "Казанский собор, Самара",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Соколова"
+    },
+    "I74": {
+      "id": "I74",
+      "name": "Дарья Григорьевна Морозова",
+      "given": "Дарья Григорьевна",
+      "surname": "Морозова",
+      "sex": "F",
+      "birth_date": "16 DEC 1944",
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_date": "25 MAY 1989",
+      "death_place": "Сызрань, Симбирская губ.",
+      "famc": [],
+      "fams": [
+        "F30"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "16 DEC 1944",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "25 MAY 1989",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Морозова"
+    },
+    "I32": {
+      "id": "I32",
+      "name": "Ирина Алексеевна Смирнова",
+      "given": "Ирина Алексеевна",
+      "surname": "Смирнова",
+      "sex": "F",
+      "birth_date": "16 SEP 1909",
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_date": "2 OCT 1981",
+      "death_place": "Сызрань, Симбирская губ.",
+      "famc": [],
+      "fams": [
+        "F12"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "16 SEP 1909",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "2 OCT 1981",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "4 OCT 1981",
+          "place": "церковь Николая Чудотворца, Сызрань",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "7 JUL 1940",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Смирнова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Сызрань, сентябрь 1909 года: родилась Ирина Алексеевна Смирнова. Супруг Павел Николаевич Петров — из Красного Яра; село и уездный город сошлись в одном доме. Умерла в октябре 1981 года в Сызрани. Занятия нет."
+        ]
+      }
+    },
+    "I73": {
+      "id": "I73",
+      "name": "Яков Павлович Петров",
+      "given": "Яков Павлович",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "9 JUL 1947",
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F12"
+      ],
+      "fams": [
+        "F32"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "9 JUL 1947",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "baptism",
+          "date": "25 NOV 1947",
+          "place": "церковь Рождества Христова, с. Рождествено",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Яков Павлович Петров родился в июле 1947 года в Сызрани, в городе матери Ирины Алексеевны. Супруга Екатерина Тихоновна Морозова — московская. Занятия нет; даты смерти нет."
+        ]
+      }
+    },
+    "I1": {
+      "id": "I1",
+      "name": "Тихон Егорович Петров",
+      "given": "Тихон Егорович",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "23 AUG 1820",
+      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "death_date": "26 OCT 1891",
+      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "famc": [],
+      "fams": [
+        "F1"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "23 AUG 1820",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "baptism",
+          "date": "24 MAR 1820",
+          "place": "Вознесенский собор, Самара",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "26 OCT 1891",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "28 OCT 1891",
+          "place": "церковь Рождества Христова, с. Рождествено",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "12 JUN 1850",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "confirmation",
+          "date": "14 SEP 1835",
+          "place": "церковь Рождества Христова, с. Рождествено",
+          "value": ""
+        },
+        {
+          "type": "education",
+          "date": "10 SEP 1832",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+          "value": "приходская школа"
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "long",
+        "paragraphs": [
+          "Тихон Егорович Петров родился в августе 1820 года в селе Рождествено Самарского уезда Самарской губернии. Супруга — Прасковья Васильевна Иванова, тоже рождественская, младше на пять лет. Дочери — Прасковья Тихоновна и Елена Тихоновна. Село жило хозяйством и церковным календарём; отдельного занятия у Тихона в записи нет. Он вёл хозяйство в Рождествено. Умер в октябре 1891 года там же, где родился.",
+          "Прасковья Васильевна пережила его и умерла в декабре 1898 года в том же селе. Прасковья Тихоновна вышла за Ивана Тимофеевича Соколова и ушла из жизни рано, в мае 1883 года. Елена Тихоновна в записи — купец; супруг её — Иван Михайлович Соколов. От Тихона тянется вся видимая глубина рода: Соколовы, Петровы, Морозовы. XIX век здесь — не роман, а роспись: даты, село, семья. В книге он дальний предок Петра Петровича."
+        ]
+      }
+    },
+    "I58": {
+      "id": "I58",
+      "name": "Павел Петрович Смирнов",
+      "given": "Павел Петрович",
+      "surname": "Смирнов",
+      "sex": "M",
+      "birth_date": "5 JAN 1937",
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_date": "11 OCT 1999",
+      "death_place": "Сызрань, Симбирская губ.",
+      "famc": [],
+      "fams": [
+        "F24"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "5 JAN 1937",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "11 OCT 1999",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Сызрань, январь 1937 года — начало жизни Павла Петровича Смирнова. Через брак с Марией Петровной Петровой он вошёл в казанско-самарскую ветвь. Умер в октябре 1999 года в Сызрани. Занятия в записи нет."
+        ]
+      }
+    },
+    "I18": {
+      "id": "I18",
+      "name": "Надежда Романовна Морозова",
+      "given": "Надежда Романовна",
+      "surname": "Морозова",
+      "sex": "F",
+      "birth_date": "11 AUG 1887",
+      "birth_place": "Бугуруслан, Самарская губ.",
+      "death_date": "27 FEB 1952",
+      "death_place": "Бугуруслан, Самарская губ.",
+      "famc": [],
+      "fams": [
+        "F8"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "11 AUG 1887",
+          "place": "Бугуруслан, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "baptism",
+          "date": "9 JAN 1887",
+          "place": "церковь Николая Чудотворца, Сызрань",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "27 FEB 1952",
+          "place": "Бугуруслан, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "учитель"
+        },
+        {
+          "type": "burial",
+          "date": "29 FEB 1952",
+          "place": "Бугуруслан, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "4 SEP 1925",
+          "place": "Бугуруслан, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "confirmation",
+          "date": "21 SEP 1902",
+          "place": "церковь Николая Чудотворца, Сызрань",
+          "value": ""
+        },
+        {
+          "type": "education",
+          "date": "1 SEP 1904",
+          "place": "Бугуруслан, Самарская губ.",
+          "value": "гимназия"
+        },
+        {
+          "type": "census",
+          "date": "17 DEC 1926",
+          "place": "Бугуруслан, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "arrest",
+          "date": "20 NOV 1937",
+          "place": "Бугуруслан, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Морозова"
+    },
+    "I60": {
+      "id": "I60",
+      "name": "Михаил Дмитриевич Морозов",
+      "given": "Михаил Дмитриевич",
+      "surname": "Морозов",
+      "sex": "M",
+      "birth_date": "28 JUL 1935",
+      "birth_place": "Самара, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F10"
+      ],
+      "fams": [
+        "F26"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "28 JUL 1935",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "учитель"
+        },
+        {
+          "type": "residence",
+          "date": "12 APR 1965",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "education",
+          "date": "1 SEP 1952",
+          "place": "Самара, Самарская губ.",
+          "value": "педучилище"
+        },
+        {
+          "type": "relocation",
+          "date": "5 SEP 1961",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Учитель Михаил Дмитриевич Морозов родился в июле 1935 года в Самаре. Отец — Дмитрий Кузьмич, мать — Дарья Григорьевна Петрова. Супруга Прасковья Васильевна Волкова — из Сызрани. Даты смерти в записи нет."
+        ]
+      }
+    },
+    "I95": {
+      "id": "I95",
+      "name": "Дарья Николаевна Иванова",
+      "given": "Дарья Николаевна",
+      "surname": "Иванова",
+      "sex": "F",
+      "birth_date": "21 NOV 1946",
+      "birth_place": "Симбирск, Симбирская губ.",
+      "death_date": "2 JAN 1996",
+      "death_place": "Симбирск, Симбирская губ.",
+      "famc": [],
+      "fams": [
+        "F39"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "21 NOV 1946",
+          "place": "Симбирск, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "2 JAN 1996",
+          "place": "Симбирск, Симбирская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Иванова"
+    },
+    "I90": {
+      "id": "I90",
+      "name": "Наталья Михайловна Попова",
+      "given": "Наталья Михайловна",
+      "surname": "Попова",
+      "sex": "F",
+      "birth_date": "24 DEC 1946",
+      "birth_place": "Москва",
+      "death_date": "20 AUG 2007",
+      "death_place": "Москва",
+      "famc": [
+        "F15"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "24 DEC 1946",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "baptism",
+          "date": "21 JUL 1946",
+          "place": "церковь Рождества Христова, с. Рождествено",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "20 AUG 2007",
+          "place": "Москва",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Попова"
+    },
+    "I96": {
+      "id": "I96",
+      "name": "Тихон Дмитриевич Петров",
+      "given": "Тихон Дмитриевич",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "5 APR 1944",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F16"
+      ],
+      "fams": [
+        "F40"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "5 APR 1944",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I16": {
+      "id": "I16",
+      "name": "Дмитрий Иванович Соколов",
+      "given": "Дмитрий Иванович",
+      "surname": "Соколов",
+      "sex": "M",
+      "birth_date": "9 MAR 1885",
+      "birth_place": "Москва",
+      "death_date": "5 DEC 1945",
+      "death_place": "Москва",
+      "famc": [
+        "F3"
+      ],
+      "fams": [
+        "F8"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "9 MAR 1885",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "baptism",
+          "date": "18 JAN 1885",
+          "place": "Вознесенский собор, Самара",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "5 DEC 1945",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "7 DEC 1945",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "confirmation",
+          "date": "18 APR 1900",
+          "place": "Вознесенский собор, Самара",
+          "value": ""
+        },
+        {
+          "type": "military",
+          "date": "10 JUN 1905",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "war",
+          "date": "1 AUG 1914",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "arrest",
+          "date": "12 MAR 1938",
+          "place": "Москва",
+          "value": ""
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I89": {
+      "id": "I89",
+      "name": "Мария Михайловна Попова",
+      "given": "Мария Михайловна",
+      "surname": "Попова",
+      "sex": "F",
+      "birth_date": "23 DEC 1947",
+      "birth_place": "Москва",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F15"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "23 DEC 1947",
+          "place": "Москва",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Попова"
+    },
+    "I71": {
+      "id": "I71",
+      "name": "Михаил Павлович Петров",
+      "given": "Михаил Павлович",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "23 JUL 1941",
+      "birth_place": "Самара, Самарская губ.",
+      "death_date": "4 AUG 1961",
+      "death_place": "Самара, Самарская губ.",
+      "famc": [
+        "F12"
+      ],
+      "fams": [
+        "F30"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "23 JUL 1941",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "baptism",
+          "date": "7 MAY 1941",
+          "place": "церковь Николая Чудотворца, Сызрань",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "4 AUG 1961",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "6 AUG 1961",
+          "place": "Вознесенский собор, Самара",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Михаил Павлович Петров родился в июле 1941 года в Самаре. Супруга Дарья Григорьевна Морозова — сызранская. Умер в августе 1961 года в Самаре, едва перешагнув двадцать лет. Занятия в записи нет."
+        ]
+      }
+    },
+    "I99": {
+      "id": "I99",
+      "name": "Кузьма Николаевич Петров",
+      "given": "Кузьма Николаевич",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "5 MAR 1936",
+      "birth_place": "Самара, Самарская губ.",
+      "death_date": "4 MAR 2009",
+      "death_place": "Самара, Самарская губ.",
+      "famc": [
+        "F17"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "5 MAR 1936",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "4 MAR 2009",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "6 MAR 2009",
+          "place": "Казанский собор, Самара",
+          "value": ""
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I9": {
+      "id": "I9",
+      "name": "Николай Иванович Соколов",
+      "given": "Николай Иванович",
+      "surname": "Соколов",
+      "sex": "M",
+      "birth_date": "13 APR 1887",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "22 MAY 1944",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "famc": [
+        "F2"
+      ],
+      "fams": [
+        "F6"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "13 APR 1887",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "22 MAY 1944",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "24 MAY 1944",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "military",
+          "date": "3 APR 1908",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "war",
+          "date": "22 JUN 1941",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Село Красный Яр держит Николая Ивановича Соколова: апрель 1887 — май 1944. Супруга Елена Ильинична Морозова тоже красноярская. Война дошла и до села; отдельного занятия в росписи нет. Дети — Павел, Прасковья и Иван Николаевичи."
+        ]
+      }
+    },
+    "I28": {
+      "id": "I28",
+      "name": "Ульяна Михайловна Морозова",
+      "given": "Ульяна Михайловна",
+      "surname": "Морозова",
+      "sex": "F",
+      "birth_date": "19 NOV 1911",
+      "birth_place": "Казань, Казанская губ.",
+      "death_date": "14 APR 1967",
+      "death_place": "Казань, Казанская губ.",
+      "famc": [],
+      "fams": [
+        "F11"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "19 NOV 1911",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "14 APR 1967",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "мещанин"
+        },
+        {
+          "type": "burial",
+          "date": "16 APR 1967",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "В записи Ульяна Михайловна Морозова — мещанин. Родилась в ноябре 1911 года в Казани, умерла в апреле 1967-го там же. Супруг Павел Михайлович Морозов самарский. Четверо детей росли уже в самарском круге мужа."
+        ]
+      }
+    },
+    "I41": {
+      "id": "I41",
+      "name": "Ульяна Яковлевна Кузнецова",
+      "given": "Ульяна Яковлевна",
+      "surname": "Кузнецова",
+      "sex": "F",
+      "birth_date": "22 JAN 1914",
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_date": "14 AUG 1963",
+      "death_place": "Сызрань, Симбирская губ.",
+      "famc": [],
+      "fams": [
+        "F16"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "22 JAN 1914",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "14 AUG 1963",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "солдат"
+        },
+        {
+          "type": "burial",
+          "date": "16 AUG 1963",
+          "place": "церковь Николая Чудотворца, Сызрань",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Кузнецова"
+    },
+    "I11": {
+      "id": "I11",
+      "name": "Варвара Алексеевна Иванова",
+      "given": "Варвара Алексеевна",
+      "surname": "Иванова",
+      "sex": "F",
+      "birth_date": "18 DEC 1891",
+      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "death_date": "15 DEC 1945",
+      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "famc": [],
+      "fams": [
+        "F4"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "18 DEC 1891",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "15 DEC 1945",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "17 DEC 1945",
+          "place": "церковь Рождества Христова, с. Рождествено",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Иванова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Село Рождествено Самарского уезда — место рождения Варвары Алексеевны Ивановой (декабрь 1891). Супруг, Григорий Иванович Соколов, был казанским; его не стало в апреле 1919 года. Она умерла в декабре 1945 года в том же Рождествено, где начиналась жизнь. Занятия в записи нет: дом и дети — Пётр, Дарья и Иван Григорьевичи."
+        ]
+      }
+    },
+    "I63": {
+      "id": "I63",
+      "name": "Прасковья Васильевна Волкова",
+      "given": "Прасковья Васильевна",
+      "surname": "Волкова",
+      "sex": "F",
+      "birth_date": "28 AUG 1939",
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_date": "3 OCT 1980",
+      "death_place": "Сызрань, Симбирская губ.",
+      "famc": [],
+      "fams": [
+        "F26"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "28 AUG 1939",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "3 OCT 1980",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Волкова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Прасковья Васильевна Волкова родилась в августе 1939 года в Сызрани. Супруг Михаил Дмитриевич Морозов — самарский учитель. Умерла в октябре 1980 года в Сызрани. Занятия в записи нет."
+        ]
+      }
+    },
+    "I44": {
+      "id": "I44",
+      "name": "Алексей Дмитриевич Петров",
+      "given": "Алексей Дмитриевич",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "23 AUG 1909",
+      "birth_place": "Москва",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F8"
+      ],
+      "fams": [
+        "F19"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "23 AUG 1909",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "домохозяйка"
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I39": {
+      "id": "I39",
+      "name": "Прасковья Михайловна Смирнова",
+      "given": "Прасковья Михайловна",
+      "surname": "Смирнова",
+      "sex": "F",
+      "birth_date": "13 NOV 1904",
+      "birth_place": "Санкт-Петербург",
+      "death_date": "2 SEP 1970",
+      "death_place": "Санкт-Петербург",
+      "famc": [],
+      "fams": [
+        "F14"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "13 NOV 1904",
+          "place": "Санкт-Петербург",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "2 SEP 1970",
+          "place": "Санкт-Петербург",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "4 SEP 1970",
+          "place": "Санкт-Петербург",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "22 NOV 1930",
+          "place": "Санкт-Петербург",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Смирнова"
+    },
+    "I59": {
+      "id": "I59",
+      "name": "Ульяна Егоровна Кузнецова",
+      "given": "Ульяна Егоровна",
+      "surname": "Кузнецова",
+      "sex": "F",
+      "birth_date": "4 AUG 1947",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "1 AUG 2015",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "famc": [],
+      "fams": [
+        "F25"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "4 AUG 1947",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "1 AUG 2015",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Кузнецова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Ульяна Егоровна Кузнецова осталась при селе Красный Яр: родилась в августе 1947 года, умерла в августе 2015-го там же. Супруг — Михаил Петрович Петров. Занятия нет; жизнь в семье, в том же селе, что и муж."
+        ]
+      }
+    },
+    "I21": {
+      "id": "I21",
+      "name": "Иван Григорьевич Петров",
+      "given": "Иван Григорьевич",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "20 OCT 1917",
+      "birth_place": "Казань, Казанская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F4"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "20 OCT 1917",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "military",
+          "date": "20 OCT 1938",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Иван Григорьевич Петров родился в октябре 1917 года в Казани. Брат Петра Григорьевича и Дарьи Григорьевны, сын Григория Ивановича Соколова и Варвары Алексеевны. Супруги и занятия в записи нет; даты смерти нет."
+        ]
+      }
+    },
+    "I81": {
+      "id": "I81",
+      "name": "Дмитрий Егорович Петров",
+      "given": "Дмитрий Егорович",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "24 MAY 1945",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F14"
+      ],
+      "fams": [
+        "F34"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "24 MAY 1945",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I55": {
+      "id": "I55",
+      "name": "Михаил Петрович Петров",
+      "given": "Михаил Петрович",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "19 APR 1943",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F9"
+      ],
+      "fams": [
+        "F25"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "19 APR 1943",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "relocation",
+          "date": "10 OCT 1966",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "В апреле 1943 года в селе Красный Яр Самарской губернии родился Михаил Петрович Петров. Отец — солдат Пётр Григорьевич, мать — Ирина Николаевна Кузнецова. Супруга Ульяна Егоровна Кузнецова тоже красноярская. Занятия в росписи нет; дату смерти не ставим."
+        ]
+      }
+    },
+    "I97": {
+      "id": "I97",
+      "name": "Прасковья Дмитриевна Петрова",
+      "given": "Прасковья Дмитриевна",
+      "surname": "Петрова",
+      "sex": "F",
+      "birth_date": "7 SEP 1946",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F16"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "7 SEP 1946",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Петрова"
+    },
+    "I6": {
+      "id": "I6",
+      "name": "Иван Михайлович Соколов",
+      "given": "Иван Михайлович",
+      "surname": "Соколов",
+      "sex": "M",
+      "birth_date": "1 SEP 1856",
+      "birth_place": "Москва",
+      "death_date": "3 APR 1940",
+      "death_place": "Москва",
+      "famc": [],
+      "fams": [
+        "F3"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1 SEP 1856",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "3 APR 1940",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "5 APR 1940",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "15 AUG 1890",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "census",
+          "date": "28 JAN 1897",
+          "place": "Москва",
+          "value": ""
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I8": {
+      "id": "I8",
+      "name": "Дарья Ивановна Соколова",
+      "given": "Дарья Ивановна",
+      "surname": "Соколова",
+      "sex": "F",
+      "birth_date": "16 DEC 1882",
+      "birth_place": "Самара, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F2"
+      ],
+      "fams": [
+        "F5"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "16 DEC 1882",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "купец"
+        },
+        {
+          "type": "residence",
+          "date": "1 JUN 1910",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "divorce",
+          "date": "7 MAY 1924",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Соколова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "В записи Дарья Ивановна Соколова — купец. Родилась в декабре 1882 года в Самаре. Супруг Михаил Павлович Морозов — из Сызрани; дети Илья, Пелагея, Павел и Елена Михайловичи. Даты смерти нет."
+        ]
+      }
+    },
+    "I40": {
+      "id": "I40",
+      "name": "Михаил Тихонович Попов",
+      "given": "Михаил Тихонович",
+      "surname": "Попов",
+      "sex": "M",
+      "birth_date": "9 JUN 1905",
+      "birth_place": "Москва",
+      "death_date": "28 JUL 1945",
+      "death_place": "Москва",
+      "famc": [],
+      "fams": [
+        "F15"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "9 JUN 1905",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "28 JUL 1945",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "30 JUL 1945",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "war",
+          "date": "1 JUL 1941",
+          "place": "Москва",
+          "value": ""
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I52": {
+      "id": "I52",
+      "name": "Варвара Ильинична Иванова",
+      "given": "Варвара Ильинична",
+      "surname": "Иванова",
+      "sex": "F",
+      "birth_date": "24 MAY 1924",
+      "birth_place": "Бугуруслан, Самарская губ.",
+      "death_date": "15 MAR 1977",
+      "death_place": "Бугуруслан, Самарская губ.",
+      "famc": [],
+      "fams": [
+        "F22"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "24 MAY 1924",
+          "place": "Бугуруслан, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "baptism",
+          "date": "19 OCT 1924",
+          "place": "церковь Николая Чудотворца, Сызрань",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "15 MAR 1977",
+          "place": "Бугуруслан, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "17 MAR 1977",
+          "place": "Бугуруслан, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Иванова"
+    },
+    "I76": {
+      "id": "I76",
+      "name": "Екатерина Тихоновна Морозова",
+      "given": "Екатерина Тихоновна",
+      "surname": "Морозова",
+      "sex": "F",
+      "birth_date": "25 NOV 1949",
+      "birth_place": "Москва",
+      "death_date": "22 NOV 2015",
+      "death_place": "Москва",
+      "famc": [],
+      "fams": [
+        "F32"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "25 NOV 1949",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "22 NOV 2015",
+          "place": "Москва",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Морозова"
+    },
+    "I36": {
+      "id": "I36",
+      "name": "Василий Тимофеевич Петров",
+      "given": "Василий Тимофеевич",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "6 MAY 1910",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "21 JUL 1987",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "famc": [
+        "F7"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "6 MAY 1910",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "21 JUL 1987",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "9 MAY 1940",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "military",
+          "date": "6 MAY 1930",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I4": {
+      "id": "I4",
+      "name": "Елена Тихоновна Петрова",
+      "given": "Елена Тихоновна",
+      "surname": "Петрова",
+      "sex": "F",
+      "birth_date": "19 AUG 1856",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "11 JUL 1887",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "famc": [
+        "F1"
+      ],
+      "fams": [
+        "F3"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "19 AUG 1856",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "11 JUL 1887",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "купец"
+        },
+        {
+          "type": "burial",
+          "date": "13 JUL 1887",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Петрова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Елена Тихоновна Петрова в записи — купец. Родилась в августе 1856 года в селе Красный Яр, дочь Тихона Егоровича. Супруг Иван Михайлович Соколов — московский. Умерла в июле 1887 года в Красном Яре, молодой."
+        ]
+      }
+    },
+    "I15": {
+      "id": "I15",
+      "name": "Анна Ивановна Соколова",
+      "given": "Анна Ивановна",
+      "surname": "Соколова",
+      "sex": "F",
+      "birth_date": "6 JUN 1889",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F3"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "6 JUN 1889",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Соколова"
+    },
+    "I93": {
+      "id": "I93",
+      "name": "Елена Петровна Кузнецова",
+      "given": "Елена Петровна",
+      "surname": "Кузнецова",
+      "sex": "F",
+      "birth_date": "18 JUN 1943",
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_date": "12 NOV 1984",
+      "death_place": "Сызрань, Симбирская губ.",
+      "famc": [],
+      "fams": [
+        "F37"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "18 JUN 1943",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "12 NOV 1984",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "купец"
+        }
+      ],
+      "maiden_surname": "Кузнецова"
+    },
+    "I65": {
+      "id": "I65",
+      "name": "Ирина Ивановна Волкова",
+      "given": "Ирина Ивановна",
+      "surname": "Волкова",
+      "sex": "F",
+      "birth_date": "25 FEB 1941",
+      "birth_place": "Симбирск, Симбирская губ.",
+      "death_date": "15 FEB 1988",
+      "death_place": "Симбирск, Симбирская губ.",
+      "famc": [],
+      "fams": [
+        "F28"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "25 FEB 1941",
+          "place": "Симбирск, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "15 FEB 1988",
+          "place": "Симбирск, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "купец"
+        }
+      ],
+      "maiden_surname": "Волкова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Симбирск держит Ирину Ивановну Волкову: февраль 1941 — февраль 1988. В записи она купец. Супруг Яков Дмитриевич Морозов — казанский. Город рождения и город смерти совпадают."
+        ]
+      }
+    },
+    "I19": {
+      "id": "I19",
+      "name": "Пётр Григорьевич Петров",
+      "given": "Пётр Григорьевич",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "19 FEB 1906",
+      "birth_place": "Казань, Казанская губ.",
+      "death_date": "5 JAN 1946",
+      "death_place": "Казань, Казанская губ.",
+      "famc": [
+        "F4"
+      ],
+      "fams": [
+        "F9"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "19 FEB 1906",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "5 JAN 1946",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "солдат"
+        },
+        {
+          "type": "burial",
+          "date": "7 JAN 1946",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "relocation",
+          "date": "20 JUN 1928",
+          "place": "Москва",
+          "value": ""
+        },
+        {
+          "type": "military",
+          "date": "1 OCT 1926",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "war",
+          "date": "22 JUN 1941",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "long",
+        "paragraphs": [
+          "Пётр Григорьевич Петров родился в феврале 1906 года в Казани. Родители — Григорий Иванович Соколов и Варвара Алексеевна Иванова. В росписи он солдат. Супруга — Ирина Николаевна Кузнецова, московская. Дети — Пётр, Мария, Михаил и Ольга: старшая Мария родилась в Самаре, Михаил — в Красном Яре, Пётр и Ольга — в Казани. Война застала его уже отцом семейства.",
+          "Казань в те годы была тыловым городом, и солдатская служба могла увести далеко от дома. Он умер в январе 1946 года в Казани, не дожив до сорока лет. После войны дом держала Ирина. Сестра Дарья Григорьевна вышла за Дмитрия Кузьмича Морозова; брат Иван Григорьевич в записи без супруги. Линия Петра Григорьевича соединяет казанских Соколовых с московской Кузнецовой и снова возвращается к Казани. В книге рода он отец корня — Петра Петровича."
+        ]
+      }
+    },
+    "I20": {
+      "id": "I20",
+      "name": "Дарья Григорьевна Петрова",
+      "given": "Дарья Григорьевна",
+      "surname": "Петрова",
+      "sex": "F",
+      "birth_date": "3 MAY 1913",
+      "birth_place": "Казань, Казанская губ.",
+      "death_date": "18 FEB 1992",
+      "death_place": "Казань, Казанская губ.",
+      "famc": [
+        "F4"
+      ],
+      "fams": [
+        "F10"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "3 MAY 1913",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "18 FEB 1992",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "18 JUN 1955",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Соколова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Казань, май 1913 года: родилась Дарья Григорьевна Петрова, сестра Петра Григорьевича. Супруг — Дмитрий Кузьмич Морозов; дети — Михаил, Прасковья и Яков Дмитриевичи. Умерла в феврале 1992 года в Казани, прожив почти весь век в одном городе."
+        ]
+      }
+    },
+    "I10": {
+      "id": "I10",
+      "name": "Любовь Ивановна Соколова",
+      "given": "Любовь Ивановна",
+      "surname": "Соколова",
+      "sex": "F",
+      "birth_date": "18 AUG 1890",
+      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F2"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "18 AUG 1890",
+          "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Соколова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Любовь Ивановна Соколова родилась в августе 1890 года в селе Рождествено. Сестра Григория, Дарьи и Николая Ивановичей; супруга в записи нет. Занятия нет, даты смерти нет — в книге она остаётся при родном селе."
+        ]
+      }
+    },
+    "I25": {
+      "id": "I25",
+      "name": "Пелагея Михайловна Морозова",
+      "given": "Пелагея Михайловна",
+      "surname": "Морозова",
+      "sex": "F",
+      "birth_date": "1 MAR 1919",
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F5"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1 MAR 1919",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Морозова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Пелагея Михайловна Морозова родилась в марте 1919 года в Сызрани, в городе отца. Сестра Ильи, Павла и Елены Михайловичей. Супруга и занятия нет; даты смерти нет."
+        ]
+      }
+    },
+    "I77": {
+      "id": "I77",
+      "name": "Николай Иванович Петров",
+      "given": "Николай Иванович",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "4 NOV 1935",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "2 NOV 2015",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "famc": [
+        "F13"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "4 NOV 1935",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "2 NOV 2015",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "4 NOV 2015",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Николай Иванович Петров родился в ноябре 1935 года в селе Красный Яр. Сын Ивана Николаевича и Софьи Романовны. Супруга нет, занятия нет. Умер в ноябре 2015 года в Красном Яре, почти день в день с днём рождения."
+        ]
+      }
+    },
+    "I79": {
+      "id": "I79",
+      "name": "Илья Иванович Петров",
+      "given": "Илья Иванович",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "24 JUN 1947",
+      "birth_place": "Самара, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F13"
+      ],
+      "fams": [
+        "F33"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "24 JUN 1947",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Илья Иванович Петров родился в июне 1947 года в Самаре, не в Красном Яре брата и сестры. Супруга Ульяна Степановна Соколова — учитель из Санкт-Петербурга. Занятия в его записи нет; дату смерти не ставим."
+        ]
+      }
+    },
+    "I12": {
+      "id": "I12",
+      "name": "Михаил Павлович Морозов",
+      "given": "Михаил Павлович",
+      "surname": "Морозов",
+      "sex": "M",
+      "birth_date": "8 MAY 1882",
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_date": "18 DEC 1944",
+      "death_place": "Сызрань, Симбирская губ.",
+      "famc": [],
+      "fams": [
+        "F5"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "8 MAY 1882",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "baptism",
+          "date": "11 APR 1882",
+          "place": "церковь Рождества Христова, с. Рождествено",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "18 DEC 1944",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "20 DEC 1944",
+          "place": "церковь Николая Чудотворца, Сызрань",
+          "value": ""
+        },
+        {
+          "type": "confirmation",
+          "date": "15 JUN 1897",
+          "place": "церковь Николая Чудотворца, Сызрань",
+          "value": ""
+        },
+        {
+          "type": "relocation",
+          "date": "2 OCT 1906",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "military",
+          "date": "15 MAY 1904",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        },
+        {
+          "type": "war",
+          "date": "15 JUN 1915",
+          "place": "Сызрань, Симбирская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Сызрань держит Михаила Павловича Морозова: май 1882 — декабрь 1944. Супруга Дарья Ивановна Соколова, самарская купчиха в записи рода. Военные годы он дожил в родном городе. Четверо детей — Илья, Пелагея, Павел и Елена."
+        ]
+      }
+    },
+    "I17": {
+      "id": "I17",
+      "name": "Зинаида Сергеевна Попова",
+      "given": "Зинаида Сергеевна",
+      "surname": "Попова",
+      "sex": "F",
+      "birth_date": "4 AUG 1880",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "10 OCT 1936",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "famc": [],
+      "fams": [
+        "F7"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "4 AUG 1880",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "10 OCT 1936",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "12 OCT 1936",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Попова"
+    },
+    "I38": {
+      "id": "I38",
+      "name": "Николай Тимофеевич Петров",
+      "given": "Николай Тимофеевич",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "11 MAR 1921",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F7"
+      ],
+      "fams": [
+        "F17"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "11 MAR 1921",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "military",
+          "date": "11 MAR 1941",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I94": {
+      "id": "I94",
+      "name": "Николай Романович Попов",
+      "given": "Николай Романович",
+      "surname": "Попов",
+      "sex": "M",
+      "birth_date": "4 APR 1949",
+      "birth_place": "Санкт-Петербург",
+      "death_date": "3 AUG 2002",
+      "death_place": "Санкт-Петербург",
+      "famc": [],
+      "fams": [
+        "F38"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "4 APR 1949",
+          "place": "Санкт-Петербург",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "3 AUG 2002",
+          "place": "Санкт-Петербург",
+          "value": ""
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I54": {
+      "id": "I54",
+      "name": "Мария Петровна Петрова",
+      "given": "Мария Петровна",
+      "surname": "Петрова",
+      "sex": "F",
+      "birth_date": "11 AUG 1937",
+      "birth_place": "Самара, Самарская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F9"
+      ],
+      "fams": [
+        "F24"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "11 AUG 1937",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "8 MAR 1970",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "education",
+          "date": "1 SEP 1954",
+          "place": "Самара, Самарская губ.",
+          "value": "школа"
+        }
+      ],
+      "maiden_surname": "Петрова",
+      "editorial": {
+        "length": "long",
+        "paragraphs": [
+          "Мария Петровна Петрова родилась в августе 1937 года в Самаре. Отец — Пётр Григорьевич Петров, мать — Ирина Николаевна Кузнецова. Самара в её жизни — не Казань брата Петра и не Красный Яр брата Михаила. Детство пришлось на войну; отца, солдата, не стало в январе 1946 года. Супруг — Павел Петрович Смирнов, сызранский. Отдельного занятия нет: жизнь шла в семье.",
+          "Павел умер в октябре 1999 года в Сызрани. Мария в записи без даты смерти. Рядом — Пётр Петрович, Михаил Петрович и Ольга Петровна. Поволжье в этом поколении читается городами: Самара, Казань, Сызрань, село Красный Яр. Смирновы вошли в дом через этот брак. В книге она старшая сестра корня, с самарским началом и сызранским супругом."
+        ]
+      }
+    },
+    "I84": {
+      "id": "I84",
+      "name": "Надежда Егоровна Петрова",
+      "given": "Надежда Егоровна",
+      "surname": "Петрова",
+      "sex": "F",
+      "birth_date": "9 NOV 1942",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "12 NOV 2015",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "famc": [
+        "F14"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "9 NOV 1942",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "12 NOV 2015",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "мещанин"
+        }
+      ],
+      "maiden_surname": "Петрова"
+    },
+    "I37": {
+      "id": "I37",
+      "name": "Дмитрий Тимофеевич Петров",
+      "given": "Дмитрий Тимофеевич",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "16 FEB 1913",
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_date": "11 JUN 1942",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "famc": [
+        "F7"
+      ],
+      "fams": [
+        "F16"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "16 FEB 1913",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "11 JUN 1942",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "13 JUN 1942",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "military",
+          "date": "16 FEB 1934",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "war",
+          "date": "22 JUN 1941",
+          "place": "с. Красный Яр, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": ""
+    },
+    "I7": {
+      "id": "I7",
+      "name": "Григорий Иванович Соколов",
+      "given": "Григорий Иванович",
+      "surname": "Соколов",
+      "sex": "M",
+      "birth_date": "16 JUL 1887",
+      "birth_place": "Казань, Казанская губ.",
+      "death_date": "23 APR 1919",
+      "death_place": "Казань, Казанская губ.",
+      "famc": [
+        "F2"
+      ],
+      "fams": [
+        "F4"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "16 JUL 1887",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "23 APR 1919",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "25 APR 1919",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "military",
+          "date": "20 AUG 1908",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        },
+        {
+          "type": "war",
+          "date": "1 AUG 1914",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "",
+      "editorial": {
+        "length": "long",
+        "paragraphs": [
+          "Григорий Иванович Соколов родился в июле 1887 года в Казани. Отец — Иван Тимофеевич Соколов, мать — Прасковья Тихоновна Петрова. Супруга — Варвара Алексеевна Иванова из села Рождествено Самарского уезда. Дети — Пётр, Дарья и Иван Григорьевичи. Город и село в этой семье стоят рядом: Казань у Григория, Рождествено у Варвары. Отдельного занятия в записи нет: жизнь шла в семье.",
+          "Он умер в апреле 1919 года в Казани, молодым. Петру Григорьевичу тогда было тринадцать лет. Варвара пережила мужа более чем на четверть века и умерла в декабре 1945 года в Рождествено. Брат Николай и сёстры Дарья и Любовь Ивановны Соколовы держали соседние ветви. Через сына Петра линия выходит к корню этой книги — Петру Петровичу. Короткая казанская жизнь, длинный след в детях."
+        ]
+      }
+    },
+    "I61": {
+      "id": "I61",
+      "name": "Прасковья Дмитриевна Морозова",
+      "given": "Прасковья Дмитриевна",
+      "surname": "Морозова",
+      "sex": "F",
+      "birth_date": "11 MAY 1947",
+      "birth_place": "Самара, Самарская губ.",
+      "death_date": "21 JUL 1980",
+      "death_place": "Самара, Самарская губ.",
+      "famc": [
+        "F10"
+      ],
+      "fams": [
+        "F27"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "11 MAY 1947",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "21 JUL 1980",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "купец"
+        },
+        {
+          "type": "burial",
+          "date": "23 JUL 1980",
+          "place": "Вознесенский собор, Самара",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Морозова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "В записи Прасковья Дмитриевна Морозова — купец. Самара, май 1947 года — рождение; июль 1980-го — смерть в том же городе. Супруг Дмитрий Павлович Волков казанский. Сестра Михаила и Якова Дмитриевичей."
+        ]
+      }
+    },
+    "I42": {
+      "id": "I42",
+      "name": "Ульяна Петровна Смирнова",
+      "given": "Ульяна Петровна",
+      "surname": "Смирнова",
+      "sex": "F",
+      "birth_date": "20 JUN 1923",
+      "birth_place": "Самара, Самарская губ.",
+      "death_date": "15 NOV 1983",
+      "death_place": "Самара, Самарская губ.",
+      "famc": [],
+      "fams": [
+        "F17"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "20 JUN 1923",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "15 NOV 1983",
+          "place": "Самара, Самарская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Смирнова"
+    },
+    "I56": {
+      "id": "I56",
+      "name": "Ольга Петровна Петрова",
+      "given": "Ольга Петровна",
+      "surname": "Петрова",
+      "sex": "F",
+      "birth_date": "2 JUL 1941",
+      "birth_place": "Казань, Казанская губ.",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F9"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "2 JUL 1941",
+          "place": "Казань, Казанская губ.",
+          "value": ""
+        }
+      ],
+      "maiden_surname": "Петрова",
+      "editorial": {
+        "length": "short",
+        "paragraphs": [
+          "Ольга Петровна Петрова — казанская, июль 1941 года, сестра Петра, Марии и Михаила. Супруга в росписи нет, отдельного занятия тоже. В книге она остаётся без даты смерти: жизнь в семье, без чужих мест."
+        ]
+      }
+    },
+    "I47": {
+      "id": "I47",
+      "name": "Григорий Дмитриевич Петров",
+      "given": "Григорий Дмитриевич",
+      "surname": "Петров",
+      "sex": "M",
+      "birth_date": "4 AUG 1924",
+      "birth_place": "Бугуруслан, Самарская губ.",
+      "death_date": "16 MAR 1960",
+      "death_place": "Бугуруслан, Самарская губ.",
+      "famc": [
+        "F8"
+      ],
+      "fams": [
+        "F22"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "4 AUG 1924",
+          "place": "Бугуруслан, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "16 MAR 1960",
+          "place": "Бугуруслан, Самарская губ.",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "18 MAR 1960",
+          "place": "Бугуруслан, Самарская губ.",
+          "value": ""
         }
       ],
       "maiden_surname": ""
@@ -3815,7 +4795,7 @@ window.CORE_DATA = {
   },
   "events": [
     {
-      "id": "E22",
+      "id": "E158",
       "person_id": "I1",
       "family_id": null,
       "type": "birth",
@@ -3824,7 +4804,7 @@ window.CORE_DATA = {
       "label": "birth: Тихон Егорович Петров"
     },
     {
-      "id": "E23",
+      "id": "E159",
       "person_id": "I1",
       "family_id": null,
       "type": "baptism",
@@ -3833,7 +4813,7 @@ window.CORE_DATA = {
       "label": "baptism: Тихон Егорович Петров"
     },
     {
-      "id": "E83",
+      "id": "E5",
       "person_id": "I2",
       "family_id": null,
       "type": "birth",
@@ -3842,7 +4822,25 @@ window.CORE_DATA = {
       "label": "birth: Прасковья Васильевна Иванова"
     },
     {
-      "id": "E215",
+      "id": "E164",
+      "person_id": "I1",
+      "family_id": null,
+      "type": "education",
+      "date": "10 SEP 1832",
+      "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "label": "education: Тихон Егорович Петров"
+    },
+    {
+      "id": "E163",
+      "person_id": "I1",
+      "family_id": null,
+      "type": "confirmation",
+      "date": "14 SEP 1835",
+      "place": "церковь Рождества Христова, с. Рождествено",
+      "label": "confirmation: Тихон Егорович Петров"
+    },
+    {
+      "id": "E327",
       "person_id": null,
       "family_id": "F1",
       "type": "marriage",
@@ -3851,7 +4849,16 @@ window.CORE_DATA = {
       "label": "marriage: family F1"
     },
     {
-      "id": "E17",
+      "id": "E162",
+      "person_id": "I1",
+      "family_id": null,
+      "type": "residence",
+      "date": "12 JUN 1850",
+      "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "label": "residence: Тихон Егорович Петров"
+    },
+    {
+      "id": "E24",
       "person_id": "I3",
       "family_id": null,
       "type": "birth",
@@ -3860,7 +4867,7 @@ window.CORE_DATA = {
       "label": "birth: Прасковья Тихоновна Петрова"
     },
     {
-      "id": "E107",
+      "id": "E74",
       "person_id": "I5",
       "family_id": null,
       "type": "baptism",
@@ -3869,7 +4876,7 @@ window.CORE_DATA = {
       "label": "baptism: Иван Тимофеевич Соколов"
     },
     {
-      "id": "E106",
+      "id": "E73",
       "person_id": "I5",
       "family_id": null,
       "type": "birth",
@@ -3878,7 +4885,7 @@ window.CORE_DATA = {
       "label": "birth: Иван Тимофеевич Соколов"
     },
     {
-      "id": "E130",
+      "id": "E236",
       "person_id": "I6",
       "family_id": null,
       "type": "birth",
@@ -3887,7 +4894,7 @@ window.CORE_DATA = {
       "label": "birth: Иван Михайлович Соколов"
     },
     {
-      "id": "E139",
+      "id": "E259",
       "person_id": "I4",
       "family_id": null,
       "type": "birth",
@@ -3896,7 +4903,34 @@ window.CORE_DATA = {
       "label": "birth: Елена Тихоновна Петрова"
     },
     {
-      "id": "E216",
+      "id": "E8",
+      "person_id": "I2",
+      "family_id": null,
+      "type": "residence",
+      "date": "3 MAY 1860",
+      "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "label": "residence: Прасковья Васильевна Иванова"
+    },
+    {
+      "id": "E78",
+      "person_id": "I5",
+      "family_id": null,
+      "type": "education",
+      "date": "1 SEP 1864",
+      "place": "Казань, Казанская губ.",
+      "label": "education: Иван Тимофеевич Соколов"
+    },
+    {
+      "id": "E77",
+      "person_id": "I5",
+      "family_id": null,
+      "type": "confirmation",
+      "date": "20 APR 1867",
+      "place": "Вознесенский собор, Самара",
+      "label": "confirmation: Иван Тимофеевич Соколов"
+    },
+    {
+      "id": "E328",
       "person_id": null,
       "family_id": "F2",
       "type": "marriage",
@@ -3905,7 +4939,7 @@ window.CORE_DATA = {
       "label": "marriage: family F2"
     },
     {
-      "id": "E170",
+      "id": "E102",
       "person_id": "I14",
       "family_id": null,
       "type": "birth",
@@ -3914,7 +4948,7 @@ window.CORE_DATA = {
       "label": "birth: Тимофей Иванович Соколов"
     },
     {
-      "id": "E171",
+      "id": "E103",
       "person_id": "I14",
       "family_id": null,
       "type": "baptism",
@@ -3923,7 +4957,7 @@ window.CORE_DATA = {
       "label": "baptism: Тимофей Иванович Соколов"
     },
     {
-      "id": "E63",
+      "id": "E294",
       "person_id": "I17",
       "family_id": null,
       "type": "birth",
@@ -3932,7 +4966,7 @@ window.CORE_DATA = {
       "label": "birth: Зинаида Сергеевна Попова"
     },
     {
-      "id": "E217",
+      "id": "E329",
       "person_id": null,
       "family_id": "F3",
       "type": "marriage",
@@ -3941,7 +4975,7 @@ window.CORE_DATA = {
       "label": "marriage: family F3"
     },
     {
-      "id": "E100",
+      "id": "E287",
       "person_id": "I12",
       "family_id": null,
       "type": "baptism",
@@ -3950,7 +4984,7 @@ window.CORE_DATA = {
       "label": "baptism: Михаил Павлович Морозов"
     },
     {
-      "id": "E164",
+      "id": "E241",
       "person_id": "I8",
       "family_id": null,
       "type": "birth",
@@ -3959,7 +4993,7 @@ window.CORE_DATA = {
       "label": "birth: Дарья Ивановна Соколова"
     },
     {
-      "id": "E99",
+      "id": "E286",
       "person_id": "I12",
       "family_id": null,
       "type": "birth",
@@ -3968,7 +5002,7 @@ window.CORE_DATA = {
       "label": "birth: Михаил Павлович Морозов"
     },
     {
-      "id": "E18",
+      "id": "E25",
       "person_id": "I3",
       "family_id": null,
       "type": "death",
@@ -3977,7 +5011,16 @@ window.CORE_DATA = {
       "label": "death: Прасковья Тихоновна Петрова"
     },
     {
-      "id": "E206",
+      "id": "E26",
+      "person_id": "I3",
+      "family_id": null,
+      "type": "burial",
+      "date": "17 MAY 1883",
+      "place": "церковь Рождества Христова, с. Рождествено",
+      "label": "burial: Прасковья Тихоновна Петрова"
+    },
+    {
+      "id": "E189",
       "person_id": "I16",
       "family_id": null,
       "type": "baptism",
@@ -3986,7 +5029,7 @@ window.CORE_DATA = {
       "label": "baptism: Дмитрий Иванович Соколов"
     },
     {
-      "id": "E205",
+      "id": "E188",
       "person_id": "I16",
       "family_id": null,
       "type": "birth",
@@ -3995,7 +5038,7 @@ window.CORE_DATA = {
       "label": "birth: Дмитрий Иванович Соколов"
     },
     {
-      "id": "E39",
+      "id": "E167",
       "person_id": "I18",
       "family_id": null,
       "type": "birth",
@@ -4004,7 +5047,7 @@ window.CORE_DATA = {
       "label": "birth: Надежда Романовна Морозова"
     },
     {
-      "id": "E140",
+      "id": "E260",
       "person_id": "I4",
       "family_id": null,
       "type": "death",
@@ -4013,7 +5056,7 @@ window.CORE_DATA = {
       "label": "death: Елена Тихоновна Петрова"
     },
     {
-      "id": "E50",
+      "id": "E204",
       "person_id": "I9",
       "family_id": null,
       "type": "birth",
@@ -4022,7 +5065,16 @@ window.CORE_DATA = {
       "label": "birth: Николай Иванович Соколов"
     },
     {
-      "id": "E178",
+      "id": "E262",
+      "person_id": "I4",
+      "family_id": null,
+      "type": "burial",
+      "date": "13 JUL 1887",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "burial: Елена Тихоновна Петрова"
+    },
+    {
+      "id": "E312",
       "person_id": "I7",
       "family_id": null,
       "type": "birth",
@@ -4031,7 +5083,7 @@ window.CORE_DATA = {
       "label": "birth: Григорий Иванович Соколов"
     },
     {
-      "id": "E40",
+      "id": "E168",
       "person_id": "I18",
       "family_id": null,
       "type": "baptism",
@@ -4040,7 +5092,7 @@ window.CORE_DATA = {
       "label": "baptism: Надежда Романовна Морозова"
     },
     {
-      "id": "E67",
+      "id": "E263",
       "person_id": "I15",
       "family_id": null,
       "type": "birth",
@@ -4049,7 +5101,16 @@ window.CORE_DATA = {
       "label": "birth: Анна Ивановна Соколова"
     },
     {
-      "id": "E117",
+      "id": "E239",
+      "person_id": "I6",
+      "family_id": null,
+      "type": "residence",
+      "date": "15 AUG 1890",
+      "place": "Москва",
+      "label": "residence: Иван Михайлович Соколов"
+    },
+    {
+      "id": "E58",
       "person_id": "I13",
       "family_id": null,
       "type": "baptism",
@@ -4058,7 +5119,7 @@ window.CORE_DATA = {
       "label": "baptism: Елена Ильинична Морозова"
     },
     {
-      "id": "E115",
+      "id": "E280",
       "person_id": "I10",
       "family_id": null,
       "type": "birth",
@@ -4067,7 +5128,7 @@ window.CORE_DATA = {
       "label": "birth: Любовь Ивановна Соколова"
     },
     {
-      "id": "E116",
+      "id": "E57",
       "person_id": "I13",
       "family_id": null,
       "type": "birth",
@@ -4076,7 +5137,7 @@ window.CORE_DATA = {
       "label": "birth: Елена Ильинична Морозова"
     },
     {
-      "id": "E89",
+      "id": "E217",
       "person_id": "I11",
       "family_id": null,
       "type": "birth",
@@ -4085,7 +5146,7 @@ window.CORE_DATA = {
       "label": "birth: Варвара Алексеевна Иванова"
     },
     {
-      "id": "E24",
+      "id": "E160",
       "person_id": "I1",
       "family_id": null,
       "type": "death",
@@ -4094,7 +5155,79 @@ window.CORE_DATA = {
       "label": "death: Тихон Егорович Петров"
     },
     {
-      "id": "E84",
+      "id": "E161",
+      "person_id": "I1",
+      "family_id": null,
+      "type": "burial",
+      "date": "28 OCT 1891",
+      "place": "церковь Рождества Христова, с. Рождествено",
+      "label": "burial: Тихон Егорович Петров"
+    },
+    {
+      "id": "E106",
+      "person_id": "I14",
+      "family_id": null,
+      "type": "education",
+      "date": "15 AUG 1892",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "education: Тимофей Иванович Соколов"
+    },
+    {
+      "id": "E105",
+      "person_id": "I14",
+      "family_id": null,
+      "type": "confirmation",
+      "date": "12 OCT 1894",
+      "place": "Казанский собор, Самара",
+      "label": "confirmation: Тимофей Иванович Соколов"
+    },
+    {
+      "id": "E290",
+      "person_id": "I12",
+      "family_id": null,
+      "type": "confirmation",
+      "date": "15 JUN 1897",
+      "place": "церковь Николая Чудотворца, Сызрань",
+      "label": "confirmation: Михаил Павлович Морозов"
+    },
+    {
+      "id": "E9",
+      "person_id": "I2",
+      "family_id": null,
+      "type": "census",
+      "date": "28 JAN 1897",
+      "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "label": "census: Прасковья Васильевна Иванова"
+    },
+    {
+      "id": "E79",
+      "person_id": "I5",
+      "family_id": null,
+      "type": "census",
+      "date": "28 JAN 1897",
+      "place": "Казань, Казанская губ.",
+      "label": "census: Иван Тимофеевич Соколов"
+    },
+    {
+      "id": "E107",
+      "person_id": "I14",
+      "family_id": null,
+      "type": "census",
+      "date": "28 JAN 1897",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "census: Тимофей Иванович Соколов"
+    },
+    {
+      "id": "E240",
+      "person_id": "I6",
+      "family_id": null,
+      "type": "census",
+      "date": "28 JAN 1897",
+      "place": "Москва",
+      "label": "census: Иван Михайлович Соколов"
+    },
+    {
+      "id": "E6",
       "person_id": "I2",
       "family_id": null,
       "type": "death",
@@ -4103,7 +5236,25 @@ window.CORE_DATA = {
       "label": "death: Прасковья Васильевна Иванова"
     },
     {
-      "id": "E221",
+      "id": "E7",
+      "person_id": "I2",
+      "family_id": null,
+      "type": "burial",
+      "date": "21 DEC 1898",
+      "place": "церковь Рождества Христова, с. Рождествено",
+      "label": "burial: Прасковья Васильевна Иванова"
+    },
+    {
+      "id": "E192",
+      "person_id": "I16",
+      "family_id": null,
+      "type": "confirmation",
+      "date": "18 APR 1900",
+      "place": "Вознесенский собор, Самара",
+      "label": "confirmation: Дмитрий Иванович Соколов"
+    },
+    {
+      "id": "E333",
       "person_id": null,
       "family_id": "F7",
       "type": "marriage",
@@ -4112,7 +5263,25 @@ window.CORE_DATA = {
       "label": "marriage: family F7"
     },
     {
-      "id": "E166",
+      "id": "E173",
+      "person_id": "I18",
+      "family_id": null,
+      "type": "confirmation",
+      "date": "21 SEP 1902",
+      "place": "церковь Николая Чудотворца, Сызрань",
+      "label": "confirmation: Надежда Романовна Морозова"
+    },
+    {
+      "id": "E174",
+      "person_id": "I18",
+      "family_id": null,
+      "type": "education",
+      "date": "1 SEP 1904",
+      "place": "Бугуруслан, Самарская губ.",
+      "label": "education: Надежда Романовна Морозова"
+    },
+    {
+      "id": "E224",
       "person_id": "I39",
       "family_id": null,
       "type": "birth",
@@ -4121,7 +5290,16 @@ window.CORE_DATA = {
       "label": "birth: Прасковья Михайловна Смирнова"
     },
     {
-      "id": "E108",
+      "id": "E292",
+      "person_id": "I12",
+      "family_id": null,
+      "type": "military",
+      "date": "15 MAY 1904",
+      "place": "Сызрань, Симбирская губ.",
+      "label": "military: Михаил Павлович Морозов"
+    },
+    {
+      "id": "E75",
       "person_id": "I5",
       "family_id": null,
       "type": "death",
@@ -4130,7 +5308,25 @@ window.CORE_DATA = {
       "label": "death: Иван Тимофеевич Соколов"
     },
     {
-      "id": "E81",
+      "id": "E76",
+      "person_id": "I5",
+      "family_id": null,
+      "type": "burial",
+      "date": "25 OCT 1904",
+      "place": "Казань, Казанская губ.",
+      "label": "burial: Иван Тимофеевич Соколов"
+    },
+    {
+      "id": "E193",
+      "person_id": "I16",
+      "family_id": null,
+      "type": "military",
+      "date": "10 JUN 1905",
+      "place": "Москва",
+      "label": "military: Дмитрий Иванович Соколов"
+    },
+    {
+      "id": "E245",
       "person_id": "I40",
       "family_id": null,
       "type": "birth",
@@ -4139,7 +5335,16 @@ window.CORE_DATA = {
       "label": "birth: Михаил Тихонович Попов"
     },
     {
-      "id": "E202",
+      "id": "E61",
+      "person_id": "I13",
+      "family_id": null,
+      "type": "confirmation",
+      "date": "15 JAN 1906",
+      "place": "Вознесенский собор, Самара",
+      "label": "confirmation: Елена Ильинична Морозова"
+    },
+    {
+      "id": "E270",
       "person_id": "I19",
       "family_id": null,
       "type": "birth",
@@ -4148,7 +5353,16 @@ window.CORE_DATA = {
       "label": "birth: Пётр Григорьевич Петров"
     },
     {
-      "id": "E219",
+      "id": "E291",
+      "person_id": "I12",
+      "family_id": null,
+      "type": "relocation",
+      "date": "2 OCT 1906",
+      "place": "Самара, Самарская губ.",
+      "label": "relocation: Михаил Павлович Морозов"
+    },
+    {
+      "id": "E331",
       "person_id": null,
       "family_id": "F5",
       "type": "marriage",
@@ -4157,7 +5371,7 @@ window.CORE_DATA = {
       "label": "marriage: family F5"
     },
     {
-      "id": "E4",
+      "id": "E86",
       "person_id": "I34",
       "family_id": null,
       "type": "birth",
@@ -4166,7 +5380,7 @@ window.CORE_DATA = {
       "label": "birth: Егор Тимофеевич Петров"
     },
     {
-      "id": "E200",
+      "id": "E146",
       "person_id": "I35",
       "family_id": null,
       "type": "baptism",
@@ -4175,7 +5389,7 @@ window.CORE_DATA = {
       "label": "baptism: Ольга Тимофеевна Петрова"
     },
     {
-      "id": "E199",
+      "id": "E145",
       "person_id": "I35",
       "family_id": null,
       "type": "birth",
@@ -4184,7 +5398,16 @@ window.CORE_DATA = {
       "label": "birth: Ольга Тимофеевна Петрова"
     },
     {
-      "id": "E222",
+      "id": "E315",
+      "person_id": "I7",
+      "family_id": null,
+      "type": "military",
+      "date": "20 AUG 1908",
+      "place": "Казань, Казанская губ.",
+      "label": "military: Григорий Иванович Соколов"
+    },
+    {
+      "id": "E334",
       "person_id": null,
       "family_id": "F8",
       "type": "marriage",
@@ -4193,7 +5416,16 @@ window.CORE_DATA = {
       "label": "marriage: family F8"
     },
     {
-      "id": "E11",
+      "id": "E207",
+      "person_id": "I9",
+      "family_id": null,
+      "type": "military",
+      "date": "3 APR 1908",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "military: Николай Иванович Соколов"
+    },
+    {
+      "id": "E152",
       "person_id": "I32",
       "family_id": null,
       "type": "birth",
@@ -4202,7 +5434,7 @@ window.CORE_DATA = {
       "label": "birth: Ирина Алексеевна Смирнова"
     },
     {
-      "id": "E192",
+      "id": "E222",
       "person_id": "I44",
       "family_id": null,
       "type": "birth",
@@ -4211,7 +5443,16 @@ window.CORE_DATA = {
       "label": "birth: Алексей Дмитриевич Петров"
     },
     {
-      "id": "E70",
+      "id": "E243",
+      "person_id": "I8",
+      "family_id": null,
+      "type": "residence",
+      "date": "1 JUN 1910",
+      "place": "Самара, Самарская губ.",
+      "label": "residence: Дарья Ивановна Соколова"
+    },
+    {
+      "id": "E37",
       "person_id": "I26",
       "family_id": null,
       "type": "birth",
@@ -4220,7 +5461,7 @@ window.CORE_DATA = {
       "label": "birth: Павел Михайлович Морозов"
     },
     {
-      "id": "E155",
+      "id": "E100",
       "person_id": "I45",
       "family_id": null,
       "type": "baptism",
@@ -4229,7 +5470,7 @@ window.CORE_DATA = {
       "label": "baptism: Роман Дмитриевич Петров"
     },
     {
-      "id": "E162",
+      "id": "E68",
       "person_id": "I22",
       "family_id": null,
       "type": "birth",
@@ -4238,7 +5479,7 @@ window.CORE_DATA = {
       "label": "birth: Ирина Николаевна Кузнецова"
     },
     {
-      "id": "E95",
+      "id": "E1",
       "person_id": "I30",
       "family_id": null,
       "type": "birth",
@@ -4247,7 +5488,7 @@ window.CORE_DATA = {
       "label": "birth: Прасковья Николаевна Петрова"
     },
     {
-      "id": "E96",
+      "id": "E2",
       "person_id": "I30",
       "family_id": null,
       "type": "baptism",
@@ -4256,7 +5497,7 @@ window.CORE_DATA = {
       "label": "baptism: Прасковья Николаевна Петрова"
     },
     {
-      "id": "E71",
+      "id": "E38",
       "person_id": "I26",
       "family_id": null,
       "type": "baptism",
@@ -4265,7 +5506,7 @@ window.CORE_DATA = {
       "label": "baptism: Павел Михайлович Морозов"
     },
     {
-      "id": "E154",
+      "id": "E99",
       "person_id": "I45",
       "family_id": null,
       "type": "birth",
@@ -4274,7 +5515,7 @@ window.CORE_DATA = {
       "label": "birth: Роман Дмитриевич Петров"
     },
     {
-      "id": "E65",
+      "id": "E255",
       "person_id": "I36",
       "family_id": null,
       "type": "birth",
@@ -4283,7 +5524,7 @@ window.CORE_DATA = {
       "label": "birth: Василий Тимофеевич Петров"
     },
     {
-      "id": "E36",
+      "id": "E209",
       "person_id": "I28",
       "family_id": null,
       "type": "birth",
@@ -4292,7 +5533,7 @@ window.CORE_DATA = {
       "label": "birth: Ульяна Михайловна Морозова"
     },
     {
-      "id": "E2",
+      "id": "E97",
       "person_id": "I50",
       "family_id": null,
       "type": "birth",
@@ -4301,7 +5542,7 @@ window.CORE_DATA = {
       "label": "birth: Ульяна Фёдоровна Иванова"
     },
     {
-      "id": "E189",
+      "id": "E95",
       "person_id": "I29",
       "family_id": null,
       "type": "birth",
@@ -4310,7 +5551,7 @@ window.CORE_DATA = {
       "label": "birth: Павел Николаевич Петров"
     },
     {
-      "id": "E60",
+      "id": "E63",
       "person_id": "I49",
       "family_id": null,
       "type": "birth",
@@ -4319,7 +5560,7 @@ window.CORE_DATA = {
       "label": "birth: Агриппина Сергеевна Иванова"
     },
     {
-      "id": "E113",
+      "id": "E126",
       "person_id": "I51",
       "family_id": null,
       "type": "birth",
@@ -4328,7 +5569,7 @@ window.CORE_DATA = {
       "label": "birth: Ольга Сергеевна Соколова"
     },
     {
-      "id": "E98",
+      "id": "E134",
       "person_id": "I31",
       "family_id": null,
       "type": "birth",
@@ -4337,7 +5578,7 @@ window.CORE_DATA = {
       "label": "birth: Иван Николаевич Петров"
     },
     {
-      "id": "E56",
+      "id": "E20",
       "person_id": "I46",
       "family_id": null,
       "type": "birth",
@@ -4346,7 +5587,7 @@ window.CORE_DATA = {
       "label": "birth: Егор Дмитриевич Петров"
     },
     {
-      "id": "E188",
+      "id": "E82",
       "person_id": "I27",
       "family_id": null,
       "type": "birth",
@@ -4355,7 +5596,7 @@ window.CORE_DATA = {
       "label": "birth: Елена Михайловна Морозова"
     },
     {
-      "id": "E128",
+      "id": "E307",
       "person_id": "I37",
       "family_id": null,
       "type": "birth",
@@ -4364,7 +5605,7 @@ window.CORE_DATA = {
       "label": "birth: Дмитрий Тимофеевич Петров"
     },
     {
-      "id": "E218",
+      "id": "E330",
       "person_id": null,
       "family_id": "F4",
       "type": "marriage",
@@ -4373,7 +5614,7 @@ window.CORE_DATA = {
       "label": "marriage: family F4"
     },
     {
-      "id": "E211",
+      "id": "E116",
       "person_id": "I24",
       "family_id": null,
       "type": "birth",
@@ -4382,7 +5623,7 @@ window.CORE_DATA = {
       "label": "birth: Илья Михайлович Морозов"
     },
     {
-      "id": "E176",
+      "id": "E277",
       "person_id": "I20",
       "family_id": null,
       "type": "birth",
@@ -4391,7 +5632,7 @@ window.CORE_DATA = {
       "label": "birth: Дарья Григорьевна Петрова"
     },
     {
-      "id": "E187",
+      "id": "E49",
       "person_id": "I43",
       "family_id": null,
       "type": "birth",
@@ -4400,7 +5641,7 @@ window.CORE_DATA = {
       "label": "birth: Михаил Дмитриевич Петров"
     },
     {
-      "id": "E212",
+      "id": "E117",
       "person_id": "I24",
       "family_id": null,
       "type": "baptism",
@@ -4409,7 +5650,25 @@ window.CORE_DATA = {
       "label": "baptism: Илья Михайлович Морозов"
     },
     {
-      "id": "E91",
+      "id": "E194",
+      "person_id": "I16",
+      "family_id": null,
+      "type": "war",
+      "date": "1 AUG 1914",
+      "place": "Москва",
+      "label": "war: Дмитрий Иванович Соколов"
+    },
+    {
+      "id": "E316",
+      "person_id": "I7",
+      "family_id": null,
+      "type": "war",
+      "date": "1 AUG 1914",
+      "place": "Казань, Казанская губ.",
+      "label": "war: Григорий Иванович Соколов"
+    },
+    {
+      "id": "E46",
       "person_id": "I48",
       "family_id": null,
       "type": "birth",
@@ -4418,7 +5677,7 @@ window.CORE_DATA = {
       "label": "birth: Ирина Алексеевна Кузнецова"
     },
     {
-      "id": "E57",
+      "id": "E213",
       "person_id": "I41",
       "family_id": null,
       "type": "birth",
@@ -4428,6 +5687,15 @@ window.CORE_DATA = {
     },
     {
       "id": "E104",
+      "person_id": "I14",
+      "family_id": null,
+      "type": "residence",
+      "date": "10 MAY 1915",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "residence: Тимофей Иванович Соколов"
+    },
+    {
+      "id": "E138",
       "person_id": "I33",
       "family_id": null,
       "type": "birth",
@@ -4436,7 +5704,16 @@ window.CORE_DATA = {
       "label": "birth: Софья Романовна Иванова"
     },
     {
-      "id": "E220",
+      "id": "E293",
+      "person_id": "I12",
+      "family_id": null,
+      "type": "war",
+      "date": "15 JUN 1915",
+      "place": "Сызрань, Симбирская губ.",
+      "label": "war: Михаил Павлович Морозов"
+    },
+    {
+      "id": "E332",
       "person_id": null,
       "family_id": "F6",
       "type": "marriage",
@@ -4445,7 +5722,7 @@ window.CORE_DATA = {
       "label": "marriage: family F6"
     },
     {
-      "id": "E31",
+      "id": "E121",
       "person_id": "I23",
       "family_id": null,
       "type": "birth",
@@ -4454,7 +5731,7 @@ window.CORE_DATA = {
       "label": "birth: Дмитрий Кузьмич Морозов"
     },
     {
-      "id": "E10",
+      "id": "E230",
       "person_id": "I21",
       "family_id": null,
       "type": "birth",
@@ -4463,7 +5740,7 @@ window.CORE_DATA = {
       "label": "birth: Иван Григорьевич Петров"
     },
     {
-      "id": "E161",
+      "id": "E281",
       "person_id": "I25",
       "family_id": null,
       "type": "birth",
@@ -4472,7 +5749,7 @@ window.CORE_DATA = {
       "label": "birth: Пелагея Михайловна Морозова"
     },
     {
-      "id": "E179",
+      "id": "E313",
       "person_id": "I7",
       "family_id": null,
       "type": "death",
@@ -4481,7 +5758,16 @@ window.CORE_DATA = {
       "label": "death: Григорий Иванович Соколов"
     },
     {
-      "id": "E123",
+      "id": "E314",
+      "person_id": "I7",
+      "family_id": null,
+      "type": "burial",
+      "date": "25 APR 1919",
+      "place": "Казань, Казанская губ.",
+      "label": "burial: Григорий Иванович Соколов"
+    },
+    {
+      "id": "E297",
       "person_id": "I38",
       "family_id": null,
       "type": "birth",
@@ -4490,7 +5776,16 @@ window.CORE_DATA = {
       "label": "birth: Николай Тимофеевич Петров"
     },
     {
-      "id": "E172",
+      "id": "E149",
+      "person_id": "I35",
+      "family_id": null,
+      "type": "confirmation",
+      "date": "14 DEC 1922",
+      "place": "Казанский собор, Самара",
+      "label": "confirmation: Ольга Тимофеевна Петрова"
+    },
+    {
+      "id": "E321",
       "person_id": "I42",
       "family_id": null,
       "type": "birth",
@@ -4499,7 +5794,16 @@ window.CORE_DATA = {
       "label": "birth: Ульяна Петровна Смирнова"
     },
     {
-      "id": "E54",
+      "id": "E108",
+      "person_id": "I14",
+      "family_id": null,
+      "type": "relocation",
+      "date": "10 MAR 1924",
+      "place": "Самара, Самарская губ.",
+      "label": "relocation: Тимофей Иванович Соколов"
+    },
+    {
+      "id": "E250",
       "person_id": "I52",
       "family_id": null,
       "type": "baptism",
@@ -4508,7 +5812,7 @@ window.CORE_DATA = {
       "label": "baptism: Варвара Ильинична Иванова"
     },
     {
-      "id": "E53",
+      "id": "E249",
       "person_id": "I52",
       "family_id": null,
       "type": "birth",
@@ -4517,7 +5821,7 @@ window.CORE_DATA = {
       "label": "birth: Варвара Ильинична Иванова"
     },
     {
-      "id": "E124",
+      "id": "E324",
       "person_id": "I47",
       "family_id": null,
       "type": "birth",
@@ -4526,7 +5830,106 @@ window.CORE_DATA = {
       "label": "birth: Григорий Дмитриевич Петров"
     },
     {
-      "id": "E223",
+      "id": "E244",
+      "person_id": "I8",
+      "family_id": null,
+      "type": "divorce",
+      "date": "7 MAY 1924",
+      "place": "Самара, Самарская губ.",
+      "label": "divorce: Дарья Ивановна Соколова"
+    },
+    {
+      "id": "E41",
+      "person_id": "I26",
+      "family_id": null,
+      "type": "confirmation",
+      "date": "12 SEP 1925",
+      "place": "Вознесенский собор, Самара",
+      "label": "confirmation: Павел Михайлович Морозов"
+    },
+    {
+      "id": "E4",
+      "person_id": "I30",
+      "family_id": null,
+      "type": "confirmation",
+      "date": "20 MAR 1925",
+      "place": "Вознесенский собор, Самара",
+      "label": "confirmation: Прасковья Николаевна Петрова"
+    },
+    {
+      "id": "E172",
+      "person_id": "I18",
+      "family_id": null,
+      "type": "residence",
+      "date": "4 SEP 1925",
+      "place": "Бугуруслан, Самарская губ.",
+      "label": "residence: Надежда Романовна Морозова"
+    },
+    {
+      "id": "E275",
+      "person_id": "I19",
+      "family_id": null,
+      "type": "military",
+      "date": "1 OCT 1926",
+      "place": "Казань, Казанская губ.",
+      "label": "military: Пётр Григорьевич Петров"
+    },
+    {
+      "id": "E42",
+      "person_id": "I26",
+      "family_id": null,
+      "type": "census",
+      "date": "17 DEC 1926",
+      "place": "Самара, Самарская губ.",
+      "label": "census: Павел Михайлович Морозов"
+    },
+    {
+      "id": "E62",
+      "person_id": "I13",
+      "family_id": null,
+      "type": "census",
+      "date": "17 DEC 1926",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "census: Елена Ильинична Морозова"
+    },
+    {
+      "id": "E89",
+      "person_id": "I34",
+      "family_id": null,
+      "type": "census",
+      "date": "17 DEC 1926",
+      "place": "Самара, Самарская губ.",
+      "label": "census: Егор Тимофеевич Петров"
+    },
+    {
+      "id": "E175",
+      "person_id": "I18",
+      "family_id": null,
+      "type": "census",
+      "date": "17 DEC 1926",
+      "place": "Бугуруслан, Самарская губ.",
+      "label": "census: Надежда Романовна Морозова"
+    },
+    {
+      "id": "E90",
+      "person_id": "I34",
+      "family_id": null,
+      "type": "military",
+      "date": "12 NOV 1928",
+      "place": "Самара, Самарская губ.",
+      "label": "military: Егор Тимофеевич Петров"
+    },
+    {
+      "id": "E274",
+      "person_id": "I19",
+      "family_id": null,
+      "type": "relocation",
+      "date": "20 JUN 1928",
+      "place": "Москва",
+      "label": "relocation: Пётр Григорьевич Петров"
+    },
+    {
+      "id": "E335",
       "person_id": null,
       "family_id": "F9",
       "type": "marriage",
@@ -4535,7 +5938,25 @@ window.CORE_DATA = {
       "label": "marriage: family F9"
     },
     {
-      "id": "E234",
+      "id": "E43",
+      "person_id": "I26",
+      "family_id": null,
+      "type": "military",
+      "date": "10 AUG 1930",
+      "place": "Самара, Самарская губ.",
+      "label": "military: Павел Михайлович Морозов"
+    },
+    {
+      "id": "E227",
+      "person_id": "I39",
+      "family_id": null,
+      "type": "residence",
+      "date": "22 NOV 1930",
+      "place": "Санкт-Петербург",
+      "label": "residence: Прасковья Михайловна Смирнова"
+    },
+    {
+      "id": "E346",
       "person_id": null,
       "family_id": "F20",
       "type": "marriage",
@@ -4544,7 +5965,16 @@ window.CORE_DATA = {
       "label": "marriage: family F20"
     },
     {
-      "id": "E229",
+      "id": "E258",
+      "person_id": "I36",
+      "family_id": null,
+      "type": "military",
+      "date": "6 MAY 1930",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "military: Василий Тимофеевич Петров"
+    },
+    {
+      "id": "E341",
       "person_id": null,
       "family_id": "F15",
       "type": "marriage",
@@ -4553,7 +5983,25 @@ window.CORE_DATA = {
       "label": "marriage: family F15"
     },
     {
-      "id": "E233",
+      "id": "E101",
+      "person_id": "I45",
+      "family_id": null,
+      "type": "relocation",
+      "date": "3 MAY 1931",
+      "place": "Казань, Казанская губ.",
+      "label": "relocation: Роман Дмитриевич Петров"
+    },
+    {
+      "id": "E60",
+      "person_id": "I13",
+      "family_id": null,
+      "type": "residence",
+      "date": "2 FEB 1932",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "residence: Елена Ильинична Морозова"
+    },
+    {
+      "id": "E345",
       "person_id": null,
       "family_id": "F19",
       "type": "marriage",
@@ -4562,7 +6010,7 @@ window.CORE_DATA = {
       "label": "marriage: family F19"
     },
     {
-      "id": "E235",
+      "id": "E347",
       "person_id": null,
       "family_id": "F21",
       "type": "marriage",
@@ -4571,7 +6019,7 @@ window.CORE_DATA = {
       "label": "marriage: family F21"
     },
     {
-      "id": "E228",
+      "id": "E340",
       "person_id": null,
       "family_id": "F14",
       "type": "marriage",
@@ -4580,7 +6028,16 @@ window.CORE_DATA = {
       "label": "marriage: family F14"
     },
     {
-      "id": "E232",
+      "id": "E50",
+      "person_id": "I43",
+      "family_id": null,
+      "type": "relocation",
+      "date": "14 JUN 1934",
+      "place": "Санкт-Петербург",
+      "label": "relocation: Михаил Дмитриевич Петров"
+    },
+    {
+      "id": "E344",
       "person_id": null,
       "family_id": "F18",
       "type": "marriage",
@@ -4589,7 +6046,16 @@ window.CORE_DATA = {
       "label": "marriage: family F18"
     },
     {
-      "id": "E224",
+      "id": "E310",
+      "person_id": "I37",
+      "family_id": null,
+      "type": "military",
+      "date": "16 FEB 1934",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "military: Дмитрий Тимофеевич Петров"
+    },
+    {
+      "id": "E336",
       "person_id": null,
       "family_id": "F10",
       "type": "marriage",
@@ -4598,7 +6064,7 @@ window.CORE_DATA = {
       "label": "marriage: family F10"
     },
     {
-      "id": "E226",
+      "id": "E338",
       "person_id": null,
       "family_id": "F12",
       "type": "marriage",
@@ -4607,7 +6073,7 @@ window.CORE_DATA = {
       "label": "marriage: family F12"
     },
     {
-      "id": "E132",
+      "id": "E177",
       "person_id": "I60",
       "family_id": null,
       "type": "birth",
@@ -4616,7 +6082,7 @@ window.CORE_DATA = {
       "label": "birth: Михаил Дмитриевич Морозов"
     },
     {
-      "id": "E102",
+      "id": "E282",
       "person_id": "I77",
       "family_id": null,
       "type": "birth",
@@ -4625,7 +6091,16 @@ window.CORE_DATA = {
       "label": "birth: Николай Иванович Петров"
     },
     {
-      "id": "E64",
+      "id": "E124",
+      "person_id": "I23",
+      "family_id": null,
+      "type": "military",
+      "date": "10 JUL 1936",
+      "place": "Казань, Казанская губ.",
+      "label": "military: Дмитрий Кузьмич Морозов"
+    },
+    {
+      "id": "E295",
       "person_id": "I17",
       "family_id": null,
       "type": "death",
@@ -4634,7 +6109,16 @@ window.CORE_DATA = {
       "label": "death: Зинаида Сергеевна Попова"
     },
     {
-      "id": "E225",
+      "id": "E296",
+      "person_id": "I17",
+      "family_id": null,
+      "type": "burial",
+      "date": "12 OCT 1936",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "burial: Зинаида Сергеевна Попова"
+    },
+    {
+      "id": "E337",
       "person_id": null,
       "family_id": "F11",
       "type": "marriage",
@@ -4643,7 +6127,7 @@ window.CORE_DATA = {
       "label": "marriage: family F11"
     },
     {
-      "id": "E85",
+      "id": "E201",
       "person_id": "I99",
       "family_id": null,
       "type": "birth",
@@ -4652,7 +6136,7 @@ window.CORE_DATA = {
       "label": "birth: Кузьма Николаевич Петров"
     },
     {
-      "id": "E1",
+      "id": "E301",
       "person_id": "I54",
       "family_id": null,
       "type": "birth",
@@ -4661,7 +6145,7 @@ window.CORE_DATA = {
       "label": "birth: Мария Петровна Петрова"
     },
     {
-      "id": "E230",
+      "id": "E342",
       "person_id": null,
       "family_id": "F16",
       "type": "marriage",
@@ -4670,7 +6154,16 @@ window.CORE_DATA = {
       "label": "marriage: family F16"
     },
     {
-      "id": "E190",
+      "id": "E176",
+      "person_id": "I18",
+      "family_id": null,
+      "type": "arrest",
+      "date": "20 NOV 1937",
+      "place": "Бугуруслан, Самарская губ.",
+      "label": "arrest: Надежда Романовна Морозова"
+    },
+    {
+      "id": "E165",
       "person_id": "I58",
       "family_id": null,
       "type": "birth",
@@ -4679,7 +6172,25 @@ window.CORE_DATA = {
       "label": "birth: Павел Петрович Смирнов"
     },
     {
-      "id": "E145",
+      "id": "E91",
+      "person_id": "I34",
+      "family_id": null,
+      "type": "arrest",
+      "date": "5 JUN 1937",
+      "place": "Самара, Самарская губ.",
+      "label": "arrest: Егор Тимофеевич Петров"
+    },
+    {
+      "id": "E195",
+      "person_id": "I16",
+      "family_id": null,
+      "type": "arrest",
+      "date": "12 MAR 1938",
+      "place": "Москва",
+      "label": "arrest: Дмитрий Иванович Соколов"
+    },
+    {
+      "id": "E17",
       "person_id": "I100",
       "family_id": null,
       "type": "baptism",
@@ -4688,7 +6199,16 @@ window.CORE_DATA = {
       "label": "baptism: Надежда Николаевна Петрова"
     },
     {
-      "id": "E6",
+      "id": "E231",
+      "person_id": "I21",
+      "family_id": null,
+      "type": "military",
+      "date": "20 OCT 1938",
+      "place": "Казань, Казанская губ.",
+      "label": "military: Иван Григорьевич Петров"
+    },
+    {
+      "id": "E12",
       "person_id": "I86",
       "family_id": null,
       "type": "birth",
@@ -4697,7 +6217,7 @@ window.CORE_DATA = {
       "label": "birth: Тихон Егорович Кузнецов"
     },
     {
-      "id": "E7",
+      "id": "E13",
       "person_id": "I86",
       "family_id": null,
       "type": "baptism",
@@ -4706,7 +6226,7 @@ window.CORE_DATA = {
       "label": "baptism: Тихон Егорович Кузнецов"
     },
     {
-      "id": "E14",
+      "id": "E53",
       "person_id": "I82",
       "family_id": null,
       "type": "baptism",
@@ -4715,7 +6235,7 @@ window.CORE_DATA = {
       "label": "baptism: Варвара Егоровна Петрова"
     },
     {
-      "id": "E13",
+      "id": "E52",
       "person_id": "I82",
       "family_id": null,
       "type": "birth",
@@ -4724,7 +6244,7 @@ window.CORE_DATA = {
       "label": "birth: Варвара Егоровна Петрова"
     },
     {
-      "id": "E144",
+      "id": "E16",
       "person_id": "I100",
       "family_id": null,
       "type": "birth",
@@ -4733,7 +6253,7 @@ window.CORE_DATA = {
       "label": "birth: Надежда Николаевна Петрова"
     },
     {
-      "id": "E27",
+      "id": "E130",
       "person_id": "I53",
       "family_id": null,
       "type": "birth",
@@ -4742,7 +6262,16 @@ window.CORE_DATA = {
       "label": "birth: Пётр Петрович Петров"
     },
     {
-      "id": "E227",
+      "id": "E135",
+      "person_id": "I31",
+      "family_id": null,
+      "type": "relocation",
+      "date": "21 NOV 1939",
+      "place": "Сызрань, Симбирская губ.",
+      "label": "relocation: Иван Николаевич Петров"
+    },
+    {
+      "id": "E339",
       "person_id": null,
       "family_id": "F13",
       "type": "marriage",
@@ -4751,7 +6280,7 @@ window.CORE_DATA = {
       "label": "marriage: family F13"
     },
     {
-      "id": "E137",
+      "id": "E114",
       "person_id": "I75",
       "family_id": null,
       "type": "birth",
@@ -4760,7 +6289,7 @@ window.CORE_DATA = {
       "label": "birth: Иван Петрович Иванов"
     },
     {
-      "id": "E197",
+      "id": "E220",
       "person_id": "I63",
       "family_id": null,
       "type": "birth",
@@ -4769,7 +6298,7 @@ window.CORE_DATA = {
       "label": "birth: Прасковья Васильевна Волкова"
     },
     {
-      "id": "E68",
+      "id": "E80",
       "person_id": "I62",
       "family_id": null,
       "type": "birth",
@@ -4778,7 +6307,16 @@ window.CORE_DATA = {
       "label": "birth: Яков Дмитриевич Морозов"
     },
     {
-      "id": "E180",
+      "id": "E96",
+      "person_id": "I29",
+      "family_id": null,
+      "type": "relocation",
+      "date": "1 JUN 1940",
+      "place": "Самара, Самарская губ.",
+      "label": "relocation: Павел Николаевич Петров"
+    },
+    {
+      "id": "E92",
       "person_id": "I72",
       "family_id": null,
       "type": "birth",
@@ -4787,7 +6325,7 @@ window.CORE_DATA = {
       "label": "birth: Надежда Павловна Петрова"
     },
     {
-      "id": "E131",
+      "id": "E237",
       "person_id": "I6",
       "family_id": null,
       "type": "death",
@@ -4796,7 +6334,25 @@ window.CORE_DATA = {
       "label": "death: Иван Михайлович Соколов"
     },
     {
-      "id": "E152",
+      "id": "E238",
+      "person_id": "I6",
+      "family_id": null,
+      "type": "burial",
+      "date": "5 APR 1940",
+      "place": "Москва",
+      "label": "burial: Иван Михайлович Соколов"
+    },
+    {
+      "id": "E155",
+      "person_id": "I32",
+      "family_id": null,
+      "type": "residence",
+      "date": "7 JUL 1940",
+      "place": "Сызрань, Симбирская губ.",
+      "label": "residence: Ирина Алексеевна Смирнова"
+    },
+    {
+      "id": "E140",
       "person_id": "I83",
       "family_id": null,
       "type": "birth",
@@ -4805,7 +6361,25 @@ window.CORE_DATA = {
       "label": "birth: Сергей Егорович Петров"
     },
     {
-      "id": "E29",
+      "id": "E257",
+      "person_id": "I36",
+      "family_id": null,
+      "type": "residence",
+      "date": "9 MAY 1940",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "residence: Василий Тимофеевич Петров"
+    },
+    {
+      "id": "E248",
+      "person_id": "I40",
+      "family_id": null,
+      "type": "war",
+      "date": "1 JUL 1941",
+      "place": "Москва",
+      "label": "war: Михаил Тихонович Попов"
+    },
+    {
+      "id": "E84",
       "person_id": "I87",
       "family_id": null,
       "type": "birth",
@@ -4814,7 +6388,16 @@ window.CORE_DATA = {
       "label": "birth: Клавдия Ивановна Кузнецова"
     },
     {
-      "id": "E147",
+      "id": "E298",
+      "person_id": "I38",
+      "family_id": null,
+      "type": "military",
+      "date": "11 MAR 1941",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "military: Николай Тимофеевич Петров"
+    },
+    {
+      "id": "E34",
       "person_id": "I57",
       "family_id": null,
       "type": "birth",
@@ -4823,7 +6406,7 @@ window.CORE_DATA = {
       "label": "birth: Анна Павловна Иванова"
     },
     {
-      "id": "E231",
+      "id": "E343",
       "person_id": null,
       "family_id": "F17",
       "type": "marriage",
@@ -4832,7 +6415,7 @@ window.CORE_DATA = {
       "label": "marriage: family F17"
     },
     {
-      "id": "E186",
+      "id": "E323",
       "person_id": "I56",
       "family_id": null,
       "type": "birth",
@@ -4841,7 +6424,43 @@ window.CORE_DATA = {
       "label": "birth: Ольга Петровна Петрова"
     },
     {
-      "id": "E156",
+      "id": "E125",
+      "person_id": "I23",
+      "family_id": null,
+      "type": "war",
+      "date": "22 JUN 1941",
+      "place": "Казань, Казанская губ.",
+      "label": "war: Дмитрий Кузьмич Морозов"
+    },
+    {
+      "id": "E208",
+      "person_id": "I9",
+      "family_id": null,
+      "type": "war",
+      "date": "22 JUN 1941",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "war: Николай Иванович Соколов"
+    },
+    {
+      "id": "E276",
+      "person_id": "I19",
+      "family_id": null,
+      "type": "war",
+      "date": "22 JUN 1941",
+      "place": "Казань, Казанская губ.",
+      "label": "war: Пётр Григорьевич Петров"
+    },
+    {
+      "id": "E311",
+      "person_id": "I37",
+      "family_id": null,
+      "type": "war",
+      "date": "22 JUN 1941",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "war: Дмитрий Тимофеевич Петров"
+    },
+    {
+      "id": "E197",
       "person_id": "I71",
       "family_id": null,
       "type": "birth",
@@ -4850,7 +6469,7 @@ window.CORE_DATA = {
       "label": "birth: Михаил Павлович Петров"
     },
     {
-      "id": "E208",
+      "id": "E267",
       "person_id": "I65",
       "family_id": null,
       "type": "birth",
@@ -4859,7 +6478,7 @@ window.CORE_DATA = {
       "label": "birth: Ирина Ивановна Волкова"
     },
     {
-      "id": "E157",
+      "id": "E198",
       "person_id": "I71",
       "family_id": null,
       "type": "baptism",
@@ -4868,7 +6487,7 @@ window.CORE_DATA = {
       "label": "baptism: Михаил Павлович Петров"
     },
     {
-      "id": "E129",
+      "id": "E308",
       "person_id": "I37",
       "family_id": null,
       "type": "death",
@@ -4877,7 +6496,16 @@ window.CORE_DATA = {
       "label": "death: Дмитрий Тимофеевич Петров"
     },
     {
-      "id": "E183",
+      "id": "E309",
+      "person_id": "I37",
+      "family_id": null,
+      "type": "burial",
+      "date": "13 JUN 1942",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "burial: Дмитрий Тимофеевич Петров"
+    },
+    {
+      "id": "E304",
       "person_id": "I84",
       "family_id": null,
       "type": "birth",
@@ -4886,7 +6514,7 @@ window.CORE_DATA = {
       "label": "birth: Надежда Егоровна Петрова"
     },
     {
-      "id": "E43",
+      "id": "E264",
       "person_id": "I93",
       "family_id": null,
       "type": "birth",
@@ -4895,7 +6523,7 @@ window.CORE_DATA = {
       "label": "birth: Елена Петровна Кузнецова"
     },
     {
-      "id": "E149",
+      "id": "E233",
       "person_id": "I55",
       "family_id": null,
       "type": "birth",
@@ -4904,7 +6532,7 @@ window.CORE_DATA = {
       "label": "birth: Михаил Петрович Петров"
     },
     {
-      "id": "E142",
+      "id": "E150",
       "person_id": "I74",
       "family_id": null,
       "type": "birth",
@@ -4913,7 +6541,7 @@ window.CORE_DATA = {
       "label": "birth: Дарья Григорьевна Морозова"
     },
     {
-      "id": "E101",
+      "id": "E288",
       "person_id": "I12",
       "family_id": null,
       "type": "death",
@@ -4922,7 +6550,7 @@ window.CORE_DATA = {
       "label": "death: Михаил Павлович Морозов"
     },
     {
-      "id": "E150",
+      "id": "E136",
       "person_id": "I66",
       "family_id": null,
       "type": "birth",
@@ -4931,7 +6559,16 @@ window.CORE_DATA = {
       "label": "birth: Надежда Павловна Петрова"
     },
     {
-      "id": "E51",
+      "id": "E289",
+      "person_id": "I12",
+      "family_id": null,
+      "type": "burial",
+      "date": "20 DEC 1944",
+      "place": "церковь Николая Чудотворца, Сызрань",
+      "label": "burial: Михаил Павлович Морозов"
+    },
+    {
+      "id": "E205",
       "person_id": "I9",
       "family_id": null,
       "type": "death",
@@ -4940,7 +6577,16 @@ window.CORE_DATA = {
       "label": "death: Николай Иванович Соколов"
     },
     {
-      "id": "E52",
+      "id": "E206",
+      "person_id": "I9",
+      "family_id": null,
+      "type": "burial",
+      "date": "24 MAY 1944",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "burial: Николай Иванович Соколов"
+    },
+    {
+      "id": "E129",
       "person_id": "I92",
       "family_id": null,
       "type": "birth",
@@ -4949,7 +6595,7 @@ window.CORE_DATA = {
       "label": "birth: Яков Михайлович Попов"
     },
     {
-      "id": "E26",
+      "id": "E187",
       "person_id": "I96",
       "family_id": null,
       "type": "birth",
@@ -4958,7 +6604,7 @@ window.CORE_DATA = {
       "label": "birth: Тихон Дмитриевич Петров"
     },
     {
-      "id": "E25",
+      "id": "E83",
       "person_id": "I88",
       "family_id": null,
       "type": "birth",
@@ -4967,7 +6613,7 @@ window.CORE_DATA = {
       "label": "birth: Тимофей Михайлович Попов"
     },
     {
-      "id": "E174",
+      "id": "E66",
       "person_id": "I64",
       "family_id": null,
       "type": "birth",
@@ -4976,7 +6622,7 @@ window.CORE_DATA = {
       "label": "birth: Дмитрий Павлович Волков"
     },
     {
-      "id": "E90",
+      "id": "E218",
       "person_id": "I11",
       "family_id": null,
       "type": "death",
@@ -4985,7 +6631,16 @@ window.CORE_DATA = {
       "label": "death: Варвара Алексеевна Иванова"
     },
     {
-      "id": "E73",
+      "id": "E219",
+      "person_id": "I11",
+      "family_id": null,
+      "type": "burial",
+      "date": "17 DEC 1945",
+      "place": "церковь Рождества Христова, с. Рождествено",
+      "label": "burial: Варвара Алексеевна Иванова"
+    },
+    {
+      "id": "E21",
       "person_id": "I78",
       "family_id": null,
       "type": "birth",
@@ -4994,7 +6649,7 @@ window.CORE_DATA = {
       "label": "birth: Прасковья Ивановна Петрова"
     },
     {
-      "id": "E28",
+      "id": "E232",
       "person_id": "I81",
       "family_id": null,
       "type": "birth",
@@ -5003,7 +6658,7 @@ window.CORE_DATA = {
       "label": "birth: Дмитрий Егорович Петров"
     },
     {
-      "id": "E82",
+      "id": "E246",
       "person_id": "I40",
       "family_id": null,
       "type": "death",
@@ -5012,7 +6667,16 @@ window.CORE_DATA = {
       "label": "death: Михаил Тихонович Попов"
     },
     {
-      "id": "E207",
+      "id": "E247",
+      "person_id": "I40",
+      "family_id": null,
+      "type": "burial",
+      "date": "30 JUL 1945",
+      "place": "Москва",
+      "label": "burial: Михаил Тихонович Попов"
+    },
+    {
+      "id": "E190",
       "person_id": "I16",
       "family_id": null,
       "type": "death",
@@ -5021,7 +6685,16 @@ window.CORE_DATA = {
       "label": "death: Дмитрий Иванович Соколов"
     },
     {
-      "id": "E76",
+      "id": "E191",
+      "person_id": "I16",
+      "family_id": null,
+      "type": "burial",
+      "date": "7 DEC 1945",
+      "place": "Москва",
+      "label": "burial: Дмитрий Иванович Соколов"
+    },
+    {
+      "id": "E10",
       "person_id": "I98",
       "family_id": null,
       "type": "birth",
@@ -5030,7 +6703,7 @@ window.CORE_DATA = {
       "label": "birth: Ольга Романовна Морозова"
     },
     {
-      "id": "E119",
+      "id": "E30",
       "person_id": "I67",
       "family_id": null,
       "type": "birth",
@@ -5039,7 +6712,7 @@ window.CORE_DATA = {
       "label": "birth: Пелагея Павловна Петрова"
     },
     {
-      "id": "E120",
+      "id": "E31",
       "person_id": "I67",
       "family_id": null,
       "type": "baptism",
@@ -5048,7 +6721,7 @@ window.CORE_DATA = {
       "label": "baptism: Пелагея Павловна Петрова"
     },
     {
-      "id": "E159",
+      "id": "E109",
       "person_id": "I91",
       "family_id": null,
       "type": "birth",
@@ -5057,7 +6730,7 @@ window.CORE_DATA = {
       "label": "birth: Ирина Михайловна Попова"
     },
     {
-      "id": "E20",
+      "id": "E185",
       "person_id": "I90",
       "family_id": null,
       "type": "baptism",
@@ -5066,7 +6739,7 @@ window.CORE_DATA = {
       "label": "baptism: Наталья Михайловна Попова"
     },
     {
-      "id": "E126",
+      "id": "E182",
       "person_id": "I95",
       "family_id": null,
       "type": "birth",
@@ -5075,7 +6748,7 @@ window.CORE_DATA = {
       "label": "birth: Дарья Николаевна Иванова"
     },
     {
-      "id": "E19",
+      "id": "E184",
       "person_id": "I90",
       "family_id": null,
       "type": "birth",
@@ -5084,7 +6757,7 @@ window.CORE_DATA = {
       "label": "birth: Наталья Михайловна Попова"
     },
     {
-      "id": "E203",
+      "id": "E271",
       "person_id": "I19",
       "family_id": null,
       "type": "death",
@@ -5093,7 +6766,16 @@ window.CORE_DATA = {
       "label": "death: Пётр Григорьевич Петров"
     },
     {
-      "id": "E35",
+      "id": "E273",
+      "person_id": "I19",
+      "family_id": null,
+      "type": "burial",
+      "date": "7 JAN 1946",
+      "place": "Казань, Казанская губ.",
+      "label": "burial: Пётр Григорьевич Петров"
+    },
+    {
+      "id": "E235",
       "person_id": "I97",
       "family_id": null,
       "type": "birth",
@@ -5102,7 +6784,16 @@ window.CORE_DATA = {
       "label": "birth: Прасковья Дмитриевна Петрова"
     },
     {
-      "id": "E134",
+      "id": "E51",
+      "person_id": "I43",
+      "family_id": null,
+      "type": "divorce",
+      "date": "9 SEP 1946",
+      "place": "Санкт-Петербург",
+      "label": "divorce: Михаил Дмитриевич Петров"
+    },
+    {
+      "id": "E317",
       "person_id": "I61",
       "family_id": null,
       "type": "birth",
@@ -5111,7 +6802,7 @@ window.CORE_DATA = {
       "label": "birth: Прасковья Дмитриевна Морозова"
     },
     {
-      "id": "E236",
+      "id": "E348",
       "person_id": null,
       "family_id": "F22",
       "type": "marriage",
@@ -5120,7 +6811,7 @@ window.CORE_DATA = {
       "label": "marriage: family F22"
     },
     {
-      "id": "E109",
+      "id": "E196",
       "person_id": "I89",
       "family_id": null,
       "type": "birth",
@@ -5129,7 +6820,7 @@ window.CORE_DATA = {
       "label": "birth: Мария Михайловна Попова"
     },
     {
-      "id": "E80",
+      "id": "E285",
       "person_id": "I79",
       "family_id": null,
       "type": "birth",
@@ -5138,7 +6829,7 @@ window.CORE_DATA = {
       "label": "birth: Илья Иванович Петров"
     },
     {
-      "id": "E47",
+      "id": "E157",
       "person_id": "I73",
       "family_id": null,
       "type": "baptism",
@@ -5147,7 +6838,7 @@ window.CORE_DATA = {
       "label": "baptism: Яков Павлович Петров"
     },
     {
-      "id": "E87",
+      "id": "E228",
       "person_id": "I59",
       "family_id": null,
       "type": "birth",
@@ -5156,7 +6847,7 @@ window.CORE_DATA = {
       "label": "birth: Ульяна Егоровна Кузнецова"
     },
     {
-      "id": "E46",
+      "id": "E156",
       "person_id": "I73",
       "family_id": null,
       "type": "birth",
@@ -5165,7 +6856,7 @@ window.CORE_DATA = {
       "label": "birth: Яков Павлович Петров"
     },
     {
-      "id": "E194",
+      "id": "E111",
       "person_id": "I80",
       "family_id": null,
       "type": "birth",
@@ -5174,7 +6865,7 @@ window.CORE_DATA = {
       "label": "birth: Ульяна Степановна Соколова"
     },
     {
-      "id": "E33",
+      "id": "E44",
       "person_id": "I85",
       "family_id": null,
       "type": "birth",
@@ -5183,7 +6874,7 @@ window.CORE_DATA = {
       "label": "birth: Надежда Тихоновна Иванова"
     },
     {
-      "id": "E78",
+      "id": "E253",
       "person_id": "I76",
       "family_id": null,
       "type": "birth",
@@ -5192,7 +6883,7 @@ window.CORE_DATA = {
       "label": "birth: Екатерина Тихоновна Морозова"
     },
     {
-      "id": "E93",
+      "id": "E299",
       "person_id": "I94",
       "family_id": null,
       "type": "birth",
@@ -5201,7 +6892,7 @@ window.CORE_DATA = {
       "label": "birth: Николай Романович Попов"
     },
     {
-      "id": "E168",
+      "id": "E71",
       "person_id": "I68",
       "family_id": null,
       "type": "birth",
@@ -5210,7 +6901,7 @@ window.CORE_DATA = {
       "label": "birth: Егор Павлович Петров"
     },
     {
-      "id": "E169",
+      "id": "E72",
       "person_id": "I68",
       "family_id": null,
       "type": "baptism",
@@ -5219,7 +6910,7 @@ window.CORE_DATA = {
       "label": "baptism: Егор Павлович Петров"
     },
     {
-      "id": "E110",
+      "id": "E27",
       "person_id": "I69",
       "family_id": null,
       "type": "birth",
@@ -5228,7 +6919,7 @@ window.CORE_DATA = {
       "label": "birth: Екатерина Павловна Петрова"
     },
     {
-      "id": "E111",
+      "id": "E28",
       "person_id": "I69",
       "family_id": null,
       "type": "baptism",
@@ -5237,7 +6928,16 @@ window.CORE_DATA = {
       "label": "baptism: Екатерина Павловна Петрова"
     },
     {
-      "id": "E48",
+      "id": "E180",
+      "person_id": "I60",
+      "family_id": null,
+      "type": "education",
+      "date": "1 SEP 1952",
+      "place": "Самара, Самарская губ.",
+      "label": "education: Михаил Дмитриевич Морозов"
+    },
+    {
+      "id": "E143",
       "person_id": "I70",
       "family_id": null,
       "type": "birth",
@@ -5246,7 +6946,7 @@ window.CORE_DATA = {
       "label": "birth: Варвара Егоровна Кузнецова"
     },
     {
-      "id": "E41",
+      "id": "E169",
       "person_id": "I18",
       "family_id": null,
       "type": "death",
@@ -5255,7 +6955,25 @@ window.CORE_DATA = {
       "label": "death: Надежда Романовна Морозова"
     },
     {
-      "id": "E213",
+      "id": "E171",
+      "person_id": "I18",
+      "family_id": null,
+      "type": "burial",
+      "date": "29 FEB 1952",
+      "place": "Бугуруслан, Самарская губ.",
+      "label": "burial: Надежда Романовна Морозова"
+    },
+    {
+      "id": "E120",
+      "person_id": "I24",
+      "family_id": null,
+      "type": "burial",
+      "date": "10 MAR 1953",
+      "place": "Казанский собор, Самара",
+      "label": "burial: Илья Михайлович Морозов"
+    },
+    {
+      "id": "E118",
       "person_id": "I24",
       "family_id": null,
       "type": "death",
@@ -5264,7 +6982,25 @@ window.CORE_DATA = {
       "label": "death: Илья Михайлович Морозов"
     },
     {
-      "id": "E92",
+      "id": "E56",
+      "person_id": "I82",
+      "family_id": null,
+      "type": "education",
+      "date": "1 SEP 1954",
+      "place": "Санкт-Петербург",
+      "label": "education: Варвара Егоровна Петрова"
+    },
+    {
+      "id": "E303",
+      "person_id": "I54",
+      "family_id": null,
+      "type": "education",
+      "date": "1 SEP 1954",
+      "place": "Самара, Самарская губ.",
+      "label": "education: Мария Петровна Петрова"
+    },
+    {
+      "id": "E47",
       "person_id": "I48",
       "family_id": null,
       "type": "death",
@@ -5273,7 +7009,43 @@ window.CORE_DATA = {
       "label": "death: Ирина Алексеевна Кузнецова"
     },
     {
-      "id": "E125",
+      "id": "E48",
+      "person_id": "I48",
+      "family_id": null,
+      "type": "burial",
+      "date": "29 JUL 1954",
+      "place": "Санкт-Петербург",
+      "label": "burial: Ирина Алексеевна Кузнецова"
+    },
+    {
+      "id": "E279",
+      "person_id": "I20",
+      "family_id": null,
+      "type": "residence",
+      "date": "18 JUN 1955",
+      "place": "Казань, Казанская губ.",
+      "label": "residence: Дарья Григорьевна Петрова"
+    },
+    {
+      "id": "E132",
+      "person_id": "I53",
+      "family_id": null,
+      "type": "education",
+      "date": "12 SEP 1956",
+      "place": "Казань, Казанская губ.",
+      "label": "education: Пётр Петрович Петров"
+    },
+    {
+      "id": "E19",
+      "person_id": "I100",
+      "family_id": null,
+      "type": "residence",
+      "date": "11 JAN 1960",
+      "place": "Самара, Самарская губ.",
+      "label": "residence: Надежда Николаевна Петрова"
+    },
+    {
+      "id": "E325",
       "person_id": "I47",
       "family_id": null,
       "type": "death",
@@ -5282,7 +7054,16 @@ window.CORE_DATA = {
       "label": "death: Григорий Дмитриевич Петров"
     },
     {
-      "id": "E238",
+      "id": "E326",
+      "person_id": "I47",
+      "family_id": null,
+      "type": "burial",
+      "date": "18 MAR 1960",
+      "place": "Бугуруслан, Самарская губ.",
+      "label": "burial: Григорий Дмитриевич Петров"
+    },
+    {
+      "id": "E350",
       "person_id": null,
       "family_id": "F24",
       "type": "marriage",
@@ -5291,7 +7072,7 @@ window.CORE_DATA = {
       "label": "marriage: family F24"
     },
     {
-      "id": "E72",
+      "id": "E39",
       "person_id": "I26",
       "family_id": null,
       "type": "death",
@@ -5300,7 +7081,16 @@ window.CORE_DATA = {
       "label": "death: Павел Михайлович Морозов"
     },
     {
-      "id": "E245",
+      "id": "E40",
+      "person_id": "I26",
+      "family_id": null,
+      "type": "burial",
+      "date": "30 DEC 1960",
+      "place": "Вознесенский собор, Самара",
+      "label": "burial: Павел Михайлович Морозов"
+    },
+    {
+      "id": "E357",
       "person_id": null,
       "family_id": "F31",
       "type": "marriage",
@@ -5309,7 +7099,7 @@ window.CORE_DATA = {
       "label": "marriage: family F31"
     },
     {
-      "id": "E240",
+      "id": "E352",
       "person_id": null,
       "family_id": "F26",
       "type": "marriage",
@@ -5318,7 +7108,7 @@ window.CORE_DATA = {
       "label": "marriage: family F26"
     },
     {
-      "id": "E249",
+      "id": "E361",
       "person_id": null,
       "family_id": "F35",
       "type": "marriage",
@@ -5327,7 +7117,7 @@ window.CORE_DATA = {
       "label": "marriage: family F35"
     },
     {
-      "id": "E242",
+      "id": "E354",
       "person_id": null,
       "family_id": "F28",
       "type": "marriage",
@@ -5336,7 +7126,7 @@ window.CORE_DATA = {
       "label": "marriage: family F28"
     },
     {
-      "id": "E158",
+      "id": "E199",
       "person_id": "I71",
       "family_id": null,
       "type": "death",
@@ -5345,7 +7135,7 @@ window.CORE_DATA = {
       "label": "death: Михаил Павлович Петров"
     },
     {
-      "id": "E237",
+      "id": "E349",
       "person_id": null,
       "family_id": "F23",
       "type": "marriage",
@@ -5354,7 +7144,34 @@ window.CORE_DATA = {
       "label": "marriage: family F23"
     },
     {
-      "id": "E58",
+      "id": "E181",
+      "person_id": "I60",
+      "family_id": null,
+      "type": "relocation",
+      "date": "5 SEP 1961",
+      "place": "Сызрань, Симбирская губ.",
+      "label": "relocation: Михаил Дмитриевич Морозов"
+    },
+    {
+      "id": "E200",
+      "person_id": "I71",
+      "family_id": null,
+      "type": "burial",
+      "date": "6 AUG 1961",
+      "place": "Вознесенский собор, Самара",
+      "label": "burial: Михаил Павлович Петров"
+    },
+    {
+      "id": "E133",
+      "person_id": "I53",
+      "family_id": null,
+      "type": "relocation",
+      "date": "8 AUG 1962",
+      "place": "Самара, Самарская губ.",
+      "label": "relocation: Пётр Петрович Петров"
+    },
+    {
+      "id": "E214",
       "person_id": "I41",
       "family_id": null,
       "type": "death",
@@ -5363,7 +7180,25 @@ window.CORE_DATA = {
       "label": "death: Ульяна Яковлевна Кузнецова"
     },
     {
-      "id": "E244",
+      "id": "E216",
+      "person_id": "I41",
+      "family_id": null,
+      "type": "burial",
+      "date": "16 AUG 1963",
+      "place": "церковь Николая Чудотворца, Сызрань",
+      "label": "burial: Ульяна Яковлевна Кузнецова"
+    },
+    {
+      "id": "E179",
+      "person_id": "I60",
+      "family_id": null,
+      "type": "residence",
+      "date": "12 APR 1965",
+      "place": "Сызрань, Симбирская губ.",
+      "label": "residence: Михаил Дмитриевич Морозов"
+    },
+    {
+      "id": "E356",
       "person_id": null,
       "family_id": "F30",
       "type": "marriage",
@@ -5372,7 +7207,7 @@ window.CORE_DATA = {
       "label": "marriage: family F30"
     },
     {
-      "id": "E253",
+      "id": "E365",
       "person_id": null,
       "family_id": "F39",
       "type": "marriage",
@@ -5381,7 +7216,16 @@ window.CORE_DATA = {
       "label": "marriage: family F39"
     },
     {
-      "id": "E239",
+      "id": "E234",
+      "person_id": "I55",
+      "family_id": null,
+      "type": "relocation",
+      "date": "10 OCT 1966",
+      "place": "Самара, Самарская губ.",
+      "label": "relocation: Михаил Петрович Петров"
+    },
+    {
+      "id": "E351",
       "person_id": null,
       "family_id": "F25",
       "type": "marriage",
@@ -5390,7 +7234,7 @@ window.CORE_DATA = {
       "label": "marriage: family F25"
     },
     {
-      "id": "E250",
+      "id": "E362",
       "person_id": null,
       "family_id": "F36",
       "type": "marriage",
@@ -5399,7 +7243,7 @@ window.CORE_DATA = {
       "label": "marriage: family F36"
     },
     {
-      "id": "E37",
+      "id": "E210",
       "person_id": "I28",
       "family_id": null,
       "type": "death",
@@ -5408,7 +7252,16 @@ window.CORE_DATA = {
       "label": "death: Ульяна Михайловна Морозова"
     },
     {
-      "id": "E32",
+      "id": "E212",
+      "person_id": "I28",
+      "family_id": null,
+      "type": "burial",
+      "date": "16 APR 1967",
+      "place": "Казань, Казанская губ.",
+      "label": "burial: Ульяна Михайловна Морозова"
+    },
+    {
+      "id": "E122",
       "person_id": "I23",
       "family_id": null,
       "type": "death",
@@ -5417,7 +7270,16 @@ window.CORE_DATA = {
       "label": "death: Дмитрий Кузьмич Морозов"
     },
     {
-      "id": "E251",
+      "id": "E123",
+      "person_id": "I23",
+      "family_id": null,
+      "type": "burial",
+      "date": "22 JAN 1967",
+      "place": "Казань, Казанская губ.",
+      "label": "burial: Дмитрий Кузьмич Морозов"
+    },
+    {
+      "id": "E363",
       "person_id": null,
       "family_id": "F37",
       "type": "marriage",
@@ -5426,7 +7288,7 @@ window.CORE_DATA = {
       "label": "marriage: family F37"
     },
     {
-      "id": "E163",
+      "id": "E69",
       "person_id": "I22",
       "family_id": null,
       "type": "death",
@@ -5435,7 +7297,25 @@ window.CORE_DATA = {
       "label": "death: Ирина Николаевна Кузнецова"
     },
     {
-      "id": "E114",
+      "id": "E128",
+      "person_id": "I51",
+      "family_id": null,
+      "type": "burial",
+      "date": "11 SEP 1968",
+      "place": "церковь Рождества Христова, с. Рождествено",
+      "label": "burial: Ольга Сергеевна Соколова"
+    },
+    {
+      "id": "E70",
+      "person_id": "I22",
+      "family_id": null,
+      "type": "burial",
+      "date": "12 AUG 1968",
+      "place": "Москва",
+      "label": "burial: Ирина Николаевна Кузнецова"
+    },
+    {
+      "id": "E127",
       "person_id": "I51",
       "family_id": null,
       "type": "death",
@@ -5444,7 +7324,7 @@ window.CORE_DATA = {
       "label": "death: Ольга Сергеевна Соколова"
     },
     {
-      "id": "E252",
+      "id": "E364",
       "person_id": null,
       "family_id": "F38",
       "type": "marriage",
@@ -5453,7 +7333,7 @@ window.CORE_DATA = {
       "label": "marriage: family F38"
     },
     {
-      "id": "E201",
+      "id": "E147",
       "person_id": "I35",
       "family_id": null,
       "type": "death",
@@ -5462,7 +7342,16 @@ window.CORE_DATA = {
       "label": "death: Ольга Тимофеевна Петрова"
     },
     {
-      "id": "E118",
+      "id": "E148",
+      "person_id": "I35",
+      "family_id": null,
+      "type": "burial",
+      "date": "19 AUG 1970",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "burial: Ольга Тимофеевна Петрова"
+    },
+    {
+      "id": "E59",
       "person_id": "I13",
       "family_id": null,
       "type": "death",
@@ -5471,7 +7360,7 @@ window.CORE_DATA = {
       "label": "death: Елена Ильинична Морозова"
     },
     {
-      "id": "E167",
+      "id": "E225",
       "person_id": "I39",
       "family_id": null,
       "type": "death",
@@ -5480,7 +7369,16 @@ window.CORE_DATA = {
       "label": "death: Прасковья Михайловна Смирнова"
     },
     {
-      "id": "E246",
+      "id": "E131",
+      "person_id": "I53",
+      "family_id": null,
+      "type": "residence",
+      "date": "20 MAR 1970",
+      "place": "Самара, Самарская губ.",
+      "label": "residence: Пётр Петрович Петров"
+    },
+    {
+      "id": "E358",
       "person_id": null,
       "family_id": "F32",
       "type": "marriage",
@@ -5489,7 +7387,25 @@ window.CORE_DATA = {
       "label": "marriage: family F32"
     },
     {
-      "id": "E248",
+      "id": "E226",
+      "person_id": "I39",
+      "family_id": null,
+      "type": "burial",
+      "date": "4 SEP 1970",
+      "place": "Санкт-Петербург",
+      "label": "burial: Прасковья Михайловна Смирнова"
+    },
+    {
+      "id": "E302",
+      "person_id": "I54",
+      "family_id": null,
+      "type": "residence",
+      "date": "8 MAR 1970",
+      "place": "Самара, Самарская губ.",
+      "label": "residence: Мария Петровна Петрова"
+    },
+    {
+      "id": "E360",
       "person_id": null,
       "family_id": "F34",
       "type": "marriage",
@@ -5498,7 +7414,7 @@ window.CORE_DATA = {
       "label": "marriage: family F34"
     },
     {
-      "id": "E254",
+      "id": "E366",
       "person_id": null,
       "family_id": "F40",
       "type": "marriage",
@@ -5507,7 +7423,7 @@ window.CORE_DATA = {
       "label": "marriage: family F40"
     },
     {
-      "id": "E61",
+      "id": "E64",
       "person_id": "I49",
       "family_id": null,
       "type": "death",
@@ -5516,7 +7432,7 @@ window.CORE_DATA = {
       "label": "death: Агриппина Сергеевна Иванова"
     },
     {
-      "id": "E241",
+      "id": "E353",
       "person_id": null,
       "family_id": "F27",
       "type": "marriage",
@@ -5525,7 +7441,7 @@ window.CORE_DATA = {
       "label": "marriage: family F27"
     },
     {
-      "id": "E243",
+      "id": "E355",
       "person_id": null,
       "family_id": "F29",
       "type": "marriage",
@@ -5534,7 +7450,7 @@ window.CORE_DATA = {
       "label": "marriage: family F29"
     },
     {
-      "id": "E247",
+      "id": "E359",
       "person_id": null,
       "family_id": "F33",
       "type": "marriage",
@@ -5543,7 +7459,7 @@ window.CORE_DATA = {
       "label": "marriage: family F33"
     },
     {
-      "id": "E55",
+      "id": "E251",
       "person_id": "I52",
       "family_id": null,
       "type": "death",
@@ -5552,7 +7468,16 @@ window.CORE_DATA = {
       "label": "death: Варвара Ильинична Иванова"
     },
     {
-      "id": "E153",
+      "id": "E252",
+      "person_id": "I52",
+      "family_id": null,
+      "type": "burial",
+      "date": "17 MAR 1977",
+      "place": "Бугуруслан, Самарская губ.",
+      "label": "burial: Варвара Ильинична Иванова"
+    },
+    {
+      "id": "E141",
       "person_id": "I83",
       "family_id": null,
       "type": "death",
@@ -5561,7 +7486,16 @@ window.CORE_DATA = {
       "label": "death: Сергей Егорович Петров"
     },
     {
-      "id": "E135",
+      "id": "E142",
+      "person_id": "I83",
+      "family_id": null,
+      "type": "burial",
+      "date": "14 AUG 1979",
+      "place": "Санкт-Петербург",
+      "label": "burial: Сергей Егорович Петров"
+    },
+    {
+      "id": "E318",
       "person_id": "I61",
       "family_id": null,
       "type": "death",
@@ -5570,7 +7504,16 @@ window.CORE_DATA = {
       "label": "death: Прасковья Дмитриевна Морозова"
     },
     {
-      "id": "E198",
+      "id": "E320",
+      "person_id": "I61",
+      "family_id": null,
+      "type": "burial",
+      "date": "23 JUL 1980",
+      "place": "Вознесенский собор, Самара",
+      "label": "burial: Прасковья Дмитриевна Морозова"
+    },
+    {
+      "id": "E221",
       "person_id": "I63",
       "family_id": null,
       "type": "death",
@@ -5579,7 +7522,7 @@ window.CORE_DATA = {
       "label": "death: Прасковья Васильевна Волкова"
     },
     {
-      "id": "E12",
+      "id": "E153",
       "person_id": "I32",
       "family_id": null,
       "type": "death",
@@ -5588,7 +7531,16 @@ window.CORE_DATA = {
       "label": "death: Ирина Алексеевна Смирнова"
     },
     {
-      "id": "E173",
+      "id": "E154",
+      "person_id": "I32",
+      "family_id": null,
+      "type": "burial",
+      "date": "4 OCT 1981",
+      "place": "церковь Николая Чудотворца, Сызрань",
+      "label": "burial: Ирина Алексеевна Смирнова"
+    },
+    {
+      "id": "E322",
       "person_id": "I42",
       "family_id": null,
       "type": "death",
@@ -5597,7 +7549,7 @@ window.CORE_DATA = {
       "label": "death: Ульяна Петровна Смирнова"
     },
     {
-      "id": "E44",
+      "id": "E265",
       "person_id": "I93",
       "family_id": null,
       "type": "death",
@@ -5606,7 +7558,7 @@ window.CORE_DATA = {
       "label": "death: Елена Петровна Кузнецова"
     },
     {
-      "id": "E5",
+      "id": "E87",
       "person_id": "I34",
       "family_id": null,
       "type": "death",
@@ -5615,7 +7567,7 @@ window.CORE_DATA = {
       "label": "death: Егор Тимофеевич Петров"
     },
     {
-      "id": "E105",
+      "id": "E139",
       "person_id": "I33",
       "family_id": null,
       "type": "death",
@@ -5624,7 +7576,16 @@ window.CORE_DATA = {
       "label": "death: Софья Романовна Иванова"
     },
     {
-      "id": "E66",
+      "id": "E88",
+      "person_id": "I34",
+      "family_id": null,
+      "type": "burial",
+      "date": "3 OCT 1985",
+      "place": "Казанский собор, Самара",
+      "label": "burial: Егор Тимофеевич Петров"
+    },
+    {
+      "id": "E256",
       "person_id": "I36",
       "family_id": null,
       "type": "death",
@@ -5633,7 +7594,7 @@ window.CORE_DATA = {
       "label": "death: Василий Тимофеевич Петров"
     },
     {
-      "id": "E77",
+      "id": "E11",
       "person_id": "I98",
       "family_id": null,
       "type": "death",
@@ -5642,7 +7603,7 @@ window.CORE_DATA = {
       "label": "death: Ольга Романовна Морозова"
     },
     {
-      "id": "E209",
+      "id": "E268",
       "person_id": "I65",
       "family_id": null,
       "type": "death",
@@ -5651,7 +7612,7 @@ window.CORE_DATA = {
       "label": "death: Ирина Ивановна Волкова"
     },
     {
-      "id": "E143",
+      "id": "E151",
       "person_id": "I74",
       "family_id": null,
       "type": "death",
@@ -5660,7 +7621,7 @@ window.CORE_DATA = {
       "label": "death: Дарья Григорьевна Морозова"
     },
     {
-      "id": "E121",
+      "id": "E32",
       "person_id": "I67",
       "family_id": null,
       "type": "death",
@@ -5669,7 +7630,7 @@ window.CORE_DATA = {
       "label": "death: Пелагея Павловна Петрова"
     },
     {
-      "id": "E3",
+      "id": "E98",
       "person_id": "I50",
       "family_id": null,
       "type": "death",
@@ -5678,7 +7639,7 @@ window.CORE_DATA = {
       "label": "death: Ульяна Фёдоровна Иванова"
     },
     {
-      "id": "E177",
+      "id": "E278",
       "person_id": "I20",
       "family_id": null,
       "type": "death",
@@ -5687,7 +7648,7 @@ window.CORE_DATA = {
       "label": "death: Дарья Григорьевна Петрова"
     },
     {
-      "id": "E138",
+      "id": "E115",
       "person_id": "I75",
       "family_id": null,
       "type": "death",
@@ -5696,7 +7657,7 @@ window.CORE_DATA = {
       "label": "death: Иван Петрович Иванов"
     },
     {
-      "id": "E127",
+      "id": "E183",
       "person_id": "I95",
       "family_id": null,
       "type": "death",
@@ -5705,7 +7666,7 @@ window.CORE_DATA = {
       "label": "death: Дарья Николаевна Иванова"
     },
     {
-      "id": "E15",
+      "id": "E54",
       "person_id": "I82",
       "family_id": null,
       "type": "death",
@@ -5714,7 +7675,7 @@ window.CORE_DATA = {
       "label": "death: Варвара Егоровна Петрова"
     },
     {
-      "id": "E195",
+      "id": "E112",
       "person_id": "I80",
       "family_id": null,
       "type": "death",
@@ -5723,7 +7684,7 @@ window.CORE_DATA = {
       "label": "death: Ульяна Степановна Соколова"
     },
     {
-      "id": "E191",
+      "id": "E166",
       "person_id": "I58",
       "family_id": null,
       "type": "death",
@@ -5732,7 +7693,7 @@ window.CORE_DATA = {
       "label": "death: Павел Петрович Смирнов"
     },
     {
-      "id": "E97",
+      "id": "E3",
       "person_id": "I30",
       "family_id": null,
       "type": "death",
@@ -5741,7 +7702,7 @@ window.CORE_DATA = {
       "label": "death: Прасковья Николаевна Петрова"
     },
     {
-      "id": "E94",
+      "id": "E300",
       "person_id": "I94",
       "family_id": null,
       "type": "death",
@@ -5750,7 +7711,7 @@ window.CORE_DATA = {
       "label": "death: Николай Романович Попов"
     },
     {
-      "id": "E30",
+      "id": "E85",
       "person_id": "I87",
       "family_id": null,
       "type": "death",
@@ -5759,7 +7720,7 @@ window.CORE_DATA = {
       "label": "death: Клавдия Ивановна Кузнецова"
     },
     {
-      "id": "E21",
+      "id": "E186",
       "person_id": "I90",
       "family_id": null,
       "type": "death",
@@ -5768,7 +7729,7 @@ window.CORE_DATA = {
       "label": "death: Наталья Михайловна Попова"
     },
     {
-      "id": "E86",
+      "id": "E202",
       "person_id": "I99",
       "family_id": null,
       "type": "death",
@@ -5777,7 +7738,16 @@ window.CORE_DATA = {
       "label": "death: Кузьма Николаевич Петров"
     },
     {
-      "id": "E49",
+      "id": "E203",
+      "person_id": "I99",
+      "family_id": null,
+      "type": "burial",
+      "date": "6 MAR 2009",
+      "place": "Казанский собор, Самара",
+      "label": "burial: Кузьма Николаевич Петров"
+    },
+    {
+      "id": "E144",
       "person_id": "I70",
       "family_id": null,
       "type": "death",
@@ -5786,7 +7756,7 @@ window.CORE_DATA = {
       "label": "death: Варвара Егоровна Кузнецова"
     },
     {
-      "id": "E8",
+      "id": "E14",
       "person_id": "I86",
       "family_id": null,
       "type": "death",
@@ -5795,7 +7765,7 @@ window.CORE_DATA = {
       "label": "death: Тихон Егорович Кузнецов"
     },
     {
-      "id": "E112",
+      "id": "E29",
       "person_id": "I69",
       "family_id": null,
       "type": "death",
@@ -5804,7 +7774,7 @@ window.CORE_DATA = {
       "label": "death: Екатерина Павловна Петрова"
     },
     {
-      "id": "E88",
+      "id": "E229",
       "person_id": "I59",
       "family_id": null,
       "type": "death",
@@ -5813,7 +7783,7 @@ window.CORE_DATA = {
       "label": "death: Ульяна Егоровна Кузнецова"
     },
     {
-      "id": "E181",
+      "id": "E93",
       "person_id": "I72",
       "family_id": null,
       "type": "death",
@@ -5822,7 +7792,7 @@ window.CORE_DATA = {
       "label": "death: Надежда Павловна Петрова"
     },
     {
-      "id": "E34",
+      "id": "E45",
       "person_id": "I85",
       "family_id": null,
       "type": "death",
@@ -5831,7 +7801,7 @@ window.CORE_DATA = {
       "label": "death: Надежда Тихоновна Иванова"
     },
     {
-      "id": "E184",
+      "id": "E305",
       "person_id": "I84",
       "family_id": null,
       "type": "death",
@@ -5840,7 +7810,7 @@ window.CORE_DATA = {
       "label": "death: Надежда Егоровна Петрова"
     },
     {
-      "id": "E160",
+      "id": "E110",
       "person_id": "I91",
       "family_id": null,
       "type": "death",
@@ -5849,7 +7819,7 @@ window.CORE_DATA = {
       "label": "death: Ирина Михайловна Попова"
     },
     {
-      "id": "E103",
+      "id": "E283",
       "person_id": "I77",
       "family_id": null,
       "type": "death",
@@ -5858,7 +7828,7 @@ window.CORE_DATA = {
       "label": "death: Николай Иванович Петров"
     },
     {
-      "id": "E69",
+      "id": "E81",
       "person_id": "I62",
       "family_id": null,
       "type": "death",
@@ -5867,7 +7837,7 @@ window.CORE_DATA = {
       "label": "death: Яков Дмитриевич Морозов"
     },
     {
-      "id": "E79",
+      "id": "E254",
       "person_id": "I76",
       "family_id": null,
       "type": "death",
@@ -5876,7 +7846,7 @@ window.CORE_DATA = {
       "label": "death: Екатерина Тихоновна Морозова"
     },
     {
-      "id": "E175",
+      "id": "E67",
       "person_id": "I64",
       "family_id": null,
       "type": "death",
@@ -5885,7 +7855,16 @@ window.CORE_DATA = {
       "label": "death: Дмитрий Павлович Волков"
     },
     {
-      "id": "E74",
+      "id": "E284",
+      "person_id": "I77",
+      "family_id": null,
+      "type": "burial",
+      "date": "4 NOV 2015",
+      "place": "с. Красный Яр, Самарская губ.",
+      "label": "burial: Николай Иванович Петров"
+    },
+    {
+      "id": "E22",
       "person_id": "I78",
       "family_id": null,
       "type": "death",
@@ -5894,7 +7873,7 @@ window.CORE_DATA = {
       "label": "death: Прасковья Ивановна Петрова"
     },
     {
-      "id": "E148",
+      "id": "E35",
       "person_id": "I57",
       "family_id": null,
       "type": "death",
@@ -5903,7 +7882,16 @@ window.CORE_DATA = {
       "label": "death: Анна Павловна Иванова"
     },
     {
-      "id": "E9",
+      "id": "E36",
+      "person_id": "I57",
+      "family_id": null,
+      "type": "burial",
+      "date": "7 NOV 2015",
+      "place": "Казань, Казанская губ.",
+      "label": "burial: Анна Павловна Иванова"
+    },
+    {
+      "id": "E15",
       "person_id": "I86",
       "family_id": null,
       "type": "occupation",
@@ -5912,106 +7900,7 @@ window.CORE_DATA = {
       "label": "occupation: Тихон Егорович Кузнецов"
     },
     {
-      "id": "E16",
-      "person_id": "I82",
-      "family_id": null,
-      "type": "occupation",
-      "date": "",
-      "place": "",
-      "label": "occupation: Варвара Егоровна Петрова"
-    },
-    {
-      "id": "E38",
-      "person_id": "I28",
-      "family_id": null,
-      "type": "occupation",
-      "date": "",
-      "place": "",
-      "label": "occupation: Ульяна Михайловна Морозова"
-    },
-    {
-      "id": "E42",
-      "person_id": "I18",
-      "family_id": null,
-      "type": "occupation",
-      "date": "",
-      "place": "",
-      "label": "occupation: Надежда Романовна Морозова"
-    },
-    {
-      "id": "E45",
-      "person_id": "I93",
-      "family_id": null,
-      "type": "occupation",
-      "date": "",
-      "place": "",
-      "label": "occupation: Елена Петровна Кузнецова"
-    },
-    {
-      "id": "E59",
-      "person_id": "I41",
-      "family_id": null,
-      "type": "occupation",
-      "date": "",
-      "place": "",
-      "label": "occupation: Ульяна Яковлевна Кузнецова"
-    },
-    {
-      "id": "E62",
-      "person_id": "I49",
-      "family_id": null,
-      "type": "occupation",
-      "date": "",
-      "place": "",
-      "label": "occupation: Агриппина Сергеевна Иванова"
-    },
-    {
-      "id": "E75",
-      "person_id": "I78",
-      "family_id": null,
-      "type": "occupation",
-      "date": "",
-      "place": "",
-      "label": "occupation: Прасковья Ивановна Петрова"
-    },
-    {
-      "id": "E122",
-      "person_id": "I67",
-      "family_id": null,
-      "type": "occupation",
-      "date": "",
-      "place": "",
-      "label": "occupation: Пелагея Павловна Петрова"
-    },
-    {
-      "id": "E133",
-      "person_id": "I60",
-      "family_id": null,
-      "type": "occupation",
-      "date": "",
-      "place": "",
-      "label": "occupation: Михаил Дмитриевич Морозов"
-    },
-    {
-      "id": "E136",
-      "person_id": "I61",
-      "family_id": null,
-      "type": "occupation",
-      "date": "",
-      "place": "",
-      "label": "occupation: Прасковья Дмитриевна Морозова"
-    },
-    {
-      "id": "E141",
-      "person_id": "I4",
-      "family_id": null,
-      "type": "occupation",
-      "date": "",
-      "place": "",
-      "label": "occupation: Елена Тихоновна Петрова"
-    },
-    {
-      "id": "E146",
+      "id": "E18",
       "person_id": "I100",
       "family_id": null,
       "type": "occupation",
@@ -6020,25 +7909,43 @@ window.CORE_DATA = {
       "label": "occupation: Надежда Николаевна Петрова"
     },
     {
-      "id": "E151",
-      "person_id": "I66",
+      "id": "E23",
+      "person_id": "I78",
       "family_id": null,
       "type": "occupation",
       "date": "",
       "place": "",
-      "label": "occupation: Надежда Павловна Петрова"
+      "label": "occupation: Прасковья Ивановна Петрова"
     },
     {
-      "id": "E165",
-      "person_id": "I8",
+      "id": "E33",
+      "person_id": "I67",
       "family_id": null,
       "type": "occupation",
       "date": "",
       "place": "",
-      "label": "occupation: Дарья Ивановна Соколова"
+      "label": "occupation: Пелагея Павловна Петрова"
     },
     {
-      "id": "E182",
+      "id": "E55",
+      "person_id": "I82",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Варвара Егоровна Петрова"
+    },
+    {
+      "id": "E65",
+      "person_id": "I49",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Агриппина Сергеевна Иванова"
+    },
+    {
+      "id": "E94",
       "person_id": "I72",
       "family_id": null,
       "type": "occupation",
@@ -6047,25 +7954,7 @@ window.CORE_DATA = {
       "label": "occupation: Надежда Павловна Петрова"
     },
     {
-      "id": "E185",
-      "person_id": "I84",
-      "family_id": null,
-      "type": "occupation",
-      "date": "",
-      "place": "",
-      "label": "occupation: Надежда Егоровна Петрова"
-    },
-    {
-      "id": "E193",
-      "person_id": "I44",
-      "family_id": null,
-      "type": "occupation",
-      "date": "",
-      "place": "",
-      "label": "occupation: Алексей Дмитриевич Петров"
-    },
-    {
-      "id": "E196",
+      "id": "E113",
       "person_id": "I80",
       "family_id": null,
       "type": "occupation",
@@ -6074,16 +7963,97 @@ window.CORE_DATA = {
       "label": "occupation: Ульяна Степановна Соколова"
     },
     {
-      "id": "E204",
-      "person_id": "I19",
+      "id": "E119",
+      "person_id": "I24",
       "family_id": null,
       "type": "occupation",
       "date": "",
       "place": "",
-      "label": "occupation: Пётр Григорьевич Петров"
+      "label": "occupation: Илья Михайлович Морозов"
     },
     {
-      "id": "E210",
+      "id": "E137",
+      "person_id": "I66",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Надежда Павловна Петрова"
+    },
+    {
+      "id": "E170",
+      "person_id": "I18",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Надежда Романовна Морозова"
+    },
+    {
+      "id": "E178",
+      "person_id": "I60",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Михаил Дмитриевич Морозов"
+    },
+    {
+      "id": "E211",
+      "person_id": "I28",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Ульяна Михайловна Морозова"
+    },
+    {
+      "id": "E215",
+      "person_id": "I41",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Ульяна Яковлевна Кузнецова"
+    },
+    {
+      "id": "E223",
+      "person_id": "I44",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Алексей Дмитриевич Петров"
+    },
+    {
+      "id": "E242",
+      "person_id": "I8",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Дарья Ивановна Соколова"
+    },
+    {
+      "id": "E261",
+      "person_id": "I4",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Елена Тихоновна Петрова"
+    },
+    {
+      "id": "E266",
+      "person_id": "I93",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Елена Петровна Кузнецова"
+    },
+    {
+      "id": "E269",
       "person_id": "I65",
       "family_id": null,
       "type": "occupation",
@@ -6092,1225 +8062,1803 @@ window.CORE_DATA = {
       "label": "occupation: Ирина Ивановна Волкова"
     },
     {
-      "id": "E214",
-      "person_id": "I24",
+      "id": "E272",
+      "person_id": "I19",
       "family_id": null,
       "type": "occupation",
       "date": "",
       "place": "",
-      "label": "occupation: Илья Михайлович Морозов"
+      "label": "occupation: Пётр Григорьевич Петров"
+    },
+    {
+      "id": "E306",
+      "person_id": "I84",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Надежда Егоровна Петрова"
+    },
+    {
+      "id": "E319",
+      "person_id": "I61",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Прасковья Дмитриевна Морозова"
     }
   ],
   "places": {
-    "Самара, Самарская губ.": {
-      "id": "P1",
-      "name": "Самара, Самарская губ.",
-      "refs": [
-        {
-          "type": "person_event",
-          "person_id": "I54",
-          "event_id": "E1"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I34",
-          "event_id": "E4"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I34",
-          "event_id": "E5"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I85",
-          "event_id": "E33"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I85",
-          "event_id": "E34"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I46",
-          "event_id": "E56"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I26",
-          "event_id": "E70"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I26",
-          "event_id": "E72"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I79",
-          "event_id": "E80"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I99",
-          "event_id": "E85"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I99",
-          "event_id": "E86"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I69",
-          "event_id": "E110"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I69",
-          "event_id": "E112"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I67",
-          "event_id": "E119"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I67",
-          "event_id": "E121"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I60",
-          "event_id": "E132"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I61",
-          "event_id": "E134"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I61",
-          "event_id": "E135"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I100",
-          "event_id": "E144"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I66",
-          "event_id": "E150"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I71",
-          "event_id": "E156"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I71",
-          "event_id": "E158"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I8",
-          "event_id": "E164"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I68",
-          "event_id": "E168"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I42",
-          "event_id": "E172"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I42",
-          "event_id": "E173"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I72",
-          "event_id": "E180"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I72",
-          "event_id": "E181"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I24",
-          "event_id": "E211"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I24",
-          "event_id": "E213"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F5",
-          "event_id": "E219"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F14",
-          "event_id": "E228"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F24",
-          "event_id": "E238"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F27",
-          "event_id": "E241"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F29",
-          "event_id": "E243"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F30",
-          "event_id": "E244"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F31",
-          "event_id": "E245"
-        }
-      ]
-    },
-    "Казань, Казанская губ.": {
-      "id": "P2",
-      "name": "Казань, Казанская губ.",
-      "refs": [
-        {
-          "type": "person_event",
-          "person_id": "I50",
-          "event_id": "E2"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I50",
-          "event_id": "E3"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I86",
-          "event_id": "E6"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I86",
-          "event_id": "E8"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I21",
-          "event_id": "E10"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I53",
-          "event_id": "E27"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I23",
-          "event_id": "E31"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I23",
-          "event_id": "E32"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I28",
-          "event_id": "E36"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I28",
-          "event_id": "E37"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I62",
-          "event_id": "E68"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I62",
-          "event_id": "E69"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I5",
-          "event_id": "E106"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I5",
-          "event_id": "E108"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I57",
-          "event_id": "E147"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I57",
-          "event_id": "E148"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I64",
-          "event_id": "E174"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I64",
-          "event_id": "E175"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I20",
-          "event_id": "E176"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I20",
-          "event_id": "E177"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I7",
-          "event_id": "E178"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I7",
-          "event_id": "E179"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I56",
-          "event_id": "E186"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I19",
-          "event_id": "E202"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I19",
-          "event_id": "E203"
-        }
-      ]
-    },
-    "Вознесенский собор, Самара": {
-      "id": "P3",
-      "name": "Вознесенский собор, Самара",
-      "refs": [
-        {
-          "type": "person_event",
-          "person_id": "I86",
-          "event_id": "E7"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I1",
-          "event_id": "E23"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I26",
-          "event_id": "E71"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I30",
-          "event_id": "E96"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I5",
-          "event_id": "E107"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I13",
-          "event_id": "E117"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I100",
-          "event_id": "E145"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I16",
-          "event_id": "E206"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F10",
-          "event_id": "E224"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F18",
-          "event_id": "E232"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F21",
-          "event_id": "E235"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F22",
-          "event_id": "E236"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F33",
-          "event_id": "E247"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F38",
-          "event_id": "E252"
-        }
-      ]
-    },
-    "Сызрань, Симбирская губ.": {
-      "id": "P4",
-      "name": "Сызрань, Симбирская губ.",
-      "refs": [
-        {
-          "type": "person_event",
-          "person_id": "I32",
-          "event_id": "E11"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I32",
-          "event_id": "E12"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I93",
-          "event_id": "E43"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I93",
-          "event_id": "E44"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I73",
-          "event_id": "E46"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I41",
-          "event_id": "E57"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I41",
-          "event_id": "E58"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I12",
-          "event_id": "E99"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I12",
-          "event_id": "E101"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I33",
-          "event_id": "E104"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I33",
-          "event_id": "E105"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I74",
-          "event_id": "E142"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I74",
-          "event_id": "E143"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I25",
-          "event_id": "E161"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I58",
-          "event_id": "E190"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I58",
-          "event_id": "E191"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I63",
-          "event_id": "E197"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I63",
-          "event_id": "E198"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F32",
-          "event_id": "E246"
-        }
-      ]
-    },
-    "Санкт-Петербург": {
-      "id": "P5",
-      "name": "Санкт-Петербург",
-      "refs": [
-        {
-          "type": "person_event",
-          "person_id": "I82",
-          "event_id": "E13"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I82",
-          "event_id": "E15"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I48",
-          "event_id": "E91"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I48",
-          "event_id": "E92"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I94",
-          "event_id": "E93"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I94",
-          "event_id": "E94"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I75",
-          "event_id": "E137"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I75",
-          "event_id": "E138"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I83",
-          "event_id": "E152"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I83",
-          "event_id": "E153"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I39",
-          "event_id": "E166"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I39",
-          "event_id": "E167"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I80",
-          "event_id": "E194"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I80",
-          "event_id": "E195"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F36",
-          "event_id": "E250"
-        }
-      ]
-    },
-    "церковь Николая Чудотворца, Сызрань": {
-      "id": "P6",
-      "name": "церковь Николая Чудотворца, Сызрань",
-      "refs": [
-        {
-          "type": "person_event",
-          "person_id": "I82",
-          "event_id": "E14"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I18",
-          "event_id": "E40"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I52",
-          "event_id": "E54"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I69",
-          "event_id": "E111"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I71",
-          "event_id": "E157"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F8",
-          "event_id": "E222"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F11",
-          "event_id": "E225"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F23",
-          "event_id": "E237"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F37",
-          "event_id": "E251"
-        }
-      ]
-    },
-    "с. Рождествено, Самарский уезд, Самарская губ.": {
-      "id": "P7",
-      "name": "с. Рождествено, Самарский уезд, Самарская губ.",
-      "refs": [
-        {
-          "type": "person_event",
-          "person_id": "I3",
-          "event_id": "E17"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I3",
-          "event_id": "E18"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I1",
-          "event_id": "E22"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I1",
-          "event_id": "E24"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I49",
-          "event_id": "E60"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I49",
-          "event_id": "E61"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I2",
-          "event_id": "E83"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I2",
-          "event_id": "E84"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I11",
-          "event_id": "E89"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I11",
-          "event_id": "E90"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I51",
-          "event_id": "E113"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I51",
-          "event_id": "E114"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I10",
-          "event_id": "E115"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F1",
-          "event_id": "E215"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F2",
-          "event_id": "E216"
-        }
-      ]
-    },
-    "Москва": {
-      "id": "P8",
-      "name": "Москва",
-      "refs": [
-        {
-          "type": "person_event",
-          "person_id": "I90",
-          "event_id": "E19"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I90",
-          "event_id": "E21"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I88",
-          "event_id": "E25"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I70",
-          "event_id": "E48"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I70",
-          "event_id": "E49"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I92",
-          "event_id": "E52"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I76",
-          "event_id": "E78"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I76",
-          "event_id": "E79"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I40",
-          "event_id": "E81"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I40",
-          "event_id": "E82"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I89",
-          "event_id": "E109"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I6",
-          "event_id": "E130"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I6",
-          "event_id": "E131"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I22",
-          "event_id": "E162"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I22",
-          "event_id": "E163"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I43",
-          "event_id": "E187"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I44",
-          "event_id": "E192"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I16",
-          "event_id": "E205"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I16",
-          "event_id": "E207"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F19",
-          "event_id": "E233"
-        }
-      ]
-    },
-    "церковь Рождества Христова, с. Рождествено": {
-      "id": "P9",
-      "name": "церковь Рождества Христова, с. Рождествено",
-      "refs": [
-        {
-          "type": "person_event",
-          "person_id": "I90",
-          "event_id": "E20"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I73",
-          "event_id": "E47"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I12",
-          "event_id": "E100"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I45",
-          "event_id": "E155"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I24",
-          "event_id": "E212"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F6",
-          "event_id": "E220"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F12",
-          "event_id": "E226"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F20",
-          "event_id": "E234"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F26",
-          "event_id": "E240"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F39",
-          "event_id": "E253"
-        },
-        {
-          "type": "family_event",
-          "family_id": "F40",
-          "event_id": "E254"
-        }
-      ]
-    },
     "с. Красный Яр, Самарская губ.": {
-      "id": "P10",
+      "id": "P1",
       "name": "с. Красный Яр, Самарская губ.",
       "refs": [
         {
           "type": "person_event",
-          "person_id": "I96",
-          "event_id": "E26"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I81",
-          "event_id": "E28"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I97",
-          "event_id": "E35"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I9",
-          "event_id": "E50"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I9",
-          "event_id": "E51"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I17",
-          "event_id": "E63"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I17",
-          "event_id": "E64"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I36",
-          "event_id": "E65"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I36",
-          "event_id": "E66"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I15",
-          "event_id": "E67"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I78",
-          "event_id": "E73"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I78",
-          "event_id": "E74"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I59",
-          "event_id": "E87"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I59",
-          "event_id": "E88"
+          "person_id": "I30",
+          "event_id": "E1"
         },
         {
           "type": "person_event",
           "person_id": "I30",
-          "event_id": "E95"
+          "event_id": "E3"
         },
         {
           "type": "person_event",
-          "person_id": "I30",
-          "event_id": "E97"
+          "person_id": "I78",
+          "event_id": "E21"
         },
         {
           "type": "person_event",
-          "person_id": "I31",
-          "event_id": "E98"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I77",
-          "event_id": "E102"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I77",
-          "event_id": "E103"
+          "person_id": "I78",
+          "event_id": "E22"
         },
         {
           "type": "person_event",
           "person_id": "I13",
-          "event_id": "E116"
+          "event_id": "E57"
         },
         {
           "type": "person_event",
           "person_id": "I13",
-          "event_id": "E118"
+          "event_id": "E59"
         },
         {
           "type": "person_event",
-          "person_id": "I38",
-          "event_id": "E123"
+          "person_id": "I13",
+          "event_id": "E60"
         },
         {
           "type": "person_event",
-          "person_id": "I37",
-          "event_id": "E128"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I37",
-          "event_id": "E129"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I4",
-          "event_id": "E139"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I4",
-          "event_id": "E140"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I55",
-          "event_id": "E149"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I91",
-          "event_id": "E159"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I91",
-          "event_id": "E160"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I14",
-          "event_id": "E170"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I84",
-          "event_id": "E183"
-        },
-        {
-          "type": "person_event",
-          "person_id": "I84",
-          "event_id": "E184"
+          "person_id": "I13",
+          "event_id": "E62"
         },
         {
           "type": "person_event",
           "person_id": "I27",
-          "event_id": "E188"
+          "event_id": "E82"
         },
         {
           "type": "person_event",
           "person_id": "I29",
-          "event_id": "E189"
+          "event_id": "E95"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I14",
+          "event_id": "E102"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I14",
+          "event_id": "E104"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I14",
+          "event_id": "E106"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I14",
+          "event_id": "E107"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I91",
+          "event_id": "E109"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I91",
+          "event_id": "E110"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I31",
+          "event_id": "E134"
         },
         {
           "type": "person_event",
           "person_id": "I35",
-          "event_id": "E199"
+          "event_id": "E145"
         },
         {
           "type": "person_event",
           "person_id": "I35",
-          "event_id": "E201"
+          "event_id": "E147"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I35",
+          "event_id": "E148"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I96",
+          "event_id": "E187"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I9",
+          "event_id": "E204"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I9",
+          "event_id": "E205"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I9",
+          "event_id": "E206"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I9",
+          "event_id": "E207"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I9",
+          "event_id": "E208"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I59",
+          "event_id": "E228"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I59",
+          "event_id": "E229"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I81",
+          "event_id": "E232"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I55",
+          "event_id": "E233"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I97",
+          "event_id": "E235"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I36",
+          "event_id": "E255"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I36",
+          "event_id": "E256"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I36",
+          "event_id": "E257"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I36",
+          "event_id": "E258"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I4",
+          "event_id": "E259"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I4",
+          "event_id": "E260"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I4",
+          "event_id": "E262"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I15",
+          "event_id": "E263"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I77",
+          "event_id": "E282"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I77",
+          "event_id": "E283"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I77",
+          "event_id": "E284"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I17",
+          "event_id": "E294"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I17",
+          "event_id": "E295"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I17",
+          "event_id": "E296"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I38",
+          "event_id": "E297"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I38",
+          "event_id": "E298"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I84",
+          "event_id": "E304"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I84",
+          "event_id": "E305"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I37",
+          "event_id": "E307"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I37",
+          "event_id": "E308"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I37",
+          "event_id": "E309"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I37",
+          "event_id": "E310"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I37",
+          "event_id": "E311"
         },
         {
           "type": "family_event",
           "family_id": "F3",
-          "event_id": "E217"
+          "event_id": "E329"
         },
         {
           "type": "family_event",
           "family_id": "F7",
-          "event_id": "E221"
+          "event_id": "E333"
         },
         {
           "type": "family_event",
           "family_id": "F13",
-          "event_id": "E227"
+          "event_id": "E339"
         },
         {
           "type": "family_event",
           "family_id": "F15",
-          "event_id": "E229"
+          "event_id": "E341"
         },
         {
           "type": "family_event",
           "family_id": "F16",
-          "event_id": "E230"
+          "event_id": "E342"
         },
         {
           "type": "family_event",
           "family_id": "F17",
-          "event_id": "E231"
+          "event_id": "E343"
         }
       ]
     },
-    "Бугуруслан, Самарская губ.": {
-      "id": "P11",
-      "name": "Бугуруслан, Самарская губ.",
+    "Вознесенский собор, Самара": {
+      "id": "P2",
+      "name": "Вознесенский собор, Самара",
       "refs": [
         {
           "type": "person_event",
-          "person_id": "I87",
-          "event_id": "E29"
+          "person_id": "I30",
+          "event_id": "E2"
         },
         {
           "type": "person_event",
-          "person_id": "I87",
-          "event_id": "E30"
+          "person_id": "I30",
+          "event_id": "E4"
         },
         {
           "type": "person_event",
-          "person_id": "I18",
-          "event_id": "E39"
+          "person_id": "I86",
+          "event_id": "E13"
         },
         {
           "type": "person_event",
-          "person_id": "I18",
+          "person_id": "I100",
+          "event_id": "E17"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I26",
+          "event_id": "E38"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I26",
+          "event_id": "E40"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I26",
           "event_id": "E41"
         },
         {
           "type": "person_event",
-          "person_id": "I52",
-          "event_id": "E53"
+          "person_id": "I13",
+          "event_id": "E58"
         },
         {
           "type": "person_event",
-          "person_id": "I52",
-          "event_id": "E55"
+          "person_id": "I13",
+          "event_id": "E61"
         },
         {
           "type": "person_event",
-          "person_id": "I98",
-          "event_id": "E76"
+          "person_id": "I5",
+          "event_id": "E74"
         },
         {
           "type": "person_event",
-          "person_id": "I98",
+          "person_id": "I5",
           "event_id": "E77"
         },
         {
           "type": "person_event",
-          "person_id": "I47",
-          "event_id": "E124"
+          "person_id": "I1",
+          "event_id": "E159"
         },
         {
           "type": "person_event",
-          "person_id": "I47",
-          "event_id": "E125"
+          "person_id": "I16",
+          "event_id": "E189"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I16",
+          "event_id": "E192"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I71",
+          "event_id": "E200"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I61",
+          "event_id": "E320"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F10",
+          "event_id": "E336"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F18",
+          "event_id": "E344"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F21",
+          "event_id": "E347"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F22",
+          "event_id": "E348"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F33",
+          "event_id": "E359"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F38",
+          "event_id": "E364"
+        }
+      ]
+    },
+    "с. Рождествено, Самарский уезд, Самарская губ.": {
+      "id": "P3",
+      "name": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I2",
+          "event_id": "E5"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I2",
+          "event_id": "E6"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I2",
+          "event_id": "E8"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I2",
+          "event_id": "E9"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I3",
+          "event_id": "E24"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I3",
+          "event_id": "E25"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I49",
+          "event_id": "E63"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I49",
+          "event_id": "E64"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I51",
+          "event_id": "E126"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I51",
+          "event_id": "E127"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I1",
+          "event_id": "E158"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I1",
+          "event_id": "E160"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I1",
+          "event_id": "E162"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I1",
+          "event_id": "E164"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I11",
+          "event_id": "E217"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I11",
+          "event_id": "E218"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I10",
+          "event_id": "E280"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F1",
+          "event_id": "E327"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F2",
+          "event_id": "E328"
+        }
+      ]
+    },
+    "церковь Рождества Христова, с. Рождествено": {
+      "id": "P4",
+      "name": "церковь Рождества Христова, с. Рождествено",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I2",
+          "event_id": "E7"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I3",
+          "event_id": "E26"
         },
         {
           "type": "person_event",
           "person_id": "I45",
+          "event_id": "E100"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I24",
+          "event_id": "E117"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I51",
+          "event_id": "E128"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I73",
+          "event_id": "E157"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I1",
+          "event_id": "E161"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I1",
+          "event_id": "E163"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I90",
+          "event_id": "E185"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I11",
+          "event_id": "E219"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I12",
+          "event_id": "E287"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F6",
+          "event_id": "E332"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F12",
+          "event_id": "E338"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F20",
+          "event_id": "E346"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F26",
+          "event_id": "E352"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F39",
+          "event_id": "E365"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F40",
+          "event_id": "E366"
+        }
+      ]
+    },
+    "Бугуруслан, Самарская губ.": {
+      "id": "P5",
+      "name": "Бугуруслан, Самарская губ.",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I98",
+          "event_id": "E10"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I98",
+          "event_id": "E11"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I87",
+          "event_id": "E84"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I87",
+          "event_id": "E85"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I45",
+          "event_id": "E99"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I18",
+          "event_id": "E167"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I18",
+          "event_id": "E169"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I18",
+          "event_id": "E171"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I18",
+          "event_id": "E172"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I18",
+          "event_id": "E174"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I18",
+          "event_id": "E175"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I18",
+          "event_id": "E176"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I52",
+          "event_id": "E249"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I52",
+          "event_id": "E251"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I52",
+          "event_id": "E252"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I47",
+          "event_id": "E324"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I47",
+          "event_id": "E325"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I47",
+          "event_id": "E326"
+        }
+      ]
+    },
+    "Казань, Казанская губ.": {
+      "id": "P6",
+      "name": "Казань, Казанская губ.",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I86",
+          "event_id": "E12"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I86",
+          "event_id": "E14"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I57",
+          "event_id": "E34"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I57",
+          "event_id": "E35"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I57",
+          "event_id": "E36"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I64",
+          "event_id": "E66"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I64",
+          "event_id": "E67"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I5",
+          "event_id": "E73"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I5",
+          "event_id": "E75"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I5",
+          "event_id": "E76"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I5",
+          "event_id": "E78"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I5",
+          "event_id": "E79"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I62",
+          "event_id": "E80"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I62",
+          "event_id": "E81"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I50",
+          "event_id": "E97"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I50",
+          "event_id": "E98"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I45",
+          "event_id": "E101"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I23",
+          "event_id": "E121"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I23",
+          "event_id": "E122"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I23",
+          "event_id": "E123"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I23",
+          "event_id": "E124"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I23",
+          "event_id": "E125"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I53",
+          "event_id": "E130"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I53",
+          "event_id": "E132"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I28",
+          "event_id": "E209"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I28",
+          "event_id": "E210"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I28",
+          "event_id": "E212"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I21",
+          "event_id": "E230"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I21",
+          "event_id": "E231"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I19",
+          "event_id": "E270"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I19",
+          "event_id": "E271"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I19",
+          "event_id": "E273"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I19",
+          "event_id": "E275"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I19",
+          "event_id": "E276"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I20",
+          "event_id": "E277"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I20",
+          "event_id": "E278"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I20",
+          "event_id": "E279"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I7",
+          "event_id": "E312"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I7",
+          "event_id": "E313"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I7",
+          "event_id": "E314"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I7",
+          "event_id": "E315"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I7",
+          "event_id": "E316"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I56",
+          "event_id": "E323"
+        }
+      ]
+    },
+    "Самара, Самарская губ.": {
+      "id": "P7",
+      "name": "Самара, Самарская губ.",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I100",
+          "event_id": "E16"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I100",
+          "event_id": "E19"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I46",
+          "event_id": "E20"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I69",
+          "event_id": "E27"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I69",
+          "event_id": "E29"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I67",
+          "event_id": "E30"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I67",
+          "event_id": "E32"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I26",
+          "event_id": "E37"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I26",
+          "event_id": "E39"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I26",
+          "event_id": "E42"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I26",
+          "event_id": "E43"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I85",
+          "event_id": "E44"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I85",
+          "event_id": "E45"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I68",
+          "event_id": "E71"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I34",
+          "event_id": "E86"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I34",
+          "event_id": "E87"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I34",
+          "event_id": "E89"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I34",
+          "event_id": "E90"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I34",
+          "event_id": "E91"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I72",
+          "event_id": "E92"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I72",
+          "event_id": "E93"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I29",
+          "event_id": "E96"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I14",
+          "event_id": "E108"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I24",
+          "event_id": "E116"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I24",
+          "event_id": "E118"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I53",
+          "event_id": "E131"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I53",
+          "event_id": "E133"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I66",
+          "event_id": "E136"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I60",
+          "event_id": "E177"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I60",
+          "event_id": "E180"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I71",
+          "event_id": "E197"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I71",
+          "event_id": "E199"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I99",
+          "event_id": "E201"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I99",
+          "event_id": "E202"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I55",
+          "event_id": "E234"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I8",
+          "event_id": "E241"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I8",
+          "event_id": "E243"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I8",
+          "event_id": "E244"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I79",
+          "event_id": "E285"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I12",
+          "event_id": "E291"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I54",
+          "event_id": "E301"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I54",
+          "event_id": "E302"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I54",
+          "event_id": "E303"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I61",
+          "event_id": "E317"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I61",
+          "event_id": "E318"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I42",
+          "event_id": "E321"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I42",
+          "event_id": "E322"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F5",
+          "event_id": "E331"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F14",
+          "event_id": "E340"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F24",
+          "event_id": "E350"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F27",
+          "event_id": "E353"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F29",
+          "event_id": "E355"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F30",
+          "event_id": "E356"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F31",
+          "event_id": "E357"
+        }
+      ]
+    },
+    "церковь Николая Чудотворца, Сызрань": {
+      "id": "P8",
+      "name": "церковь Николая Чудотворца, Сызрань",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I69",
+          "event_id": "E28"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I82",
+          "event_id": "E53"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I32",
           "event_id": "E154"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I18",
+          "event_id": "E168"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I18",
+          "event_id": "E173"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I71",
+          "event_id": "E198"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I41",
+          "event_id": "E216"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I52",
+          "event_id": "E250"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I12",
+          "event_id": "E289"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I12",
+          "event_id": "E290"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F8",
+          "event_id": "E334"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F11",
+          "event_id": "E337"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F23",
+          "event_id": "E349"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F37",
+          "event_id": "E363"
         }
       ]
     },
     "Казанский собор, Самара": {
-      "id": "P12",
+      "id": "P9",
       "name": "Казанский собор, Самара",
       "refs": [
         {
           "type": "person_event",
           "person_id": "I67",
-          "event_id": "E120"
+          "event_id": "E31"
         },
         {
           "type": "person_event",
           "person_id": "I68",
-          "event_id": "E169"
+          "event_id": "E72"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I34",
+          "event_id": "E88"
         },
         {
           "type": "person_event",
           "person_id": "I14",
-          "event_id": "E171"
+          "event_id": "E103"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I14",
+          "event_id": "E105"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I24",
+          "event_id": "E120"
         },
         {
           "type": "person_event",
           "person_id": "I35",
-          "event_id": "E200"
+          "event_id": "E146"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I35",
+          "event_id": "E149"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I99",
+          "event_id": "E203"
         },
         {
           "type": "family_event",
           "family_id": "F4",
-          "event_id": "E218"
+          "event_id": "E330"
         },
         {
           "type": "family_event",
           "family_id": "F9",
-          "event_id": "E223"
+          "event_id": "E335"
         },
         {
           "type": "family_event",
           "family_id": "F25",
-          "event_id": "E239"
+          "event_id": "E351"
         },
         {
           "type": "family_event",
           "family_id": "F28",
-          "event_id": "E242"
+          "event_id": "E354"
         },
         {
           "type": "family_event",
           "family_id": "F34",
-          "event_id": "E248"
+          "event_id": "E360"
         },
         {
           "type": "family_event",
           "family_id": "F35",
-          "event_id": "E249"
+          "event_id": "E361"
+        }
+      ]
+    },
+    "Санкт-Петербург": {
+      "id": "P10",
+      "name": "Санкт-Петербург",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I48",
+          "event_id": "E46"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I48",
+          "event_id": "E47"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I48",
+          "event_id": "E48"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I43",
+          "event_id": "E50"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I43",
+          "event_id": "E51"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I82",
+          "event_id": "E52"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I82",
+          "event_id": "E54"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I82",
+          "event_id": "E56"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I80",
+          "event_id": "E111"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I80",
+          "event_id": "E112"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I75",
+          "event_id": "E114"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I75",
+          "event_id": "E115"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I83",
+          "event_id": "E140"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I83",
+          "event_id": "E141"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I83",
+          "event_id": "E142"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I39",
+          "event_id": "E224"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I39",
+          "event_id": "E225"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I39",
+          "event_id": "E226"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I39",
+          "event_id": "E227"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I94",
+          "event_id": "E299"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I94",
+          "event_id": "E300"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F36",
+          "event_id": "E362"
+        }
+      ]
+    },
+    "Москва": {
+      "id": "P11",
+      "name": "Москва",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I43",
+          "event_id": "E49"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I22",
+          "event_id": "E68"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I22",
+          "event_id": "E69"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I22",
+          "event_id": "E70"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I88",
+          "event_id": "E83"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I92",
+          "event_id": "E129"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I70",
+          "event_id": "E143"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I70",
+          "event_id": "E144"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I90",
+          "event_id": "E184"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I90",
+          "event_id": "E186"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I16",
+          "event_id": "E188"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I16",
+          "event_id": "E190"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I16",
+          "event_id": "E191"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I16",
+          "event_id": "E193"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I16",
+          "event_id": "E194"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I16",
+          "event_id": "E195"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I89",
+          "event_id": "E196"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I44",
+          "event_id": "E222"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I6",
+          "event_id": "E236"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I6",
+          "event_id": "E237"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I6",
+          "event_id": "E238"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I6",
+          "event_id": "E239"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I6",
+          "event_id": "E240"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I40",
+          "event_id": "E245"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I40",
+          "event_id": "E246"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I40",
+          "event_id": "E247"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I40",
+          "event_id": "E248"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I76",
+          "event_id": "E253"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I76",
+          "event_id": "E254"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I19",
+          "event_id": "E274"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F19",
+          "event_id": "E345"
+        }
+      ]
+    },
+    "Сызрань, Симбирская губ.": {
+      "id": "P12",
+      "name": "Сызрань, Симбирская губ.",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I31",
+          "event_id": "E135"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I33",
+          "event_id": "E138"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I33",
+          "event_id": "E139"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I74",
+          "event_id": "E150"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I74",
+          "event_id": "E151"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I32",
+          "event_id": "E152"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I32",
+          "event_id": "E153"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I32",
+          "event_id": "E155"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I73",
+          "event_id": "E156"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I58",
+          "event_id": "E165"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I58",
+          "event_id": "E166"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I60",
+          "event_id": "E179"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I60",
+          "event_id": "E181"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I41",
+          "event_id": "E213"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I41",
+          "event_id": "E214"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I63",
+          "event_id": "E220"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I63",
+          "event_id": "E221"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I93",
+          "event_id": "E264"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I93",
+          "event_id": "E265"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I25",
+          "event_id": "E281"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I12",
+          "event_id": "E286"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I12",
+          "event_id": "E288"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I12",
+          "event_id": "E292"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I12",
+          "event_id": "E293"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F32",
+          "event_id": "E358"
         }
       ]
     },
@@ -7321,22 +9869,22 @@ window.CORE_DATA = {
         {
           "type": "person_event",
           "person_id": "I95",
-          "event_id": "E126"
+          "event_id": "E182"
         },
         {
           "type": "person_event",
           "person_id": "I95",
-          "event_id": "E127"
+          "event_id": "E183"
         },
         {
           "type": "person_event",
           "person_id": "I65",
-          "event_id": "E208"
+          "event_id": "E267"
         },
         {
           "type": "person_event",
           "person_id": "I65",
-          "event_id": "E209"
+          "event_id": "E268"
         }
       ]
     }
@@ -7344,7 +9892,7 @@ window.CORE_DATA = {
   "stats": {
     "person_count": 100,
     "family_count": 40,
-    "event_count": 254,
+    "event_count": 366,
     "place_count": 13,
     "sex": {
       "M": 45,
@@ -7385,11 +9933,11 @@ window.CORE_DATA = {
         "count": 5
       },
       {
-        "surname": "Попова",
+        "surname": "Попов",
         "count": 4
       },
       {
-        "surname": "Попов",
+        "surname": "Попова",
         "count": 4
       },
       {
@@ -7405,11 +9953,11 @@ window.CORE_DATA = {
         "count": 1
       },
       {
-        "surname": "Иванов",
+        "surname": "Волков",
         "count": 1
       },
       {
-        "surname": "Волков",
+        "surname": "Иванов",
         "count": 1
       }
     ]

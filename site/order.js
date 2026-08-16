@@ -16,6 +16,9 @@ window.ORDER = {
     { "id": "events" },
     { "id": "places" },
     { "id": "stats" },
-    { "id": "map" }
+    { "id": "map" },
+    { "id": "records" },
+    { "id": "churches" },
+    { "id": "editorial_person", "params": { "count": 50 } }
   ]
 };

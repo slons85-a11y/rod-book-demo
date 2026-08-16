@@ -1,0 +1,1027 @@
+{
+  "fixture": "demo-rod",
+  "privacy": "demo-fiction",
+  "note": "Вымышленные события для импорта в demo-rod.ged; не править core.js вручную. Браки (MARR) уже на FAM в GEDCOM — в events не дублируются.",
+  "events": [
+    {
+      "person_id": "I1",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "28 OCT 1891",
+      "place": "церковь Рождества Христова, с. Рождествено",
+      "value": ""
+    },
+    {
+      "person_id": "I2",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "21 DEC 1898",
+      "place": "церковь Рождества Христова, с. Рождествено",
+      "value": ""
+    },
+    {
+      "person_id": "I3",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "17 MAY 1883",
+      "place": "церковь Рождества Христова, с. Рождествено",
+      "value": ""
+    },
+    {
+      "person_id": "I4",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "13 JUL 1887",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I5",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "25 OCT 1904",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I6",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "5 APR 1940",
+      "place": "Москва",
+      "value": ""
+    },
+    {
+      "person_id": "I7",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "25 APR 1919",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I9",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "24 MAY 1944",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I11",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "17 DEC 1945",
+      "place": "церковь Рождества Христова, с. Рождествено",
+      "value": ""
+    },
+    {
+      "person_id": "I12",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "20 DEC 1944",
+      "place": "церковь Николая Чудотворца, Сызрань",
+      "value": ""
+    },
+    {
+      "person_id": "I16",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "7 DEC 1945",
+      "place": "Москва",
+      "value": ""
+    },
+    {
+      "person_id": "I17",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "12 OCT 1936",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I18",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "29 FEB 1952",
+      "place": "Бугуруслан, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I19",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "7 JAN 1946",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I22",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "12 AUG 1968",
+      "place": "Москва",
+      "value": ""
+    },
+    {
+      "person_id": "I23",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "22 JAN 1967",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I24",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "10 MAR 1953",
+      "place": "Казанский собор, Самара",
+      "value": ""
+    },
+    {
+      "person_id": "I26",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "30 DEC 1960",
+      "place": "Вознесенский собор, Самара",
+      "value": ""
+    },
+    {
+      "person_id": "I28",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "16 APR 1967",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I32",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "4 OCT 1981",
+      "place": "церковь Николая Чудотворца, Сызрань",
+      "value": ""
+    },
+    {
+      "person_id": "I34",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "3 OCT 1985",
+      "place": "Казанский собор, Самара",
+      "value": ""
+    },
+    {
+      "person_id": "I35",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "19 AUG 1970",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I37",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "13 JUN 1942",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I39",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "4 SEP 1970",
+      "place": "Санкт-Петербург",
+      "value": ""
+    },
+    {
+      "person_id": "I40",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "30 JUL 1945",
+      "place": "Москва",
+      "value": ""
+    },
+    {
+      "person_id": "I41",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "16 AUG 1963",
+      "place": "церковь Николая Чудотворца, Сызрань",
+      "value": ""
+    },
+    {
+      "person_id": "I47",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "18 MAR 1960",
+      "place": "Бугуруслан, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I48",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "29 JUL 1954",
+      "place": "Санкт-Петербург",
+      "value": ""
+    },
+    {
+      "person_id": "I51",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "11 SEP 1968",
+      "place": "церковь Рождества Христова, с. Рождествено",
+      "value": ""
+    },
+    {
+      "person_id": "I52",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "17 MAR 1977",
+      "place": "Бугуруслан, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I57",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "7 NOV 2015",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I61",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "23 JUL 1980",
+      "place": "Вознесенский собор, Самара",
+      "value": ""
+    },
+    {
+      "person_id": "I71",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "6 AUG 1961",
+      "place": "Вознесенский собор, Самара",
+      "value": ""
+    },
+    {
+      "person_id": "I77",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "4 NOV 2015",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I83",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "14 AUG 1979",
+      "place": "Санкт-Петербург",
+      "value": ""
+    },
+    {
+      "person_id": "I99",
+      "type": "burial",
+      "gedcom_tag": "BURI",
+      "gedcom_even_type": null,
+      "date": "6 MAR 2009",
+      "place": "Казанский собор, Самара",
+      "value": ""
+    },
+    {
+      "person_id": "I53",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "20 MAR 1970",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I1",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "12 JUN 1850",
+      "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I2",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "3 MAY 1860",
+      "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I6",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "15 AUG 1890",
+      "place": "Москва",
+      "value": ""
+    },
+    {
+      "person_id": "I8",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "1 JUN 1910",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I14",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "10 MAY 1915",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I18",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "4 SEP 1925",
+      "place": "Бугуруслан, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I54",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "8 MAR 1970",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I60",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "12 APR 1965",
+      "place": "Сызрань, Симбирская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I32",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "7 JUL 1940",
+      "place": "Сызрань, Симбирская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I39",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "22 NOV 1930",
+      "place": "Санкт-Петербург",
+      "value": ""
+    },
+    {
+      "person_id": "I20",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "18 JUN 1955",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I36",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "9 MAY 1940",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I100",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "11 JAN 1960",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I13",
+      "type": "residence",
+      "gedcom_tag": "RESI",
+      "gedcom_even_type": null,
+      "date": "2 FEB 1932",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I1",
+      "type": "confirmation",
+      "gedcom_tag": "CONF",
+      "gedcom_even_type": null,
+      "date": "14 SEP 1835",
+      "place": "церковь Рождества Христова, с. Рождествено",
+      "value": ""
+    },
+    {
+      "person_id": "I5",
+      "type": "confirmation",
+      "gedcom_tag": "CONF",
+      "gedcom_even_type": null,
+      "date": "20 APR 1867",
+      "place": "Вознесенский собор, Самара",
+      "value": ""
+    },
+    {
+      "person_id": "I14",
+      "type": "confirmation",
+      "gedcom_tag": "CONF",
+      "gedcom_even_type": null,
+      "date": "12 OCT 1894",
+      "place": "Казанский собор, Самара",
+      "value": ""
+    },
+    {
+      "person_id": "I12",
+      "type": "confirmation",
+      "gedcom_tag": "CONF",
+      "gedcom_even_type": null,
+      "date": "15 JUN 1897",
+      "place": "церковь Николая Чудотворца, Сызрань",
+      "value": ""
+    },
+    {
+      "person_id": "I16",
+      "type": "confirmation",
+      "gedcom_tag": "CONF",
+      "gedcom_even_type": null,
+      "date": "18 APR 1900",
+      "place": "Вознесенский собор, Самара",
+      "value": ""
+    },
+    {
+      "person_id": "I18",
+      "type": "confirmation",
+      "gedcom_tag": "CONF",
+      "gedcom_even_type": null,
+      "date": "21 SEP 1902",
+      "place": "церковь Николая Чудотворца, Сызрань",
+      "value": ""
+    },
+    {
+      "person_id": "I13",
+      "type": "confirmation",
+      "gedcom_tag": "CONF",
+      "gedcom_even_type": null,
+      "date": "15 JAN 1906",
+      "place": "Вознесенский собор, Самара",
+      "value": ""
+    },
+    {
+      "person_id": "I35",
+      "type": "confirmation",
+      "gedcom_tag": "CONF",
+      "gedcom_even_type": null,
+      "date": "14 DEC 1922",
+      "place": "Казанский собор, Самара",
+      "value": ""
+    },
+    {
+      "person_id": "I26",
+      "type": "confirmation",
+      "gedcom_tag": "CONF",
+      "gedcom_even_type": null,
+      "date": "12 SEP 1925",
+      "place": "Вознесенский собор, Самара",
+      "value": ""
+    },
+    {
+      "person_id": "I30",
+      "type": "confirmation",
+      "gedcom_tag": "CONF",
+      "gedcom_even_type": null,
+      "date": "20 MAR 1925",
+      "place": "Вознесенский собор, Самара",
+      "value": ""
+    },
+    {
+      "person_id": "I53",
+      "type": "education",
+      "gedcom_tag": "EDUC",
+      "gedcom_even_type": null,
+      "date": "12 SEP 1956",
+      "place": "Казань, Казанская губ.",
+      "value": "средняя школа"
+    },
+    {
+      "person_id": "I1",
+      "type": "education",
+      "gedcom_tag": "EDUC",
+      "gedcom_even_type": null,
+      "date": "10 SEP 1832",
+      "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "value": "приходская школа"
+    },
+    {
+      "person_id": "I5",
+      "type": "education",
+      "gedcom_tag": "EDUC",
+      "gedcom_even_type": null,
+      "date": "1 SEP 1864",
+      "place": "Казань, Казанская губ.",
+      "value": "гимназия"
+    },
+    {
+      "person_id": "I14",
+      "type": "education",
+      "gedcom_tag": "EDUC",
+      "gedcom_even_type": null,
+      "date": "15 AUG 1892",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": "приходская школа"
+    },
+    {
+      "person_id": "I54",
+      "type": "education",
+      "gedcom_tag": "EDUC",
+      "gedcom_even_type": null,
+      "date": "1 SEP 1954",
+      "place": "Самара, Самарская губ.",
+      "value": "школа"
+    },
+    {
+      "person_id": "I60",
+      "type": "education",
+      "gedcom_tag": "EDUC",
+      "gedcom_even_type": null,
+      "date": "1 SEP 1952",
+      "place": "Самара, Самарская губ.",
+      "value": "педучилище"
+    },
+    {
+      "person_id": "I82",
+      "type": "education",
+      "gedcom_tag": "EDUC",
+      "gedcom_even_type": null,
+      "date": "1 SEP 1954",
+      "place": "Санкт-Петербург",
+      "value": "педучилище"
+    },
+    {
+      "person_id": "I18",
+      "type": "education",
+      "gedcom_tag": "EDUC",
+      "gedcom_even_type": null,
+      "date": "1 SEP 1904",
+      "place": "Бугуруслан, Самарская губ.",
+      "value": "гимназия"
+    },
+    {
+      "person_id": "I2",
+      "type": "census",
+      "gedcom_tag": "CENS",
+      "gedcom_even_type": null,
+      "date": "28 JAN 1897",
+      "place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I5",
+      "type": "census",
+      "gedcom_tag": "CENS",
+      "gedcom_even_type": null,
+      "date": "28 JAN 1897",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I6",
+      "type": "census",
+      "gedcom_tag": "CENS",
+      "gedcom_even_type": null,
+      "date": "28 JAN 1897",
+      "place": "Москва",
+      "value": ""
+    },
+    {
+      "person_id": "I14",
+      "type": "census",
+      "gedcom_tag": "CENS",
+      "gedcom_even_type": null,
+      "date": "28 JAN 1897",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I13",
+      "type": "census",
+      "gedcom_tag": "CENS",
+      "gedcom_even_type": null,
+      "date": "17 DEC 1926",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I18",
+      "type": "census",
+      "gedcom_tag": "CENS",
+      "gedcom_even_type": null,
+      "date": "17 DEC 1926",
+      "place": "Бугуруслан, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I26",
+      "type": "census",
+      "gedcom_tag": "CENS",
+      "gedcom_even_type": null,
+      "date": "17 DEC 1926",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I34",
+      "type": "census",
+      "gedcom_tag": "CENS",
+      "gedcom_even_type": null,
+      "date": "17 DEC 1926",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I12",
+      "type": "relocation",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "relocation",
+      "date": "2 OCT 1906",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I14",
+      "type": "relocation",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "relocation",
+      "date": "10 MAR 1924",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I19",
+      "type": "relocation",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "relocation",
+      "date": "20 JUN 1928",
+      "place": "Москва",
+      "value": ""
+    },
+    {
+      "person_id": "I53",
+      "type": "relocation",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "relocation",
+      "date": "8 AUG 1962",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I45",
+      "type": "relocation",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "relocation",
+      "date": "3 MAY 1931",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I43",
+      "type": "relocation",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "relocation",
+      "date": "14 JUN 1934",
+      "place": "Санкт-Петербург",
+      "value": ""
+    },
+    {
+      "person_id": "I60",
+      "type": "relocation",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "relocation",
+      "date": "5 SEP 1961",
+      "place": "Сызрань, Симбирская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I55",
+      "type": "relocation",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "relocation",
+      "date": "10 OCT 1966",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I31",
+      "type": "relocation",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "relocation",
+      "date": "21 NOV 1939",
+      "place": "Сызрань, Симбирская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I29",
+      "type": "relocation",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "relocation",
+      "date": "1 JUN 1940",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I12",
+      "type": "military",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "military",
+      "date": "15 MAY 1904",
+      "place": "Сызрань, Симбирская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I16",
+      "type": "military",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "military",
+      "date": "10 JUN 1905",
+      "place": "Москва",
+      "value": ""
+    },
+    {
+      "person_id": "I7",
+      "type": "military",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "military",
+      "date": "20 AUG 1908",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I9",
+      "type": "military",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "military",
+      "date": "3 APR 1908",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I19",
+      "type": "military",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "military",
+      "date": "1 OCT 1926",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I34",
+      "type": "military",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "military",
+      "date": "12 NOV 1928",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I26",
+      "type": "military",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "military",
+      "date": "10 AUG 1930",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I36",
+      "type": "military",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "military",
+      "date": "6 MAY 1930",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I37",
+      "type": "military",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "military",
+      "date": "16 FEB 1934",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I23",
+      "type": "military",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "military",
+      "date": "10 JUL 1936",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I38",
+      "type": "military",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "military",
+      "date": "11 MAR 1941",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I21",
+      "type": "military",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "military",
+      "date": "20 OCT 1938",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I7",
+      "type": "war",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "war",
+      "date": "1 AUG 1914",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I12",
+      "type": "war",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "war",
+      "date": "15 JUN 1915",
+      "place": "Сызрань, Симбирская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I16",
+      "type": "war",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "war",
+      "date": "1 AUG 1914",
+      "place": "Москва",
+      "value": ""
+    },
+    {
+      "person_id": "I9",
+      "type": "war",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "war",
+      "date": "22 JUN 1941",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I19",
+      "type": "war",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "war",
+      "date": "22 JUN 1941",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I37",
+      "type": "war",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "war",
+      "date": "22 JUN 1941",
+      "place": "с. Красный Яр, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I40",
+      "type": "war",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "war",
+      "date": "1 JUL 1941",
+      "place": "Москва",
+      "value": ""
+    },
+    {
+      "person_id": "I23",
+      "type": "war",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "war",
+      "date": "22 JUN 1941",
+      "place": "Казань, Казанская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I16",
+      "type": "arrest",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "arrest",
+      "date": "12 MAR 1938",
+      "place": "Москва",
+      "value": ""
+    },
+    {
+      "person_id": "I18",
+      "type": "arrest",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "arrest",
+      "date": "20 NOV 1937",
+      "place": "Бугуруслан, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I34",
+      "type": "arrest",
+      "gedcom_tag": "EVEN",
+      "gedcom_even_type": "arrest",
+      "date": "5 JUN 1937",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I8",
+      "type": "divorce",
+      "gedcom_tag": "DIV",
+      "gedcom_even_type": null,
+      "date": "7 MAY 1924",
+      "place": "Самара, Самарская губ.",
+      "value": ""
+    },
+    {
+      "person_id": "I43",
+      "type": "divorce",
+      "gedcom_tag": "DIV",
+      "gedcom_even_type": null,
+      "date": "9 SEP 1946",
+      "place": "Санкт-Петербург",
+      "value": ""
+    }
+  ],
+  "by_type": {
+    "burial": 36,
+    "residence": 15,
+    "confirmation": 10,
+    "education": 8,
+    "census": 8,
+    "relocation": 10,
+    "military": 12,
+    "war": 8,
+    "arrest": 3,
+    "divorce": 2
+  }
+}

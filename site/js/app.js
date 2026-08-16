@@ -20,6 +20,7 @@
     if (name === "place" && parts[1]) return { name: "place", params: { id: decodeURIComponent(parts[1]) } };
     if (name === "event" && parts[1]) return { name: "event", params: { id: decodeURIComponent(parts[1]) } };
     if (name === "stats" && parts[1]) return { name: "stats", params: { topic: decodeURIComponent(parts[1]) } };
+    if (name === "churches" && parts[1]) return { name: "churches", params: { id: decodeURIComponent(parts[1]) } };
     return { name, params: {} };
   }
 
@@ -43,6 +44,8 @@
           (id === "events" && (route.name === "events" || route.name === "event")) ||
           (id === "places" && (route.name === "places" || route.name === "place")) ||
           (id === "stats" && route.name === "stats") ||
+          (id === "records" && route.name === "records") ||
+          (id === "churches" && route.name === "churches") ||
           (id === "map" && route.name === "map");
         return `<a href="${item.route}" class="${active ? "active" : ""}">${escapeHtml(item.nav_label)}</a>`;
       })
@@ -68,6 +71,8 @@
           ${has(order, "events") ? ` · <a href="#/events">События</a>` : ""}
           ${has(order, "places") ? ` · <a href="#/places">Места</a>` : ""}
           ${has(order, "map") ? ` · <a href="#/map">Карта</a>` : ""}
+          ${has(order, "records") ? ` · <a href="#/records">Рекорды</a>` : ""}
+          ${has(order, "churches") ? ` · <a href="#/churches">Церкви</a>` : ""}
         </p>
       </section>`;
   }
@@ -111,7 +116,24 @@
       </div>`;
   }
 
-  function renderPerson(core, id) {
+  function renderPersonBio(p, order) {
+    if (!has(order, "editorial_person")) return "";
+    const ed = p && p.editorial;
+    const paras = ed && Array.isArray(ed.paragraphs) ? ed.paragraphs.filter(Boolean) : [];
+    if (!paras.length) return "";
+    const html = paras.map((t) => `<p>${escapeHtml(t)}</p>`);
+    let body;
+    if (ed.length === "long" && html.length > 1) {
+      body =
+        html[0] +
+        `<details class="person-bio-more"><summary>Читать далее</summary>${html.slice(1).join("")}</details>`;
+    } else {
+      body = html.join("");
+    }
+    return `<section class="person-bio"><h3>О человеке</h3>${body}</section>`;
+  }
+
+  function renderPerson(core, order, id) {
     const p = core.people[id];
     if (!p) return `<div class="panel"><h2>Персона</h2><p class="empty">Не найдена.</p></div>`;
     const events = (p.events || [])
@@ -129,6 +151,7 @@
         <h2>${escapeHtml(displayName(p, core))}</h2>
         <p class="muted">${escapeHtml(p.sex)} · ${escapeHtml(formatDate(p.birth_date) || "?")} — ${escapeHtml(formatDate(p.death_date))}</p>
         <p>${escapeHtml(p.birth_place || "")}</p>
+        ${renderPersonBio(p, order)}
         <p><a href="#/tree/${p.id}">Открыть древо от этой персоны</a></p>
         <h3>События</h3>
         <ul class="list">${events || '<li class="empty">—</li>'}</ul>
@@ -172,7 +195,7 @@
       return;
     }
     if (route.name === "person") {
-      app.innerHTML = renderPerson(core, route.params.id);
+      app.innerHTML = renderPerson(core, order, route.params.id);
       return;
     }
     if (route.name === "search") {
@@ -209,7 +232,7 @@
         app.innerHTML = renderStub("Лента");
         return;
       }
-      app.innerHTML = window.BookBlocks.timeline(core, order, { line: "all", type: "all" });
+      app.innerHTML = window.BookBlocks.timeline(core, order, { line: "all", types: [], dir: "asc" });
       wireTimeline(core, order, app);
       return;
     }
@@ -258,7 +281,8 @@
         app.innerHTML = renderStub("События");
         return;
       }
-      app.innerHTML = window.BookBlocks.events(core, order, {});
+      app.innerHTML = window.BookBlocks.events(core, order, { dir: "asc" });
+      wireEvents(core, order, app);
       return;
     }
     if (route.name === "event") {
@@ -282,6 +306,22 @@
       }
       return;
     }
+    if (route.name === "records") {
+      if (!has(order, "records")) {
+        app.innerHTML = renderStub("Семейные рекорды");
+        return;
+      }
+      app.innerHTML = window.BookBlocks.records(core, order);
+      return;
+    }
+    if (route.name === "churches") {
+      if (!has(order, "churches")) {
+        app.innerHTML = renderStub("Церкви");
+        return;
+      }
+      app.innerHTML = window.BookBlocks.churches(core, order, { id: route.params.id });
+      return;
+    }
     app.innerHTML = renderStub(route.name);
   }
 
@@ -303,15 +343,74 @@
 
   function wireTimeline(core, order, app) {
     const lineSel = document.getElementById("timeline-line");
-    const typeSel = document.getElementById("timeline-type");
-    if (!lineSel || !typeSel) return;
-    function onChange() {
-      const next = { line: lineSel.value || "all", type: typeSel.value || "all" };
+    const allBox = document.getElementById("timeline-type-all");
+    const typeBoxes = Array.prototype.slice.call(document.querySelectorAll('input[name="timeline-type"]'));
+    if (!lineSel) return;
+
+    function currentTypes() {
+      if (allBox && allBox.checked) return [];
+      const picked = typeBoxes.filter((b) => b.checked).map((b) => b.value);
+      return picked;
+    }
+
+    function currentDir() {
+      const dirSel = document.getElementById("timeline-dir");
+      return dirSel && dirSel.value === "desc" ? "desc" : "asc";
+    }
+
+    function currentState() {
+      return { line: lineSel.value || "all", types: currentTypes(), dir: currentDir() };
+    }
+
+    function redraw(next) {
       app.innerHTML = window.BookBlocks.timeline(core, order, next);
       wireTimeline(core, order, app);
     }
-    lineSel.addEventListener("change", onChange);
-    typeSel.addEventListener("change", onChange);
+
+    lineSel.addEventListener("change", function () {
+      redraw(currentState());
+    });
+    const dirSel = document.getElementById("timeline-dir");
+    if (dirSel) {
+      dirSel.addEventListener("change", function () {
+        redraw(currentState());
+      });
+    }
+
+    if (allBox) {
+      allBox.addEventListener("change", function () {
+        if (allBox.checked) {
+          typeBoxes.forEach((b) => {
+            b.checked = false;
+          });
+          redraw({ line: lineSel.value || "all", types: [], dir: currentDir() });
+          return;
+        }
+        allBox.checked = true;
+      });
+    }
+
+    typeBoxes.forEach((box) => {
+      box.addEventListener("change", function () {
+        const picked = typeBoxes.filter((b) => b.checked).map((b) => b.value);
+        if (!picked.length) {
+          if (allBox) allBox.checked = true;
+          redraw({ line: lineSel.value || "all", types: [], dir: currentDir() });
+          return;
+        }
+        if (allBox) allBox.checked = false;
+        redraw({ line: lineSel.value || "all", types: picked, dir: currentDir() });
+      });
+    });
+  }
+
+  function wireEvents(core, order, app) {
+    const dirSel = document.getElementById("events-dir");
+    if (!dirSel) return;
+    dirSel.addEventListener("change", function () {
+      app.innerHTML = window.BookBlocks.events(core, order, { dir: dirSel.value === "desc" ? "desc" : "asc" });
+      wireEvents(core, order, app);
+    });
   }
 
   function wireSearch(core, app) {

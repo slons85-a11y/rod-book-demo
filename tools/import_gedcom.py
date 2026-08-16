@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Import GEDCOM into data/<fixture>/core.json for the offline prototype."""
+"""Import GEDCOM into data/<fixture>/core.json for the offline prototype.
+
+Does not embed editorial vault. After a demo-rod import run:
+  python tools/embed_demo_editorial.py
+otherwise people[].editorial is wiped.
+"""
 
 from __future__ import annotations
 
@@ -94,6 +99,9 @@ def collect_events(node: dict) -> list[dict]:
         "EVEN": "event",
         "OCCU": "occupation",
         "RESI": "residence",
+        "CONF": "confirmation",
+        "EDUC": "education",
+        "CENS": "census",
     }
     events = []
     for c in node.get("children", []):

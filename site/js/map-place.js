@@ -187,6 +187,7 @@
         }
       });
       let weight = birthByAnchor[aid] || 0;
+      const weightSource = weight > 0 ? "births" : "refs";
       if (!weight) {
         const fromRefs = [];
         g.places.forEach(function (pl) {
@@ -206,6 +207,7 @@
         lat: a.lat,
         lon: a.lon,
         weight: weight,
+        weightSource: weightSource,
         placeIds: placeIds,
         primaryPlaceId: primary && primary.id,
         placeNames: placeNames,
@@ -225,9 +227,26 @@
       return String(a.name).localeCompare(String(b.name), "ru");
     });
 
+    const arcCounts = {};
+    people.forEach(function (p) {
+      const b = String(p.birth_place || "").trim();
+      const d = String(p.death_place || "").trim();
+      if (!b || !d) return;
+      const from = matchPlace(b, gaz);
+      const to = matchPlace(d, gaz);
+      if (!from || !to || from.id === to.id) return;
+      const key = from.id + "\t" + to.id;
+      arcCounts[key] = (arcCounts[key] || 0) + 1;
+    });
+    const arcs = Object.keys(arcCounts).map(function (key) {
+      const parts = key.split("\t");
+      return { fromId: parts[0], toId: parts[1], count: arcCounts[key] };
+    });
+
     return {
       pins: pins,
       unmatched: unmatched,
+      arcs: arcs,
       stats: {
         placesTotal: places.length,
         placesOnMap: places.length - unmatched.length,

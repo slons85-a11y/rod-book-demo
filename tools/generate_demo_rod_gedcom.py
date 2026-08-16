@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Generate a fictional Cyrillic GEDCOM for RU-market demos (~100 people)."""
+"""Generate a fictional Cyrillic GEDCOM for RU-market demos (~100 people).
+
+Extra life events come from vault/events/assignments.json (before FAMC/FAMS).
+Bios are not written into the GEDCOM. After generate + import:
+  python tools/embed_demo_editorial.py
+"""
 
 from __future__ import annotations
 
@@ -10,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "fixtures" / "demo-rod"
 OUT_GED = OUT_DIR / "demo-rod.ged"
+ASSIGNMENTS = OUT_DIR / "vault" / "events" / "assignments.json"
 
 RNG = random.Random(42)
 
@@ -84,9 +90,43 @@ def year_date(y: int, month: int | None = None, day: int | None = None) -> str:
     return str(y)
 
 
+def load_assignments() -> dict[str, list[dict]]:
+    if not ASSIGNMENTS.is_file():
+        return {}
+    data = json.loads(ASSIGNMENTS.read_text(encoding="utf-8"))
+    by: dict[str, list[dict]] = {}
+    for ev in data.get("events") or []:
+        pid = ev.get("person_id")
+        if not pid:
+            continue
+        by.setdefault(pid, []).append(ev)
+    return by
+
+
+def assignment_lines(ev: dict) -> list[str]:
+    tag = (ev.get("gedcom_tag") or "EVEN").strip()
+    value = str(ev.get("value") or "").strip()
+    lines: list[str] = []
+    if tag == "EVEN":
+        lines.append("1 EVEN")
+        even_type = ev.get("gedcom_even_type")
+        if even_type:
+            lines.append(f"2 TYPE {even_type}")
+    elif value:
+        lines.append(f"1 {tag} {value}")
+    else:
+        lines.append(f"1 {tag}")
+    if ev.get("date"):
+        lines.append(f"2 DATE {ev['date']}")
+    if ev.get("place"):
+        lines.append(f"2 PLAC {ev['place']}")
+    return lines
+
+
 def generate() -> dict:
     people: list[dict] = []
     families: list[dict] = []
+    extra_by_person = load_assignments()
 
     def add_person(given, patron, surname, sex, birth_y, death_y, place) -> dict:
         p = {
@@ -251,6 +291,8 @@ def generate() -> dict:
             lines.append(
                 f"1 OCCU {RNG.choice(['крестьянин', 'мещанин', 'купец', 'учитель', 'солдат', 'домохозяйка'])}"
             )
+        for ev in extra_by_person.get(p["id"], []):
+            lines.extend(assignment_lines(ev))
         if p["famc"]:
             lines.append(f"1 FAMC @{p['famc']}@")
         for fid in p["fams"]:

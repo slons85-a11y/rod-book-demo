@@ -27,6 +27,18 @@
 1 DEAT
 2 DATE 26 OCT 1891
 2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 BURI
+2 DATE 28 OCT 1891
+2 PLAC церковь Рождества Христова, с. Рождествено
+1 RESI
+2 DATE 12 JUN 1850
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 CONF
+2 DATE 14 SEP 1835
+2 PLAC церковь Рождества Христова, с. Рождествено
+1 EDUC приходская школа
+2 DATE 10 SEP 1832
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
 1 FAMS @F1@
 0 @I2@ INDI
 1 NAME Прасковья Васильевна /Иванова/
@@ -38,6 +50,15 @@
 2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
 1 DEAT
 2 DATE 19 DEC 1898
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 BURI
+2 DATE 21 DEC 1898
+2 PLAC церковь Рождества Христова, с. Рождествено
+1 RESI
+2 DATE 3 MAY 1860
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 CENS
+2 DATE 28 JAN 1897
 2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
 1 FAMS @F1@
 0 @I3@ INDI
@@ -51,6 +72,9 @@
 1 DEAT
 2 DATE 15 MAY 1883
 2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 BURI
+2 DATE 17 MAY 1883
+2 PLAC церковь Рождества Христова, с. Рождествено
 1 FAMC @F1@
 1 FAMS @F2@
 0 @I4@ INDI
@@ -65,6 +89,9 @@
 2 DATE 11 JUL 1887
 2 PLAC с. Красный Яр, Самарская губ.
 1 OCCU купец
+1 BURI
+2 DATE 13 JUL 1887
+2 PLAC с. Красный Яр, Самарская губ.
 1 FAMC @F1@
 1 FAMS @F3@
 0 @I5@ INDI
@@ -81,6 +108,18 @@
 1 DEAT
 2 DATE 23 OCT 1904
 2 PLAC Казань, Казанская губ.
+1 BURI
+2 DATE 25 OCT 1904
+2 PLAC Казань, Казанская губ.
+1 CONF
+2 DATE 20 APR 1867
+2 PLAC Вознесенский собор, Самара
+1 EDUC гимназия
+2 DATE 1 SEP 1864
+2 PLAC Казань, Казанская губ.
+1 CENS
+2 DATE 28 JAN 1897
+2 PLAC Казань, Казанская губ.
 1 FAMS @F2@
 0 @I6@ INDI
 1 NAME Иван Михайлович /Соколов/
@@ -92,6 +131,15 @@
 2 PLAC Москва
 1 DEAT
 2 DATE 3 APR 1940
+2 PLAC Москва
+1 BURI
+2 DATE 5 APR 1940
+2 PLAC Москва
+1 RESI
+2 DATE 15 AUG 1890
+2 PLAC Москва
+1 CENS
+2 DATE 28 JAN 1897
 2 PLAC Москва
 1 FAMS @F3@
 0 @I7@ INDI
@@ -105,6 +153,17 @@
 1 DEAT
 2 DATE 23 APR 1919
 2 PLAC Казань, Казанская губ.
+1 BURI
+2 DATE 25 APR 1919
+2 PLAC Казань, Казанская губ.
+1 EVEN
+2 TYPE military
+2 DATE 20 AUG 1908
+2 PLAC Казань, Казанская губ.
+1 EVEN
+2 TYPE war
+2 DATE 1 AUG 1914
+2 PLAC Казань, Казанская губ.
 1 FAMC @F2@
 1 FAMS @F4@
 0 @I8@ INDI
@@ -116,6 +175,12 @@
 2 DATE 16 DEC 1882
 2 PLAC Самара, Самарская губ.
 1 OCCU купец
+1 RESI
+2 DATE 1 JUN 1910
+2 PLAC Самара, Самарская губ.
+1 DIV
+2 DATE 7 MAY 1924
+2 PLAC Самара, Самарская губ.
 1 FAMC @F2@
 1 FAMS @F5@
 0 @I9@ INDI
@@ -128,6 +193,17 @@
 2 PLAC с. Красный Яр, Самарская губ.
 1 DEAT
 2 DATE 22 MAY 1944
+2 PLAC с. Красный Яр, Самарская губ.
+1 BURI
+2 DATE 24 MAY 1944
+2 PLAC с. Красный Яр, Самарская губ.
+1 EVEN
+2 TYPE military
+2 DATE 3 APR 1908
+2 PLAC с. Красный Яр, Самарская губ.
+1 EVEN
+2 TYPE war
+2 DATE 22 JUN 1941
 2 PLAC с. Красный Яр, Самарская губ.
 1 FAMC @F2@
 1 FAMS @F6@
@@ -151,6 +227,9 @@
 1 DEAT
 2 DATE 15 DEC 1945
 2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 BURI
+2 DATE 17 DEC 1945
+2 PLAC церковь Рождества Христова, с. Рождествено
 1 FAMS @F4@
 0 @I12@ INDI
 1 NAME Михаил Павлович /Морозов/
@@ -165,6 +244,24 @@
 2 PLAC церковь Рождества Христова, с. Рождествено
 1 DEAT
 2 DATE 18 DEC 1944
+2 PLAC Сызрань, Симбирская губ.
+1 BURI
+2 DATE 20 DEC 1944
+2 PLAC церковь Николая Чудотворца, Сызрань
+1 CONF
+2 DATE 15 JUN 1897
+2 PLAC церковь Николая Чудотворца, Сызрань
+1 EVEN
+2 TYPE relocation
+2 DATE 2 OCT 1906
+2 PLAC Самара, Самарская губ.
+1 EVEN
+2 TYPE military
+2 DATE 15 MAY 1904
+2 PLAC Сызрань, Симбирская губ.
+1 EVEN
+2 TYPE war
+2 DATE 15 JUN 1915
 2 PLAC Сызрань, Симбирская губ.
 1 FAMS @F5@
 0 @I13@ INDI
@@ -181,6 +278,15 @@
 1 DEAT
 2 DATE 19 DEC 1970
 2 PLAC с. Красный Яр, Самарская губ.
+1 RESI
+2 DATE 2 FEB 1932
+2 PLAC с. Красный Яр, Самарская губ.
+1 CONF
+2 DATE 15 JAN 1906
+2 PLAC Вознесенский собор, Самара
+1 CENS
+2 DATE 17 DEC 1926
+2 PLAC с. Красный Яр, Самарская губ.
 1 FAMS @F6@
 0 @I14@ INDI
 1 NAME Тимофей Иванович /Соколов/
@@ -193,6 +299,22 @@
 1 BAPM
 2 DATE 27 FEB 1879
 2 PLAC Казанский собор, Самара
+1 RESI
+2 DATE 10 MAY 1915
+2 PLAC с. Красный Яр, Самарская губ.
+1 CONF
+2 DATE 12 OCT 1894
+2 PLAC Казанский собор, Самара
+1 EDUC приходская школа
+2 DATE 15 AUG 1892
+2 PLAC с. Красный Яр, Самарская губ.
+1 CENS
+2 DATE 28 JAN 1897
+2 PLAC с. Красный Яр, Самарская губ.
+1 EVEN
+2 TYPE relocation
+2 DATE 10 MAR 1924
+2 PLAC Самара, Самарская губ.
 1 FAMC @F3@
 1 FAMS @F7@
 0 @I15@ INDI
@@ -218,6 +340,24 @@
 1 DEAT
 2 DATE 5 DEC 1945
 2 PLAC Москва
+1 BURI
+2 DATE 7 DEC 1945
+2 PLAC Москва
+1 CONF
+2 DATE 18 APR 1900
+2 PLAC Вознесенский собор, Самара
+1 EVEN
+2 TYPE military
+2 DATE 10 JUN 1905
+2 PLAC Москва
+1 EVEN
+2 TYPE war
+2 DATE 1 AUG 1914
+2 PLAC Москва
+1 EVEN
+2 TYPE arrest
+2 DATE 12 MAR 1938
+2 PLAC Москва
 1 FAMC @F3@
 1 FAMS @F8@
 0 @I17@ INDI
@@ -230,6 +370,9 @@
 2 PLAC с. Красный Яр, Самарская губ.
 1 DEAT
 2 DATE 10 OCT 1936
+2 PLAC с. Красный Яр, Самарская губ.
+1 BURI
+2 DATE 12 OCT 1936
 2 PLAC с. Красный Яр, Самарская губ.
 1 FAMS @F7@
 0 @I18@ INDI
@@ -247,6 +390,25 @@
 2 DATE 27 FEB 1952
 2 PLAC Бугуруслан, Самарская губ.
 1 OCCU учитель
+1 BURI
+2 DATE 29 FEB 1952
+2 PLAC Бугуруслан, Самарская губ.
+1 RESI
+2 DATE 4 SEP 1925
+2 PLAC Бугуруслан, Самарская губ.
+1 CONF
+2 DATE 21 SEP 1902
+2 PLAC церковь Николая Чудотворца, Сызрань
+1 EDUC гимназия
+2 DATE 1 SEP 1904
+2 PLAC Бугуруслан, Самарская губ.
+1 CENS
+2 DATE 17 DEC 1926
+2 PLAC Бугуруслан, Самарская губ.
+1 EVEN
+2 TYPE arrest
+2 DATE 20 NOV 1937
+2 PLAC Бугуруслан, Самарская губ.
 1 FAMS @F8@
 0 @I19@ INDI
 1 NAME Пётр Григорьевич /Петров/
@@ -260,6 +422,21 @@
 2 DATE 5 JAN 1946
 2 PLAC Казань, Казанская губ.
 1 OCCU солдат
+1 BURI
+2 DATE 7 JAN 1946
+2 PLAC Казань, Казанская губ.
+1 EVEN
+2 TYPE relocation
+2 DATE 20 JUN 1928
+2 PLAC Москва
+1 EVEN
+2 TYPE military
+2 DATE 1 OCT 1926
+2 PLAC Казань, Казанская губ.
+1 EVEN
+2 TYPE war
+2 DATE 22 JUN 1941
+2 PLAC Казань, Казанская губ.
 1 FAMC @F4@
 1 FAMS @F9@
 0 @I20@ INDI
@@ -273,6 +450,9 @@
 1 DEAT
 2 DATE 18 FEB 1992
 2 PLAC Казань, Казанская губ.
+1 RESI
+2 DATE 18 JUN 1955
+2 PLAC Казань, Казанская губ.
 1 FAMC @F4@
 1 FAMS @F10@
 0 @I21@ INDI
@@ -282,6 +462,10 @@
 1 SEX M
 1 BIRT
 2 DATE 20 OCT 1917
+2 PLAC Казань, Казанская губ.
+1 EVEN
+2 TYPE military
+2 DATE 20 OCT 1938
 2 PLAC Казань, Казанская губ.
 1 FAMC @F4@
 0 @I22@ INDI
@@ -295,6 +479,9 @@
 1 DEAT
 2 DATE 10 AUG 1968
 2 PLAC Москва
+1 BURI
+2 DATE 12 AUG 1968
+2 PLAC Москва
 1 FAMS @F9@
 0 @I23@ INDI
 1 NAME Дмитрий Кузьмич /Морозов/
@@ -306,6 +493,17 @@
 2 PLAC Казань, Казанская губ.
 1 DEAT
 2 DATE 20 JAN 1967
+2 PLAC Казань, Казанская губ.
+1 BURI
+2 DATE 22 JAN 1967
+2 PLAC Казань, Казанская губ.
+1 EVEN
+2 TYPE military
+2 DATE 10 JUL 1936
+2 PLAC Казань, Казанская губ.
+1 EVEN
+2 TYPE war
+2 DATE 22 JUN 1941
 2 PLAC Казань, Казанская губ.
 1 FAMS @F10@
 0 @I24@ INDI
@@ -323,6 +521,9 @@
 2 DATE 8 MAR 1953
 2 PLAC Самара, Самарская губ.
 1 OCCU крестьянин
+1 BURI
+2 DATE 10 MAR 1953
+2 PLAC Казанский собор, Самара
 1 FAMC @F5@
 0 @I25@ INDI
 1 NAME Пелагея Михайловна /Морозова/
@@ -347,6 +548,19 @@
 1 DEAT
 2 DATE 28 DEC 1960
 2 PLAC Самара, Самарская губ.
+1 BURI
+2 DATE 30 DEC 1960
+2 PLAC Вознесенский собор, Самара
+1 CONF
+2 DATE 12 SEP 1925
+2 PLAC Вознесенский собор, Самара
+1 CENS
+2 DATE 17 DEC 1926
+2 PLAC Самара, Самарская губ.
+1 EVEN
+2 TYPE military
+2 DATE 10 AUG 1930
+2 PLAC Самара, Самарская губ.
 1 FAMC @F5@
 1 FAMS @F11@
 0 @I27@ INDI
@@ -370,6 +584,9 @@
 2 DATE 14 APR 1967
 2 PLAC Казань, Казанская губ.
 1 OCCU мещанин
+1 BURI
+2 DATE 16 APR 1967
+2 PLAC Казань, Казанская губ.
 1 FAMS @F11@
 0 @I29@ INDI
 1 NAME Павел Николаевич /Петров/
@@ -379,6 +596,10 @@
 1 BIRT
 2 DATE 5 NOV 1911
 2 PLAC с. Красный Яр, Самарская губ.
+1 EVEN
+2 TYPE relocation
+2 DATE 1 JUN 1940
+2 PLAC Самара, Самарская губ.
 1 FAMC @F6@
 1 FAMS @F12@
 0 @I30@ INDI
@@ -395,6 +616,9 @@
 1 DEAT
 2 DATE 4 AUG 2000
 2 PLAC с. Красный Яр, Самарская губ.
+1 CONF
+2 DATE 20 MAR 1925
+2 PLAC Вознесенский собор, Самара
 1 FAMC @F6@
 0 @I31@ INDI
 1 NAME Иван Николаевич /Петров/
@@ -404,6 +628,10 @@
 1 BIRT
 2 DATE 23 MAY 1912
 2 PLAC с. Красный Яр, Самарская губ.
+1 EVEN
+2 TYPE relocation
+2 DATE 21 NOV 1939
+2 PLAC Сызрань, Симбирская губ.
 1 FAMC @F6@
 1 FAMS @F13@
 0 @I32@ INDI
@@ -416,6 +644,12 @@
 2 PLAC Сызрань, Симбирская губ.
 1 DEAT
 2 DATE 2 OCT 1981
+2 PLAC Сызрань, Симбирская губ.
+1 BURI
+2 DATE 4 OCT 1981
+2 PLAC церковь Николая Чудотворца, Сызрань
+1 RESI
+2 DATE 7 JUL 1940
 2 PLAC Сызрань, Симбирская губ.
 1 FAMS @F12@
 0 @I33@ INDI
@@ -441,6 +675,20 @@
 1 DEAT
 2 DATE 1 OCT 1985
 2 PLAC Самара, Самарская губ.
+1 BURI
+2 DATE 3 OCT 1985
+2 PLAC Казанский собор, Самара
+1 CENS
+2 DATE 17 DEC 1926
+2 PLAC Самара, Самарская губ.
+1 EVEN
+2 TYPE military
+2 DATE 12 NOV 1928
+2 PLAC Самара, Самарская губ.
+1 EVEN
+2 TYPE arrest
+2 DATE 5 JUN 1937
+2 PLAC Самара, Самарская губ.
 1 FAMC @F7@
 1 FAMS @F14@
 0 @I35@ INDI
@@ -457,6 +705,12 @@
 1 DEAT
 2 DATE 17 AUG 1970
 2 PLAC с. Красный Яр, Самарская губ.
+1 BURI
+2 DATE 19 AUG 1970
+2 PLAC с. Красный Яр, Самарская губ.
+1 CONF
+2 DATE 14 DEC 1922
+2 PLAC Казанский собор, Самара
 1 FAMC @F7@
 1 FAMS @F15@
 0 @I36@ INDI
@@ -470,6 +724,13 @@
 1 DEAT
 2 DATE 21 JUL 1987
 2 PLAC с. Красный Яр, Самарская губ.
+1 RESI
+2 DATE 9 MAY 1940
+2 PLAC с. Красный Яр, Самарская губ.
+1 EVEN
+2 TYPE military
+2 DATE 6 MAY 1930
+2 PLAC с. Красный Яр, Самарская губ.
 1 FAMC @F7@
 0 @I37@ INDI
 1 NAME Дмитрий Тимофеевич /Петров/
@@ -482,6 +743,17 @@
 1 DEAT
 2 DATE 11 JUN 1942
 2 PLAC с. Красный Яр, Самарская губ.
+1 BURI
+2 DATE 13 JUN 1942
+2 PLAC с. Красный Яр, Самарская губ.
+1 EVEN
+2 TYPE military
+2 DATE 16 FEB 1934
+2 PLAC с. Красный Яр, Самарская губ.
+1 EVEN
+2 TYPE war
+2 DATE 22 JUN 1941
+2 PLAC с. Красный Яр, Самарская губ.
 1 FAMC @F7@
 1 FAMS @F16@
 0 @I38@ INDI
@@ -491,6 +763,10 @@
 1 SEX M
 1 BIRT
 2 DATE 11 MAR 1921
+2 PLAC с. Красный Яр, Самарская губ.
+1 EVEN
+2 TYPE military
+2 DATE 11 MAR 1941
 2 PLAC с. Красный Яр, Самарская губ.
 1 FAMC @F7@
 1 FAMS @F17@
@@ -505,6 +781,12 @@
 1 DEAT
 2 DATE 2 SEP 1970
 2 PLAC Санкт-Петербург
+1 BURI
+2 DATE 4 SEP 1970
+2 PLAC Санкт-Петербург
+1 RESI
+2 DATE 22 NOV 1930
+2 PLAC Санкт-Петербург
 1 FAMS @F14@
 0 @I40@ INDI
 1 NAME Михаил Тихонович /Попов/
@@ -516,6 +798,13 @@
 2 PLAC Москва
 1 DEAT
 2 DATE 28 JUL 1945
+2 PLAC Москва
+1 BURI
+2 DATE 30 JUL 1945
+2 PLAC Москва
+1 EVEN
+2 TYPE war
+2 DATE 1 JUL 1941
 2 PLAC Москва
 1 FAMS @F15@
 0 @I41@ INDI
@@ -530,6 +819,9 @@
 2 DATE 14 AUG 1963
 2 PLAC Сызрань, Симбирская губ.
 1 OCCU солдат
+1 BURI
+2 DATE 16 AUG 1963
+2 PLAC церковь Николая Чудотворца, Сызрань
 1 FAMS @F16@
 0 @I42@ INDI
 1 NAME Ульяна Петровна /Смирнова/
@@ -551,6 +843,13 @@
 1 BIRT
 2 DATE 9 APR 1913
 2 PLAC Москва
+1 EVEN
+2 TYPE relocation
+2 DATE 14 JUN 1934
+2 PLAC Санкт-Петербург
+1 DIV
+2 DATE 9 SEP 1946
+2 PLAC Санкт-Петербург
 1 FAMC @F8@
 1 FAMS @F18@
 0 @I44@ INDI
@@ -575,6 +874,10 @@
 1 BAPM
 2 DATE 10 MAR 1910
 2 PLAC церковь Рождества Христова, с. Рождествено
+1 EVEN
+2 TYPE relocation
+2 DATE 3 MAY 1931
+2 PLAC Казань, Казанская губ.
 1 FAMC @F8@
 1 FAMS @F20@
 0 @I46@ INDI
@@ -598,6 +901,9 @@
 1 DEAT
 2 DATE 16 MAR 1960
 2 PLAC Бугуруслан, Самарская губ.
+1 BURI
+2 DATE 18 MAR 1960
+2 PLAC Бугуруслан, Самарская губ.
 1 FAMC @F8@
 1 FAMS @F22@
 0 @I48@ INDI
@@ -610,6 +916,9 @@
 2 PLAC Санкт-Петербург
 1 DEAT
 2 DATE 27 JUL 1954
+2 PLAC Санкт-Петербург
+1 BURI
+2 DATE 29 JUL 1954
 2 PLAC Санкт-Петербург
 1 FAMS @F18@
 0 @I49@ INDI
@@ -648,6 +957,9 @@
 1 DEAT
 2 DATE 9 SEP 1968
 2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 BURI
+2 DATE 11 SEP 1968
+2 PLAC церковь Рождества Христова, с. Рождествено
 1 FAMS @F21@
 0 @I52@ INDI
 1 NAME Варвара Ильинична /Иванова/
@@ -663,6 +975,9 @@
 1 DEAT
 2 DATE 15 MAR 1977
 2 PLAC Бугуруслан, Самарская губ.
+1 BURI
+2 DATE 17 MAR 1977
+2 PLAC Бугуруслан, Самарская губ.
 1 FAMS @F22@
 0 @I53@ INDI
 1 NAME Пётр Петрович /Петров/
@@ -672,6 +987,16 @@
 1 BIRT
 2 DATE 11 JUN 1939
 2 PLAC Казань, Казанская губ.
+1 RESI
+2 DATE 20 MAR 1970
+2 PLAC Самара, Самарская губ.
+1 EDUC средняя школа
+2 DATE 12 SEP 1956
+2 PLAC Казань, Казанская губ.
+1 EVEN
+2 TYPE relocation
+2 DATE 8 AUG 1962
+2 PLAC Самара, Самарская губ.
 1 FAMC @F9@
 1 FAMS @F23@
 0 @I54@ INDI
@@ -681,6 +1006,12 @@
 1 SEX F
 1 BIRT
 2 DATE 11 AUG 1937
+2 PLAC Самара, Самарская губ.
+1 RESI
+2 DATE 8 MAR 1970
+2 PLAC Самара, Самарская губ.
+1 EDUC школа
+2 DATE 1 SEP 1954
 2 PLAC Самара, Самарская губ.
 1 FAMC @F9@
 1 FAMS @F24@
@@ -692,6 +1023,10 @@
 1 BIRT
 2 DATE 19 APR 1943
 2 PLAC с. Красный Яр, Самарская губ.
+1 EVEN
+2 TYPE relocation
+2 DATE 10 OCT 1966
+2 PLAC Самара, Самарская губ.
 1 FAMC @F9@
 1 FAMS @F25@
 0 @I56@ INDI
@@ -713,6 +1048,9 @@
 2 PLAC Казань, Казанская губ.
 1 DEAT
 2 DATE 5 NOV 2015
+2 PLAC Казань, Казанская губ.
+1 BURI
+2 DATE 7 NOV 2015
 2 PLAC Казань, Казанская губ.
 1 FAMS @F23@
 0 @I58@ INDI
@@ -748,6 +1086,16 @@
 2 DATE 28 JUL 1935
 2 PLAC Самара, Самарская губ.
 1 OCCU учитель
+1 RESI
+2 DATE 12 APR 1965
+2 PLAC Сызрань, Симбирская губ.
+1 EDUC педучилище
+2 DATE 1 SEP 1952
+2 PLAC Самара, Самарская губ.
+1 EVEN
+2 TYPE relocation
+2 DATE 5 SEP 1961
+2 PLAC Сызрань, Симбирская губ.
 1 FAMC @F10@
 1 FAMS @F26@
 0 @I61@ INDI
@@ -762,6 +1110,9 @@
 2 DATE 21 JUL 1980
 2 PLAC Самара, Самарская губ.
 1 OCCU купец
+1 BURI
+2 DATE 23 JUL 1980
+2 PLAC Вознесенский собор, Самара
 1 FAMC @F10@
 1 FAMS @F27@
 0 @I62@ INDI
@@ -894,6 +1245,9 @@
 1 DEAT
 2 DATE 4 AUG 1961
 2 PLAC Самара, Самарская губ.
+1 BURI
+2 DATE 6 AUG 1961
+2 PLAC Вознесенский собор, Самара
 1 FAMC @F12@
 1 FAMS @F30@
 0 @I72@ INDI
@@ -970,6 +1324,9 @@
 1 DEAT
 2 DATE 2 NOV 2015
 2 PLAC с. Красный Яр, Самарская губ.
+1 BURI
+2 DATE 4 NOV 2015
+2 PLAC с. Красный Яр, Самарская губ.
 1 FAMC @F13@
 0 @I78@ INDI
 1 NAME Прасковья Ивановна /Петрова/
@@ -1032,6 +1389,9 @@
 2 DATE 12 SEP 1998
 2 PLAC Санкт-Петербург
 1 OCCU учитель
+1 EDUC педучилище
+2 DATE 1 SEP 1954
+2 PLAC Санкт-Петербург
 1 FAMC @F14@
 1 FAMS @F35@
 0 @I83@ INDI
@@ -1044,6 +1404,9 @@
 2 PLAC Санкт-Петербург
 1 DEAT
 2 DATE 12 AUG 1979
+2 PLAC Санкт-Петербург
+1 BURI
+2 DATE 14 AUG 1979
 2 PLAC Санкт-Петербург
 1 FAMC @F14@
 1 FAMS @F36@
@@ -1236,6 +1599,9 @@
 1 DEAT
 2 DATE 4 MAR 2009
 2 PLAC Самара, Самарская губ.
+1 BURI
+2 DATE 6 MAR 2009
+2 PLAC Казанский собор, Самара
 1 FAMC @F17@
 0 @I100@ INDI
 1 NAME Надежда Николаевна /Петрова/
@@ -1249,6 +1615,9 @@
 2 DATE 19 APR 1938
 2 PLAC Вознесенский собор, Самара
 1 OCCU купец
+1 RESI
+2 DATE 11 JAN 1960
+2 PLAC Самара, Самарская губ.
 1 FAMC @F17@
 0 @F1@ FAM
 1 HUSB @I1@

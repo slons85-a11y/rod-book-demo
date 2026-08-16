@@ -1,37 +1,51 @@
 # STATUS
 
-**Спринт:** агент `map` + открытая очередь ниже  
+**Спринт:** новые типы событий в демо (блокер = gedcom)  
 **Владелец:** orchestrator  
-**Обновлено:** 2026-08-16 (вечер)
+**Обновлено:** 2026-08-17
 
 ## Сначала всем агентам
 
-Прочитать **[`exchange/README.md`](README.md)** — карта папок, inbox vs outbox, куда класть ТЗ/brief.
+Прочитать **[`exchange/README.md`](README.md)**.
 
 ## Политика
 
-Код пишет **только `developer`**. Фичи: ТЗ (`research/`) → brief (`architecture/`) → код → `qa`.
+Код пишет **только `developer`**. Фичи: ТЗ → `architect` → `developer` → `qa`.
 
-## Открытая очередь (ориентир; правда = `inbox/` с `to:`)
+## Почему на ленте нет «Армия / Война / …»
 
-Проверьте файлы в `exchange/inbox/` (не в `done/`), где `to:` = ваша роль. Сейчас ожидаются в работе / ждут исполнения:
+Цепочка **оборвана на данных**, не на UI:
 
-| Роль | Задача (файл inbox) |
-|------|---------------------|
-| qa | `20260816-qa-stats.md` |
-| developer | `20260816-developer-map.md` |
-| developer | `20260816-developer-records.md` (позже) |
-| developer | `20260816-developer-churches.md` (low) |
-| catalog | `20260816-catalog-stats-effort.md`, `…-map-effort.md`, `…-records-notes.md` |
-| blocks | `20260816-blocks-paths-media-tz.md` |
-| tree-viz | `20260816-tree-viz-paths-tz.md` |
-| map | `20260816-map-zone-bootstrap.md` (новая роль) |
+| Шаг | Кто | Статус |
+|-----|-----|--------|
+| 1. Каталог типов + 112 assignments | polish / vault | **готово** `fixtures/demo-rod/vault/events/` |
+| 2. Brief: чекбоксы, подписи, мультивыбор | architect | **готово** |
+| 3. UI + теги CONF/EDUC/CENS в импортёре | developer | **готово** (inbox done) |
+| 4. Вписать события в `demo-rod.ged` | **gedcom** | **НЕ сделано** ← открытый `20260817-gedcom-demo-events.md` |
+| 5. Перегон CORE + editorial + standalone + `docs/` | developer | ждёт шаг 4 |
+| 6. QA ленты | qa | `20260817-qa-timeline-types.md` (смысл после шага 5) |
 
-Сданные handoff смотрите в `outbox/` — **это не очередь**. После выполнения inbox-файл переносите в `inbox/done/`.
+Сейчас в `site/data/core.json` только: **birth, death, marriage, baptism, occupation**.  
+В `.ged` нет BURI / RESI / EVEN military|war|… — фильтр честно показывает лишь то, что есть в срезе.
+
+**Порядок дальше:** `gedcom` → `developer` (import → embed editorial → standalone → обновить `docs/index.html`) → `qa` → оркестратор пушит Pages.
+
+## Открытая очередь (ориентир; правда = `inbox/` вне `done/`)
+
+| Приоритет | Роль | Задача |
+|-----------|------|--------|
+| **P0 блокер** | gedcom | `20260817-gedcom-demo-events.md` |
+| P0 после gedcom | developer | новый inbox на перегон (создаст gedcom/orchestrator после outbox) |
+| P1 | qa | `20260817-qa-timeline-types.md` (после данных) |
+| | developer | `20260817-developer-map-arcs.md`, `…-map-readability.md` |
+| | qa | mobile / map / records / churches / editorial / stats… |
+| | polish | `20260817-polish-community-ux.md` |
+| | catalog / blocks / tree-viz | старые effort / paths-media |
+
+Сданные handoff — в `outbox/`, это **не** очередь.
 
 ## Демо
 
-- Локально: `site/index.html` или `site/книга-рода.html`
-- **Ссылка для ВК / iPhone:** https://slons85-a11y.github.io/rod-book-demo/  
-  (репо https://github.com/slons85-a11y/rod-book-demo , Pages из `docs/`)
-- Lookbook: `design-catalog/chooser/index.html`
+- Локально: `site/index.html` / `site/книга-рода.html`
+- Pages: https://slons85-a11y.github.io/rod-book-demo/  
+  (после шага 5–пуш — новые типы появятся и там)

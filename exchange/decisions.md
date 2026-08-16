@@ -80,6 +80,10 @@ Brief: `exchange/architecture/20260816-stats-design.md`.
 - Вес пина: уникальные персоны с `birth_place` на якоре; иначе refs.
 - Граница: полный каталог мест остаётся `#/places`; карта не дублирует `#/churches` и не показывает чемпионов (`records`).
 
+**Уточнение G2 (2026-08-16, UI атласа):** клик по пину = выбор на схеме, hash `#/map`. Переход в `#/place/:id` — CTA «Открыть карточку места» в панели. Brief: `exchange/architecture/20260816-map-ui-design.md`. Старый MVP-brief не переписывался.
+
+**2026-08-17:** читаемость схемы (подписи, «Родные края» / «Все места», список якорей, камера за выбором) — `exchange/architecture/20260817-map-readability-design.md`. Дуги родился→умер (G9), тумблер default off, очередь **после** читаемости — `exchange/architecture/20260817-map-arcs-design.md`.
+
 Brief: `exchange/architecture/20260816-map-design.md`. Should G9 (дуги) и G11 (фильтр веса) отложены; G10 (панель якоря) — в спринте.
 
 ## 2026-08-16 — Охват ленты = прямая линия, не только предки
@@ -94,7 +98,9 @@ Brief: `exchange/architecture/20260816-map-design.md`. Should G9 (дуги) и G
 - Событие семьи: достаточно одного супруга в выбранном множестве.
 - Состояние фильтров: память экрана, не hash.
 
-Brief: `exchange/architecture/20260816-timeline-filters-design.md`.
+**Уточнение 2026-08-17:** один `<select>` типа заменён мультивыбором (ИЛИ) и фиксированным порядком core. Brief: `exchange/architecture/20260817-timeline-types-multiselect-design.md`. Охват без изменений. Исходный brief охвата: `exchange/architecture/20260816-timeline-filters-design.md`.
+
+**Уточнение 2026-08-17 (поток):** сортировка `#/timeline` и `#/events` по разобранной GEDCOM-дате, не `localeCompare` строки; умолчание старые→новые; без даты всегда в хвосте. Лента — вехи-годы и вертикальная ось, полная дата только на карточке события. Brief: `exchange/architecture/20260817-timeline-flow-design.md`.
 
 ## 2026-08-16 — Records: только позитивные именованные экстремумы
 
@@ -132,6 +138,18 @@ Brief: `exchange/architecture/20260816-mobile-layout-design.md`.
 ## 2026-08-16 — Агент `map`
 
 Профильная роль для блока `#/map` (схема расселения, gazetteer): зона `exchange/research/map/`, rule `.cursor/rules/map.mdc`. Код по-прежнему только `developer` после `architect`. Историческое ТЗ MVP остаётся в `research/blocks/20260816-tz-map.md`; новые итерации — в `research/map/`.
+
+## 2026-08-17 — Редакция персон: vault → CORE на сборке
+
+Блок `editorial_person` (уже в каталоге, без nav).
+
+- Исходник демо: `fixtures/demo-rod/vault/people/*.md` (вымысел Петровых). **Не** `research/community/vault/`.
+- Runtime `file://` не читает Markdown с диска. Скрипт сборки кладёт `people[id].editorial = { length, paragraphs }` в `core.js`.
+- Не писать био в GEDCOM NOTE: факты импорта и проза редакции разделены.
+- Нет текста — секции на карточке нет. Длинные — «Читать далее». Нет редактора в браузере.
+
+Brief: `exchange/architecture/20260817-editorial-person-design.md`.
+
 
 
 

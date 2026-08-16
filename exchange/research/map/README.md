@@ -7,7 +7,7 @@
 | Дата | Где | Содержание |
 |------|-----|------------|
 | 2026-08-16 | [../blocks/20260816-tz-map.md](../blocks/20260816-tz-map.md) | ТЗ MVP: картинка расселения, не живая карта |
-| 2026-08-16 | [../../architecture/20260816-map-design.md](../../architecture/20260816-map-design.md) | Brief для developer |
+| 2026-08-16 | [../../architecture/20260816-map-design.md](../../architecture/20260816-map-design.md) | Brief MVP для developer |
 | 2026-08-16 | `exchange/decisions.md` | ADR: карта = схема по справочнику |
 
 Новые обзоры и ТЗ класть **в эту папку** (`YYYYMMDD-*.md`), не расширять `research/blocks/` по теме map.
@@ -17,7 +17,12 @@
 | Дата | Файл | Содержание |
 |------|------|------------|
 | 2026-08-16 | [20260816-survey.md](20260816-survey.md) | Сверка живого `#/map` с ТЗ/brief; зона принята |
-| 2026-08-16 | [20260816-backlog.md](20260816-backlog.md) | Итерации A/B/C; ждём приоритет владельца (ТЗ architect нет) |
+| 2026-08-16 | [20260816-backlog.md](20260816-backlog.md) | Итерации: читаемость → дуги; A gazetteer отложен |
+| 2026-08-16 | [20260816-tz-map-ui.md](20260816-tz-map-ui.md) | ТЗ UI атласа (сдано в код: клик = выбор, чипы, легенда) |
+| 2026-08-17 | [20260817-tz-map-readability.md](20260817-tz-map-readability.md) | ТЗ читаемости: подписи, «Родные края», список, камера |
+| 2026-08-17 | [20260817-tz-map-arcs.md](20260817-tz-map-arcs.md) | ТЗ дуг G9: переезды, тумблер выкл. по умолчанию |
+
+Handoff: `exchange/outbox/20260817-map-readability-arcs-tz.md` → architect (сначала читаемость).
 
 ## Границы
 

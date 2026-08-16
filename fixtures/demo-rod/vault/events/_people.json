@@ -1,0 +1,1620 @@
+{
+  "root": "I53",
+  "count": 100,
+  "people": [
+    {
+      "id": "I1",
+      "name": "Тихон Егорович Петров",
+      "sex": "M",
+      "birth_date": "23 AUG 1820",
+      "death_date": "26 OCT 1891",
+      "birth_y": 1820,
+      "death_y": 1891,
+      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I2",
+      "name": "Прасковья Васильевна Иванова",
+      "sex": "F",
+      "birth_date": "15 AUG 1825",
+      "death_date": "19 DEC 1898",
+      "birth_y": 1825,
+      "death_y": 1898,
+      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I3",
+      "name": "Прасковья Тихоновна Петрова",
+      "sex": "F",
+      "birth_date": "27 APR 1850",
+      "death_date": "15 MAY 1883",
+      "birth_y": 1850,
+      "death_y": 1883,
+      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I5",
+      "name": "Иван Тимофеевич Соколов",
+      "sex": "M",
+      "birth_date": "16 MAR 1852",
+      "death_date": "23 OCT 1904",
+      "birth_y": 1852,
+      "death_y": 1904,
+      "birth_place": "Казань, Казанская губ.",
+      "death_place": "Казань, Казанская губ.",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I4",
+      "name": "Елена Тихоновна Петрова",
+      "sex": "F",
+      "birth_date": "19 AUG 1856",
+      "death_date": "11 JUL 1887",
+      "birth_y": 1856,
+      "death_y": 1887,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "occupation": "купец",
+      "event_types": [
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I6",
+      "name": "Иван Михайлович Соколов",
+      "sex": "M",
+      "birth_date": "1 SEP 1856",
+      "death_date": "3 APR 1940",
+      "birth_y": 1856,
+      "death_y": 1940,
+      "birth_place": "Москва",
+      "death_place": "Москва",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I14",
+      "name": "Тимофей Иванович Соколов",
+      "sex": "M",
+      "birth_date": "20 SEP 1879",
+      "death_date": "",
+      "birth_y": 1879,
+      "death_y": null,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth"
+      ]
+    },
+    {
+      "id": "I17",
+      "name": "Зинаида Сергеевна Попова",
+      "sex": "F",
+      "birth_date": "4 AUG 1880",
+      "death_date": "10 OCT 1936",
+      "birth_y": 1880,
+      "death_y": 1936,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I8",
+      "name": "Дарья Ивановна Соколова",
+      "sex": "F",
+      "birth_date": "16 DEC 1882",
+      "death_date": "",
+      "birth_y": 1882,
+      "death_y": null,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "",
+      "occupation": "купец",
+      "event_types": [
+        "birth",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I12",
+      "name": "Михаил Павлович Морозов",
+      "sex": "M",
+      "birth_date": "8 MAY 1882",
+      "death_date": "18 DEC 1944",
+      "birth_y": 1882,
+      "death_y": 1944,
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_place": "Сызрань, Симбирская губ.",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I16",
+      "name": "Дмитрий Иванович Соколов",
+      "sex": "M",
+      "birth_date": "9 MAR 1885",
+      "death_date": "5 DEC 1945",
+      "birth_y": 1885,
+      "death_y": 1945,
+      "birth_place": "Москва",
+      "death_place": "Москва",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I7",
+      "name": "Григорий Иванович Соколов",
+      "sex": "M",
+      "birth_date": "16 JUL 1887",
+      "death_date": "23 APR 1919",
+      "birth_y": 1887,
+      "death_y": 1919,
+      "birth_place": "Казань, Казанская губ.",
+      "death_place": "Казань, Казанская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I18",
+      "name": "Надежда Романовна Морозова",
+      "sex": "F",
+      "birth_date": "11 AUG 1887",
+      "death_date": "27 FEB 1952",
+      "birth_y": 1887,
+      "death_y": 1952,
+      "birth_place": "Бугуруслан, Самарская губ.",
+      "death_place": "Бугуруслан, Самарская губ.",
+      "occupation": "учитель",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I9",
+      "name": "Николай Иванович Соколов",
+      "sex": "M",
+      "birth_date": "13 APR 1887",
+      "death_date": "22 MAY 1944",
+      "birth_y": 1887,
+      "death_y": 1944,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I15",
+      "name": "Анна Ивановна Соколова",
+      "sex": "F",
+      "birth_date": "6 JUN 1889",
+      "death_date": "",
+      "birth_y": 1889,
+      "death_y": null,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I13",
+      "name": "Елена Ильинична Морозова",
+      "sex": "F",
+      "birth_date": "6 DEC 1890",
+      "death_date": "19 DEC 1970",
+      "birth_y": 1890,
+      "death_y": 1970,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I10",
+      "name": "Любовь Ивановна Соколова",
+      "sex": "F",
+      "birth_date": "18 AUG 1890",
+      "death_date": "",
+      "birth_y": 1890,
+      "death_y": null,
+      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I11",
+      "name": "Варвара Алексеевна Иванова",
+      "sex": "F",
+      "birth_date": "18 DEC 1891",
+      "death_date": "15 DEC 1945",
+      "birth_y": 1891,
+      "death_y": 1945,
+      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I39",
+      "name": "Прасковья Михайловна Смирнова",
+      "sex": "F",
+      "birth_date": "13 NOV 1904",
+      "death_date": "2 SEP 1970",
+      "birth_y": 1904,
+      "death_y": 1970,
+      "birth_place": "Санкт-Петербург",
+      "death_place": "Санкт-Петербург",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I40",
+      "name": "Михаил Тихонович Попов",
+      "sex": "M",
+      "birth_date": "9 JUN 1905",
+      "death_date": "28 JUL 1945",
+      "birth_y": 1905,
+      "death_y": 1945,
+      "birth_place": "Москва",
+      "death_place": "Москва",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I34",
+      "name": "Егор Тимофеевич Петров",
+      "sex": "M",
+      "birth_date": "27 NOV 1906",
+      "death_date": "1 OCT 1985",
+      "birth_y": 1906,
+      "death_y": 1985,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "Самара, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I19",
+      "name": "Пётр Григорьевич Петров",
+      "sex": "M",
+      "birth_date": "19 FEB 1906",
+      "death_date": "5 JAN 1946",
+      "birth_y": 1906,
+      "death_y": 1946,
+      "birth_place": "Казань, Казанская губ.",
+      "death_place": "Казань, Казанская губ.",
+      "occupation": "солдат",
+      "event_types": [
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I35",
+      "name": "Ольга Тимофеевна Петрова",
+      "sex": "F",
+      "birth_date": "27 NOV 1907",
+      "death_date": "17 AUG 1970",
+      "birth_y": 1907,
+      "death_y": 1970,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I44",
+      "name": "Алексей Дмитриевич Петров",
+      "sex": "M",
+      "birth_date": "23 AUG 1909",
+      "death_date": "",
+      "birth_y": 1909,
+      "death_y": null,
+      "birth_place": "Москва",
+      "death_place": "",
+      "occupation": "домохозяйка",
+      "event_types": [
+        "birth",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I32",
+      "name": "Ирина Алексеевна Смирнова",
+      "sex": "F",
+      "birth_date": "16 SEP 1909",
+      "death_date": "2 OCT 1981",
+      "birth_y": 1909,
+      "death_y": 1981,
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_place": "Сызрань, Симбирская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I36",
+      "name": "Василий Тимофеевич Петров",
+      "sex": "M",
+      "birth_date": "6 MAY 1910",
+      "death_date": "21 JUL 1987",
+      "birth_y": 1910,
+      "death_y": 1987,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I22",
+      "name": "Ирина Николаевна Кузнецова",
+      "sex": "F",
+      "birth_date": "13 SEP 1910",
+      "death_date": "10 AUG 1968",
+      "birth_y": 1910,
+      "death_y": 1968,
+      "birth_place": "Москва",
+      "death_place": "Москва",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I26",
+      "name": "Павел Михайлович Морозов",
+      "sex": "M",
+      "birth_date": "10 AUG 1910",
+      "death_date": "28 DEC 1960",
+      "birth_y": 1910,
+      "death_y": 1960,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "Самара, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I30",
+      "name": "Прасковья Николаевна Петрова",
+      "sex": "F",
+      "birth_date": "2 FEB 1910",
+      "death_date": "4 AUG 2000",
+      "birth_y": 1910,
+      "death_y": 2000,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I45",
+      "name": "Роман Дмитриевич Петров",
+      "sex": "M",
+      "birth_date": "26 OCT 1910",
+      "death_date": "",
+      "birth_y": 1910,
+      "death_y": null,
+      "birth_place": "Бугуруслан, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth"
+      ]
+    },
+    {
+      "id": "I49",
+      "name": "Агриппина Сергеевна Иванова",
+      "sex": "F",
+      "birth_date": "8 AUG 1911",
+      "death_date": "13 MAR 1973",
+      "birth_y": 1911,
+      "death_y": 1973,
+      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "occupation": "солдат",
+      "event_types": [
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I29",
+      "name": "Павел Николаевич Петров",
+      "sex": "M",
+      "birth_date": "5 NOV 1911",
+      "death_date": "",
+      "birth_y": 1911,
+      "death_y": null,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I28",
+      "name": "Ульяна Михайловна Морозова",
+      "sex": "F",
+      "birth_date": "19 NOV 1911",
+      "death_date": "14 APR 1967",
+      "birth_y": 1911,
+      "death_y": 1967,
+      "birth_place": "Казань, Казанская губ.",
+      "death_place": "Казань, Казанская губ.",
+      "occupation": "мещанин",
+      "event_types": [
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I50",
+      "name": "Ульяна Фёдоровна Иванова",
+      "sex": "F",
+      "birth_date": "24 SEP 1911",
+      "death_date": "9 FEB 1990",
+      "birth_y": 1911,
+      "death_y": 1990,
+      "birth_place": "Казань, Казанская губ.",
+      "death_place": "Казань, Казанская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I46",
+      "name": "Егор Дмитриевич Петров",
+      "sex": "M",
+      "birth_date": "8 FEB 1912",
+      "death_date": "",
+      "birth_y": 1912,
+      "death_y": null,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I27",
+      "name": "Елена Михайловна Морозова",
+      "sex": "F",
+      "birth_date": "8 NOV 1912",
+      "death_date": "",
+      "birth_y": 1912,
+      "death_y": null,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I31",
+      "name": "Иван Николаевич Петров",
+      "sex": "M",
+      "birth_date": "23 MAY 1912",
+      "death_date": "",
+      "birth_y": 1912,
+      "death_y": null,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I51",
+      "name": "Ольга Сергеевна Соколова",
+      "sex": "F",
+      "birth_date": "11 JUL 1912",
+      "death_date": "9 SEP 1968",
+      "birth_y": 1912,
+      "death_y": 1968,
+      "birth_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "death_place": "с. Рождествено, Самарский уезд, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I20",
+      "name": "Дарья Григорьевна Петрова",
+      "sex": "F",
+      "birth_date": "3 MAY 1913",
+      "death_date": "18 FEB 1992",
+      "birth_y": 1913,
+      "death_y": 1992,
+      "birth_place": "Казань, Казанская губ.",
+      "death_place": "Казань, Казанская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I37",
+      "name": "Дмитрий Тимофеевич Петров",
+      "sex": "M",
+      "birth_date": "16 FEB 1913",
+      "death_date": "11 JUN 1942",
+      "birth_y": 1913,
+      "death_y": 1942,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I24",
+      "name": "Илья Михайлович Морозов",
+      "sex": "M",
+      "birth_date": "25 FEB 1913",
+      "death_date": "8 MAR 1953",
+      "birth_y": 1913,
+      "death_y": 1953,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "Самара, Самарская губ.",
+      "occupation": "крестьянин",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I43",
+      "name": "Михаил Дмитриевич Петров",
+      "sex": "M",
+      "birth_date": "9 APR 1913",
+      "death_date": "",
+      "birth_y": 1913,
+      "death_y": null,
+      "birth_place": "Москва",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I48",
+      "name": "Ирина Алексеевна Кузнецова",
+      "sex": "F",
+      "birth_date": "17 MAY 1914",
+      "death_date": "27 JUL 1954",
+      "birth_y": 1914,
+      "death_y": 1954,
+      "birth_place": "Санкт-Петербург",
+      "death_place": "Санкт-Петербург",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I41",
+      "name": "Ульяна Яковлевна Кузнецова",
+      "sex": "F",
+      "birth_date": "22 JAN 1914",
+      "death_date": "14 AUG 1963",
+      "birth_y": 1914,
+      "death_y": 1963,
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_place": "Сызрань, Симбирская губ.",
+      "occupation": "солдат",
+      "event_types": [
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I33",
+      "name": "Софья Романовна Иванова",
+      "sex": "F",
+      "birth_date": "11 DEC 1915",
+      "death_date": "3 JAN 1985",
+      "birth_y": 1915,
+      "death_y": 1985,
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_place": "Сызрань, Симбирская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I23",
+      "name": "Дмитрий Кузьмич Морозов",
+      "sex": "M",
+      "birth_date": "10 JUL 1916",
+      "death_date": "20 JAN 1967",
+      "birth_y": 1916,
+      "death_y": 1967,
+      "birth_place": "Казань, Казанская губ.",
+      "death_place": "Казань, Казанская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I21",
+      "name": "Иван Григорьевич Петров",
+      "sex": "M",
+      "birth_date": "20 OCT 1917",
+      "death_date": "",
+      "birth_y": 1917,
+      "death_y": null,
+      "birth_place": "Казань, Казанская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I25",
+      "name": "Пелагея Михайловна Морозова",
+      "sex": "F",
+      "birth_date": "1 MAR 1919",
+      "death_date": "",
+      "birth_y": 1919,
+      "death_y": null,
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I38",
+      "name": "Николай Тимофеевич Петров",
+      "sex": "M",
+      "birth_date": "11 MAR 1921",
+      "death_date": "",
+      "birth_y": 1921,
+      "death_y": null,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I42",
+      "name": "Ульяна Петровна Смирнова",
+      "sex": "F",
+      "birth_date": "20 JUN 1923",
+      "death_date": "15 NOV 1983",
+      "birth_y": 1923,
+      "death_y": 1983,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "Самара, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I52",
+      "name": "Варвара Ильинична Иванова",
+      "sex": "F",
+      "birth_date": "24 MAY 1924",
+      "death_date": "15 MAR 1977",
+      "birth_y": 1924,
+      "death_y": 1977,
+      "birth_place": "Бугуруслан, Самарская губ.",
+      "death_place": "Бугуруслан, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I47",
+      "name": "Григорий Дмитриевич Петров",
+      "sex": "M",
+      "birth_date": "4 AUG 1924",
+      "death_date": "16 MAR 1960",
+      "birth_y": 1924,
+      "death_y": 1960,
+      "birth_place": "Бугуруслан, Самарская губ.",
+      "death_place": "Бугуруслан, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I60",
+      "name": "Михаил Дмитриевич Морозов",
+      "sex": "M",
+      "birth_date": "28 JUL 1935",
+      "death_date": "",
+      "birth_y": 1935,
+      "death_y": null,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "",
+      "occupation": "учитель",
+      "event_types": [
+        "birth",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I77",
+      "name": "Николай Иванович Петров",
+      "sex": "M",
+      "birth_date": "4 NOV 1935",
+      "death_date": "2 NOV 2015",
+      "birth_y": 1935,
+      "death_y": 2015,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I99",
+      "name": "Кузьма Николаевич Петров",
+      "sex": "M",
+      "birth_date": "5 MAR 1936",
+      "death_date": "4 MAR 2009",
+      "birth_y": 1936,
+      "death_y": 2009,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "Самара, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I54",
+      "name": "Мария Петровна Петрова",
+      "sex": "F",
+      "birth_date": "11 AUG 1937",
+      "death_date": "",
+      "birth_y": 1937,
+      "death_y": null,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I58",
+      "name": "Павел Петрович Смирнов",
+      "sex": "M",
+      "birth_date": "5 JAN 1937",
+      "death_date": "11 OCT 1999",
+      "birth_y": 1937,
+      "death_y": 1999,
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_place": "Сызрань, Симбирская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I82",
+      "name": "Варвара Егоровна Петрова",
+      "sex": "F",
+      "birth_date": "3 AUG 1938",
+      "death_date": "12 SEP 1998",
+      "birth_y": 1938,
+      "death_y": 1998,
+      "birth_place": "Санкт-Петербург",
+      "death_place": "Санкт-Петербург",
+      "occupation": "учитель",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I100",
+      "name": "Надежда Николаевна Петрова",
+      "sex": "F",
+      "birth_date": "5 JAN 1938",
+      "death_date": "",
+      "birth_y": 1938,
+      "death_y": null,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "",
+      "occupation": "купец",
+      "event_types": [
+        "baptism",
+        "birth",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I86",
+      "name": "Тихон Егорович Кузнецов",
+      "sex": "M",
+      "birth_date": "21 APR 1938",
+      "death_date": "14 NOV 2012",
+      "birth_y": 1938,
+      "death_y": 2012,
+      "birth_place": "Казань, Казанская губ.",
+      "death_place": "Казань, Казанская губ.",
+      "occupation": "крестьянин",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I75",
+      "name": "Иван Петрович Иванов",
+      "sex": "M",
+      "birth_date": "26 OCT 1939",
+      "death_date": "7 NOV 1994",
+      "birth_y": 1939,
+      "death_y": 1994,
+      "birth_place": "Санкт-Петербург",
+      "death_place": "Санкт-Петербург",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I63",
+      "name": "Прасковья Васильевна Волкова",
+      "sex": "F",
+      "birth_date": "28 AUG 1939",
+      "death_date": "3 OCT 1980",
+      "birth_y": 1939,
+      "death_y": 1980,
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_place": "Сызрань, Симбирская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I53",
+      "name": "Пётр Петрович Петров",
+      "sex": "M",
+      "birth_date": "11 JUN 1939",
+      "death_date": "",
+      "birth_y": 1939,
+      "death_y": null,
+      "birth_place": "Казань, Казанская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I62",
+      "name": "Яков Дмитриевич Морозов",
+      "sex": "M",
+      "birth_date": "28 NOV 1939",
+      "death_date": "21 JUN 2015",
+      "birth_y": 1939,
+      "death_y": 2015,
+      "birth_place": "Казань, Казанская губ.",
+      "death_place": "Казань, Казанская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I72",
+      "name": "Надежда Павловна Петрова",
+      "sex": "F",
+      "birth_date": "12 OCT 1940",
+      "death_date": "10 DEC 2015",
+      "birth_y": 1940,
+      "death_y": 2015,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "Самара, Самарская губ.",
+      "occupation": "домохозяйка",
+      "event_types": [
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I83",
+      "name": "Сергей Егорович Петров",
+      "sex": "M",
+      "birth_date": "9 JAN 1940",
+      "death_date": "12 AUG 1979",
+      "birth_y": 1940,
+      "death_y": 1979,
+      "birth_place": "Санкт-Петербург",
+      "death_place": "Санкт-Петербург",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I57",
+      "name": "Анна Павловна Иванова",
+      "sex": "F",
+      "birth_date": "13 JUL 1941",
+      "death_date": "5 NOV 2015",
+      "birth_y": 1941,
+      "death_y": 2015,
+      "birth_place": "Казань, Казанская губ.",
+      "death_place": "Казань, Казанская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I65",
+      "name": "Ирина Ивановна Волкова",
+      "sex": "F",
+      "birth_date": "25 FEB 1941",
+      "death_date": "15 FEB 1988",
+      "birth_y": 1941,
+      "death_y": 1988,
+      "birth_place": "Симбирск, Симбирская губ.",
+      "death_place": "Симбирск, Симбирская губ.",
+      "occupation": "купец",
+      "event_types": [
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I87",
+      "name": "Клавдия Ивановна Кузнецова",
+      "sex": "F",
+      "birth_date": "10 JAN 1941",
+      "death_date": "4 FEB 2005",
+      "birth_y": 1941,
+      "death_y": 2005,
+      "birth_place": "Бугуруслан, Самарская губ.",
+      "death_place": "Бугуруслан, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I71",
+      "name": "Михаил Павлович Петров",
+      "sex": "M",
+      "birth_date": "23 JUL 1941",
+      "death_date": "4 AUG 1961",
+      "birth_y": 1941,
+      "death_y": 1961,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "Самара, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I56",
+      "name": "Ольга Петровна Петрова",
+      "sex": "F",
+      "birth_date": "2 JUL 1941",
+      "death_date": "",
+      "birth_y": 1941,
+      "death_y": null,
+      "birth_place": "Казань, Казанская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I84",
+      "name": "Надежда Егоровна Петрова",
+      "sex": "F",
+      "birth_date": "9 NOV 1942",
+      "death_date": "12 NOV 2015",
+      "birth_y": 1942,
+      "death_y": 2015,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "occupation": "мещанин",
+      "event_types": [
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I93",
+      "name": "Елена Петровна Кузнецова",
+      "sex": "F",
+      "birth_date": "18 JUN 1943",
+      "death_date": "12 NOV 1984",
+      "birth_y": 1943,
+      "death_y": 1984,
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_place": "Сызрань, Симбирская губ.",
+      "occupation": "купец",
+      "event_types": [
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I55",
+      "name": "Михаил Петрович Петров",
+      "sex": "M",
+      "birth_date": "19 APR 1943",
+      "death_date": "",
+      "birth_y": 1943,
+      "death_y": null,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I74",
+      "name": "Дарья Григорьевна Морозова",
+      "sex": "F",
+      "birth_date": "16 DEC 1944",
+      "death_date": "25 MAY 1989",
+      "birth_y": 1944,
+      "death_y": 1989,
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_place": "Сызрань, Симбирская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I66",
+      "name": "Надежда Павловна Петрова",
+      "sex": "F",
+      "birth_date": "2 JAN 1944",
+      "death_date": "",
+      "birth_y": 1944,
+      "death_y": null,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "",
+      "occupation": "купец",
+      "event_types": [
+        "birth",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I88",
+      "name": "Тимофей Михайлович Попов",
+      "sex": "M",
+      "birth_date": "5 SEP 1944",
+      "death_date": "",
+      "birth_y": 1944,
+      "death_y": null,
+      "birth_place": "Москва",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I96",
+      "name": "Тихон Дмитриевич Петров",
+      "sex": "M",
+      "birth_date": "5 APR 1944",
+      "death_date": "",
+      "birth_y": 1944,
+      "death_y": null,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I92",
+      "name": "Яков Михайлович Попов",
+      "sex": "M",
+      "birth_date": "28 APR 1944",
+      "death_date": "",
+      "birth_y": 1944,
+      "death_y": null,
+      "birth_place": "Москва",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I81",
+      "name": "Дмитрий Егорович Петров",
+      "sex": "M",
+      "birth_date": "24 MAY 1945",
+      "death_date": "",
+      "birth_y": 1945,
+      "death_y": null,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I64",
+      "name": "Дмитрий Павлович Волков",
+      "sex": "M",
+      "birth_date": "10 NOV 1945",
+      "death_date": "3 DEC 2015",
+      "birth_y": 1945,
+      "death_y": 2015,
+      "birth_place": "Казань, Казанская губ.",
+      "death_place": "Казань, Казанская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I78",
+      "name": "Прасковья Ивановна Петрова",
+      "sex": "F",
+      "birth_date": "2 AUG 1945",
+      "death_date": "5 DEC 2015",
+      "birth_y": 1945,
+      "death_y": 2015,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "occupation": "купец",
+      "event_types": [
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I95",
+      "name": "Дарья Николаевна Иванова",
+      "sex": "F",
+      "birth_date": "21 NOV 1946",
+      "death_date": "2 JAN 1996",
+      "birth_y": 1946,
+      "death_y": 1996,
+      "birth_place": "Симбирск, Симбирская губ.",
+      "death_place": "Симбирск, Симбирская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I91",
+      "name": "Ирина Михайловна Попова",
+      "sex": "F",
+      "birth_date": "2 MAY 1946",
+      "death_date": "15 APR 2015",
+      "birth_y": 1946,
+      "death_y": 2015,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I90",
+      "name": "Наталья Михайловна Попова",
+      "sex": "F",
+      "birth_date": "24 DEC 1946",
+      "death_date": "20 AUG 2007",
+      "birth_y": 1946,
+      "death_y": 2007,
+      "birth_place": "Москва",
+      "death_place": "Москва",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I98",
+      "name": "Ольга Романовна Морозова",
+      "sex": "F",
+      "birth_date": "11 APR 1946",
+      "death_date": "1 OCT 1988",
+      "birth_y": 1946,
+      "death_y": 1988,
+      "birth_place": "Бугуруслан, Самарская губ.",
+      "death_place": "Бугуруслан, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I67",
+      "name": "Пелагея Павловна Петрова",
+      "sex": "F",
+      "birth_date": "14 JUN 1946",
+      "death_date": "6 MAR 1990",
+      "birth_y": 1946,
+      "death_y": 1990,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "Самара, Самарская губ.",
+      "occupation": "учитель",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I97",
+      "name": "Прасковья Дмитриевна Петрова",
+      "sex": "F",
+      "birth_date": "7 SEP 1946",
+      "death_date": "",
+      "birth_y": 1946,
+      "death_y": null,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I79",
+      "name": "Илья Иванович Петров",
+      "sex": "M",
+      "birth_date": "24 JUN 1947",
+      "death_date": "",
+      "birth_y": 1947,
+      "death_y": null,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I89",
+      "name": "Мария Михайловна Попова",
+      "sex": "F",
+      "birth_date": "23 DEC 1947",
+      "death_date": "",
+      "birth_y": 1947,
+      "death_y": null,
+      "birth_place": "Москва",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "birth"
+      ]
+    },
+    {
+      "id": "I61",
+      "name": "Прасковья Дмитриевна Морозова",
+      "sex": "F",
+      "birth_date": "11 MAY 1947",
+      "death_date": "21 JUL 1980",
+      "birth_y": 1947,
+      "death_y": 1980,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "Самара, Самарская губ.",
+      "occupation": "купец",
+      "event_types": [
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I59",
+      "name": "Ульяна Егоровна Кузнецова",
+      "sex": "F",
+      "birth_date": "4 AUG 1947",
+      "death_date": "1 AUG 2015",
+      "birth_y": 1947,
+      "death_y": 2015,
+      "birth_place": "с. Красный Яр, Самарская губ.",
+      "death_place": "с. Красный Яр, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I73",
+      "name": "Яков Павлович Петров",
+      "sex": "M",
+      "birth_date": "9 JUL 1947",
+      "death_date": "",
+      "birth_y": 1947,
+      "death_y": null,
+      "birth_place": "Сызрань, Симбирская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth"
+      ]
+    },
+    {
+      "id": "I80",
+      "name": "Ульяна Степановна Соколова",
+      "sex": "F",
+      "birth_date": "12 SEP 1948",
+      "death_date": "27 MAY 1998",
+      "birth_y": 1948,
+      "death_y": 1998,
+      "birth_place": "Санкт-Петербург",
+      "death_place": "Санкт-Петербург",
+      "occupation": "учитель",
+      "event_types": [
+        "birth",
+        "death",
+        "occupation"
+      ]
+    },
+    {
+      "id": "I76",
+      "name": "Екатерина Тихоновна Морозова",
+      "sex": "F",
+      "birth_date": "25 NOV 1949",
+      "death_date": "22 NOV 2015",
+      "birth_y": 1949,
+      "death_y": 2015,
+      "birth_place": "Москва",
+      "death_place": "Москва",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I85",
+      "name": "Надежда Тихоновна Иванова",
+      "sex": "F",
+      "birth_date": "1 AUG 1949",
+      "death_date": "11 SEP 2015",
+      "birth_y": 1949,
+      "death_y": 2015,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "Самара, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I94",
+      "name": "Николай Романович Попов",
+      "sex": "M",
+      "birth_date": "4 APR 1949",
+      "death_date": "3 AUG 2002",
+      "birth_y": 1949,
+      "death_y": 2002,
+      "birth_place": "Санкт-Петербург",
+      "death_place": "Санкт-Петербург",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I68",
+      "name": "Егор Павлович Петров",
+      "sex": "M",
+      "birth_date": "22 OCT 1950",
+      "death_date": "",
+      "birth_y": 1950,
+      "death_y": null,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth"
+      ]
+    },
+    {
+      "id": "I69",
+      "name": "Екатерина Павловна Петрова",
+      "sex": "F",
+      "birth_date": "15 MAY 1951",
+      "death_date": "22 MAY 2013",
+      "birth_y": 1951,
+      "death_y": 2013,
+      "birth_place": "Самара, Самарская губ.",
+      "death_place": "Самара, Самарская губ.",
+      "occupation": "",
+      "event_types": [
+        "baptism",
+        "birth",
+        "death"
+      ]
+    },
+    {
+      "id": "I70",
+      "name": "Варвара Егоровна Кузнецова",
+      "sex": "F",
+      "birth_date": "15 FEB 1952",
+      "death_date": "10 OCT 2012",
+      "birth_y": 1952,
+      "death_y": 2012,
+      "birth_place": "Москва",
+      "death_place": "Москва",
+      "occupation": "",
+      "event_types": [
+        "birth",
+        "death"
+      ]
+    }
+  ]
+}

@@ -24,11 +24,13 @@ JS = [
     SITE / "js" / "tree-layout.js",
     SITE / "js" / "timeline-filter.js",
     SITE / "js" / "stats-compute.js",
+    SITE / "js" / "records-compute.js",
     SITE / "js" / "stats-charts.js",
     SITE / "js" / "tree-viz.js",
     SITE / "js" / "gazetteer-eu-ru.js",
     SITE / "js" / "map-place.js",
     SITE / "js" / "map-viz.js",
+    SITE / "js" / "churches-list.js",
     SITE / "js" / "app.js",
 ]
 

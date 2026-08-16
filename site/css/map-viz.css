@@ -21,6 +21,26 @@
 .map-viz-hint {
   font-size: 0.85rem;
 }
+.map-viz-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 0.65rem;
+}
+.map-chip {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  cursor: pointer;
+}
+.map-chip.is-selected {
+  border-color: var(--accent2);
+  background: #fffdf8;
+}
 .map-viz-body {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(12rem, 16rem);
@@ -107,6 +127,85 @@
 }
 .map-viz-empty {
   padding: 1.5rem 0.5rem;
+  max-width: 22rem;
+  margin: auto;
+  text-align: center;
+}
+.map-viz-viewport--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: default;
+}
+.map-legend {
+  margin-top: 0.15rem;
+}
+.map-anchor-cta {
+  margin: 0.55rem 0 0;
+}
+
+.map-viz-frame-btn {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.28rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  cursor: pointer;
+}
+.map-viz-chips-label {
+  margin: 0 0 0.3rem;
+  font-size: 0.85rem;
+}
+.map-cam-status {
+  font-size: 0.85rem;
+}
+.map-arc {
+  fill: none;
+  stroke: var(--muted);
+  stroke-opacity: 0.7;
+  pointer-events: none;
+}
+.map-arcs-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  min-width: 0;
+}
+.map-arcs-toggle input {
+  width: auto;
+  min-width: 0;
+}
+.map-arcs-legend {
+  margin: 0 0 0.5rem;
+  font-size: 0.85rem;
+}
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.65rem;
+  max-width: 100%;
+}
+.map-pin-list__item button {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.28rem 0.65rem;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  cursor: pointer;
+  text-align: left;
+  max-width: 100%;
+}
+.map-pin-list__item.is-selected button {
+  border-color: var(--accent2);
+  background: #fffdf8;
 }
 
 @media print {
@@ -119,6 +218,9 @@
     height: auto;
     min-height: 12cm;
   }
+  .map-viz-toolbar,
+  .map-viz-chips,
+  .map-viz-chips-label,
   .map-viz-hint,
   .nav {
     display: none;

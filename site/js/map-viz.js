@@ -2,6 +2,7 @@
 (function (global) {
   const R_SETTLE = [8, 11, 14, 18];
   const R_REGION = [6, 8, 11, 14];
+  const CORE_DEG = 6;
 
   function escapeHtml(s) {
     return String(s || "")
@@ -15,6 +16,60 @@
     const step = Math.max(0, Math.min(3, pin.radiusStep || 0));
     const table = pin.kind === "region" ? R_REGION : R_SETTLE;
     return table[step];
+  }
+
+  function median(nums) {
+    const s = nums.slice().sort(function (a, b) {
+      return a - b;
+    });
+    const n = s.length;
+    if (!n) return 0;
+    const mid = Math.floor(n / 2);
+    if (n % 2) return s[mid];
+    return (s[mid - 1] + s[mid]) / 2;
+  }
+
+  function splitCore(pins) {
+    if (!pins.length) return { core: [], outliers: [] };
+    const medLon = median(pins.map(function (p) {
+      return p.lon;
+    }));
+    const medLat = median(pins.map(function (p) {
+      return p.lat;
+    }));
+    const core = [];
+    const outliers = [];
+    pins.forEach(function (p) {
+      const d = Math.hypot(p.lon - medLon, p.lat - medLat);
+      if (d > CORE_DEG) outliers.push(p);
+      else core.push(p);
+    });
+    if (!core.length) return { core: pins.slice(), outliers: [] };
+    outliers.sort(function (a, b) {
+      return String(a.label).localeCompare(String(b.label), "ru");
+    });
+    return { core: core, outliers: outliers };
+  }
+
+  function boxOfNodes(nodes) {
+    if (!nodes.length) return { x: 0, y: 0, w: 400, h: 280 };
+    let minX = Infinity;
+    let minY = Infinity;
+    let maxX = -Infinity;
+    let maxY = -Infinity;
+    nodes.forEach(function (n) {
+      minX = Math.min(minX, n.x - n.r - 8);
+      minY = Math.min(minY, n.y - n.r - 8);
+      maxX = Math.max(maxX, n.x + n.r + 8);
+      maxY = Math.max(maxY, n.y + n.r + 28);
+    });
+    return { x: minX, y: minY, w: Math.max(80, maxX - minX), h: Math.max(80, maxY - minY) };
+  }
+
+  function boxAroundNode(n, sceneBox) {
+    const side = Math.max(sceneBox.w, sceneBox.h);
+    const field = Math.max(70, side * 0.1);
+    return { x: n.x - field, y: n.y - field, w: field * 2, h: field * 2 };
   }
 
   function projectPins(pins) {
@@ -39,20 +94,7 @@
       const y = pad + ((maxLat - p.lat) / spanLat) * (H - pad * 2);
       return { pin: p, x: x, y: y, r: radiusOf(p) };
     });
-    let minX = Infinity;
-    let minY = Infinity;
-    let maxX = -Infinity;
-    let maxY = -Infinity;
-    nodes.forEach(function (n) {
-      minX = Math.min(minX, n.x - n.r - 8);
-      minY = Math.min(minY, n.y - n.r - 8);
-      maxX = Math.max(maxX, n.x + n.r + 8);
-      maxY = Math.max(maxY, n.y + n.r + 28);
-    });
-    return {
-      nodes: nodes,
-      box: { x: minX, y: minY, w: Math.max(80, maxX - minX), h: Math.max(80, maxY - minY) },
-    };
+    return { nodes: nodes, box: boxOfNodes(nodes) };
   }
 
   function fitView(view, box, viewport) {
@@ -115,9 +157,9 @@
     };
   }
 
-  function bindPanZoom(viewport, world, box) {
+  function bindPanZoom(viewport, world, startBox) {
     const view = { x: 0, y: 0, k: 1 };
-    fitView(view, box, viewport);
+    fitView(view, startBox, viewport);
     applyView(world, view);
 
     let dragging = false;
@@ -191,9 +233,12 @@
       zoomOut: function () {
         zoomAt(viewport.clientWidth / 2, viewport.clientHeight / 2, 1 / 1.2);
       },
-      fit: function () {
+      fitBox: function (box) {
         fitView(view, box, viewport);
         applyView(world, view);
+      },
+      getView: function () {
+        return view;
       },
       didMove: function () {
         return moved;
@@ -201,11 +246,89 @@
     };
   }
 
-  function renderSvg(model) {
+  function staggerCoreLabels(nodes) {
+    const ordered = nodes.slice().sort(function (a, b) {
+      return a.x - b.x;
+    });
+    ordered.forEach(function (n) {
+      n.labelDy = n.r + 14;
+    });
+    for (let i = 1; i < ordered.length; i++) {
+      const cur = ordered[i];
+      let shifted = false;
+      for (let j = 0; j < i; j++) {
+        const prev = ordered[j];
+        const dx = Math.abs(cur.x - prev.x);
+        const dy = Math.abs(cur.labelDy - prev.labelDy);
+        if (dx < 40 && dy < 14) {
+          cur.labelDy += 14;
+          shifted = true;
+          break;
+        }
+      }
+      if (shifted) continue;
+    }
+  }
+
+  function pinInFrame(viewport, view, n) {
+    if (!viewport || !view || !n) return false;
+    const sx = n.x * view.k + view.x;
+    const sy = n.y * view.k + view.y;
+    const vw = Math.max(1, viewport.clientWidth);
+    const vh = Math.max(1, viewport.clientHeight);
+    const inBox = sx >= vw * 0.15 && sx <= vw * 0.85 && sy >= vh * 0.15 && sy <= vh * 0.85;
+    return inBox && n.r * view.k >= 10;
+  }
+
+  function renderSvg(model, arcs, showArcs) {
     const nodes = model.nodes.slice().sort(function (a, b) {
       if (a.pin.kind !== b.pin.kind) return a.pin.kind === "region" ? -1 : 1;
       return b.r - a.r;
     });
+    const byId = {};
+    model.nodes.forEach(function (n) {
+      byId[n.pin.anchorId] = n;
+    });
+    const STROKE = [1.75, 2.5, 3.5, 5];
+    function arcStroke(count) {
+      if (count >= 20) return STROKE[3];
+      if (count >= 8) return STROKE[2];
+      if (count >= 3) return STROKE[1];
+      return STROKE[0];
+    }
+    const arcPaths = (arcs || [])
+      .map(function (arc) {
+        const a = byId[arc.fromId];
+        const b = byId[arc.toId];
+        if (!a || !b) return "";
+        const mx = (a.x + b.x) / 2;
+        const my = (a.y + b.y) / 2;
+        const dx = b.x - a.x;
+        const dy = b.y - a.y;
+        const len = Math.sqrt(dx * dx + dy * dy) || 1;
+        const sign = arc.fromId < arc.toId ? 1 : -1;
+        const off = 16 * sign;
+        const cx = mx + (-dy / len) * off;
+        const cy = my + (dx / len) * off;
+        return (
+          '<path class="map-arc" d="M ' +
+          a.x +
+          " " +
+          a.y +
+          " Q " +
+          cx +
+          " " +
+          cy +
+          " " +
+          b.x +
+          " " +
+          b.y +
+          '" stroke-width="' +
+          arcStroke(arc.count || 1) +
+          '"></path>'
+        );
+      })
+      .join("");
     const pins = nodes
       .map(function (n) {
         const kind = n.pin.kind === "region" ? "region" : "settlement";
@@ -223,7 +346,7 @@
           n.r +
           '"></circle>' +
           '<text class="map-pin__label" y="' +
-          (n.r + 14) +
+          (n.labelDy != null ? n.labelDy : n.r + 14) +
           '" text-anchor="middle">' +
           escapeHtml(n.pin.label) +
           "</text>" +
@@ -235,9 +358,56 @@
       '<svg class="map-viz-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Схема расселения">' +
       '<rect class="map-viz-ground" x="-2000" y="-2000" width="6000" height="6000"></rect>' +
       '<g class="map-viz-world">' +
+      '<g class="map-arcs"' +
+      (showArcs ? "" : ' style="display:none"') +
+      ">" +
+      arcPaths +
+      "</g>" +
       pins +
       "</g></svg>"
     );
+  }
+
+  function isTempleName(name) {
+    const churches = global.BookChurches;
+    if (churches && typeof churches.isTempleName === "function") {
+      return churches.isTempleName(name);
+    }
+    const t = String(name || "").toLowerCase();
+    return /(^|[\s,.;:()«»"'-])(церковь|собор|храм|приход|church|cathedral|chapel)([\s,.;:()«»"'-]|$)/i.test(
+      t
+    );
+  }
+
+  function ruTempleWord(n) {
+    const n10 = n % 10;
+    const n100 = n % 100;
+    if (n10 === 1 && n100 !== 11) return "храм";
+    if (n10 >= 2 && n10 <= 4 && (n100 < 12 || n100 > 14)) return "храма";
+    return "храмов";
+  }
+
+  function weightLine(pin) {
+    const n = pin.weight || 0;
+    if (pin.weightSource === "births") {
+      if (!n) return "нет родившихся в срезе";
+      return n + " родившихся";
+    }
+    return n + " упоминаний";
+  }
+
+  function clusterLead(pin) {
+    const names = pin.placeNames || [];
+    if (names.length <= 1) return "";
+    let temples = 0;
+    names.forEach(function (pl) {
+      if (isTempleName(pl.name)) temples += 1;
+    });
+    const towns = names.length - temples;
+    if (towns === 1 && temples > 0) {
+      return "В точку входят город и " + temples + " " + ruTempleWord(temples);
+    }
+    return names.length + " мест книги";
   }
 
   function panelHtml(pin, opts) {
@@ -248,15 +418,22 @@
     const hasPlaces = !!opts.hasPlaces;
     const utils = global.BookBlockUtils || {};
     const personLink = utils.personLink;
-    const places = (pin.placeNames || [])
-      .map(function (pl) {
-        const label = escapeHtml(pl.name);
-        if (hasPlaces && pl.id) {
-          return "<li><a href=\"#/place/" + encodeURIComponent(pl.id) + "\">" + label + "</a></li>";
-        }
-        return "<li>" + label + "</li>";
-      })
-      .join("");
+    const names = pin.placeNames || [];
+    const lead = clusterLead(pin);
+    const placesList =
+      names.length > 1
+        ? "<h4>Места книги</h4><ul class=\"list\">" +
+          names
+            .map(function (pl) {
+              const label = escapeHtml(pl.name);
+              if (hasPlaces && pl.id) {
+                return "<li><a href=\"#/place/" + encodeURIComponent(pl.id) + "\">" + label + "</a></li>";
+              }
+              return "<li>" + label + "</li>";
+            })
+            .join("") +
+          "</ul>"
+        : "";
     const born = (pin.born || [])
       .map(function (p) {
         if (personLink && global.CORE_DATA && global.CORE_DATA.people && global.CORE_DATA.people[p.id]) {
@@ -265,26 +442,49 @@
         return "<li><a href=\"#/person/" + encodeURIComponent(p.id) + "\">" + escapeHtml(p.name) + "</a></li>";
       })
       .join("");
-    const title = hasPlaces && pin.primaryPlaceId
-      ? '<a href="#/place/' + encodeURIComponent(pin.primaryPlaceId) + '">' + escapeHtml(pin.label) + "</a>"
-      : escapeHtml(pin.label);
+    const cta =
+      hasPlaces && pin.primaryPlaceId
+        ? '<p class="map-anchor-cta"><a href="#/place/' +
+          encodeURIComponent(pin.primaryPlaceId) +
+          '">Открыть карточку места</a></p>'
+        : "";
     return (
       "<h3>" +
-      title +
+      escapeHtml(pin.label) +
       "</h3>" +
       '<p class="muted">' +
       (pin.kind === "region" ? "губерния / уезд" : "населённый пункт") +
-      " · вес " +
-      pin.weight +
+      " · " +
+      weightLine(pin) +
       "</p>" +
-      "<h4>Места книги</h4>" +
-      '<ul class="list">' +
-      (places || '<li class="empty">—</li>') +
-      "</ul>" +
+      (lead ? '<p class="muted">' + escapeHtml(lead) + "</p>" : "") +
+      cta +
+      placesList +
       "<h4>Родились здесь</h4>" +
       '<ul class="list">' +
       (born || '<li class="empty">—</li>') +
       "</ul>"
+    );
+  }
+
+  function chipsHtml(outliers, pinCount) {
+    if (!outliers.length || pinCount <= 2) return "";
+    const btns = outliers
+      .map(function (p) {
+        return (
+          '<button type="button" class="map-chip" data-chip="' +
+          escapeHtml(p.anchorId) +
+          '">' +
+          escapeHtml(p.label) +
+          "</button>"
+        );
+      })
+      .join("");
+    return (
+      '<p class="muted map-viz-chips-label">Ещё на схеме</p>' +
+      '<div class="map-viz-chips" role="group" aria-label="Ещё на схеме">' +
+      btns +
+      "</div>"
     );
   }
 
@@ -293,78 +493,214 @@
     if (!el) return;
     snapshot = snapshot || { pins: [], unmatched: [], stats: {} };
     const pins = snapshot.pins || [];
+    const arcs = snapshot.arcs || [];
+    const stats = snapshot.stats || {};
     const model = projectPins(pins);
-    const emptyMsg = pins.length
-      ? ""
-      : '<p class="empty map-viz-empty">Нет точек в справочнике</p>';
+    const split = splitCore(pins);
+    const coreIds = {};
+    split.core.forEach(function (p) {
+      coreIds[p.anchorId] = true;
+    });
+    const coreNodes = model.nodes.filter(function (n) {
+      return coreIds[n.pin.anchorId];
+    });
+    const coreBox = coreNodes.length ? boxOfNodes(coreNodes) : model.box;
+    staggerCoreLabels(coreNodes);
+    const emptyCopy =
+      stats.placesTotal > 0
+        ? "Эти названия не нашлись в справочнике схемы"
+        : "В этой книге нет мест.";
+    const coreBtn = split.outliers.length
+      ? '<button type="button" class="map-viz-frame-btn" data-act="fit-core">Родные края</button>'
+      : "";
+    const arcPeople = arcs.reduce(function (n, a) {
+      return n + (a.count || 0);
+    }, 0);
+    const arcsToggle = arcs.length
+      ? '<label class="map-arcs-toggle"><input type="checkbox" id="map-arcs-on"> Переезды' +
+        ' <span class="muted">' +
+        arcPeople +
+        " переездов</span></label>"
+      : "";
+    const arcsLegend =
+      arcs.length
+        ? '<p class="muted map-arcs-legend" hidden>Линия — родился в одном месте, умер в другом.</p>'
+        : "";
+    const listHtml = pins.length
+      ? '<ul class="map-pin-list">' +
+        pins
+          .map(function (p) {
+            return (
+              '<li class="map-pin-list__item" data-list-anchor="' +
+              escapeHtml(p.anchorId) +
+              '"><button type="button">' +
+              escapeHtml(p.label) +
+              ' <span class="muted">' +
+              escapeHtml(weightLine(p)) +
+              "</span></button></li>"
+            );
+          })
+          .join("") +
+        "</ul>"
+      : "";
 
     el.innerHTML =
       '<div class="map-viz">' +
       '<div class="map-viz-toolbar">' +
       '<div class="map-viz-zoom">' +
       '<button type="button" class="tree-viz-btn" data-act="out" title="Мельче">−</button>' +
-      '<button type="button" class="tree-viz-btn" data-act="fit" title="Вписать">⊡</button>' +
+      '<button type="button" class="tree-viz-btn" data-act="fit" title="Все места">⊡</button>' +
       '<button type="button" class="tree-viz-btn" data-act="in" title="Крупнее">+</button>' +
       "</div>" +
-      '<span class="muted map-viz-hint">Перетаскивание — сдвиг. Масштаб — кнопки − ⊡ + или щипок. Клик по пину — карточка места.</span>' +
+      coreBtn +
+      '<button type="button" class="map-viz-frame-btn" data-act="fit">Все места</button>' +
+      arcsToggle +
+      '<span class="muted map-cam-status" id="map-cam-status"></span>' +
+      '<span class="muted map-viz-hint">Клик — панель рядом. Масштаб — кнопки или щипок.</span>' +
       "</div>" +
+      arcsLegend +
+      chipsHtml(split.outliers, pins.length) +
       '<div class="map-viz-body">' +
-      (pins.length
-        ? '<div class="map-viz-viewport" tabindex="0">' + renderSvg(model) + "</div>"
-        : emptyMsg) +
+      '<div class="map-viz-viewport' +
+      (pins.length ? "" : " map-viz-viewport--empty") +
+      '" tabindex="0">' +
+      (pins.length ? renderSvg(model, arcs, false) : '<p class="empty map-viz-empty">' + emptyCopy + "</p>") +
+      "</div>" +
       '<aside class="map-anchor-panel" id="map-anchor-panel"></aside>' +
       "</div>" +
+      listHtml +
       "</div>";
 
     const panel = el.querySelector("#map-anchor-panel");
+    const statusEl = el.querySelector("#map-cam-status");
     let selected = pins[0] || null;
+    let camMode = pins.length ? "core" : "";
+
+    function statusText() {
+      if (!pins.length) return "";
+      if (camMode === "all") return "Сейчас: все места";
+      if (camMode === "focus" && selected) return "Сейчас: " + selected.label;
+      return "Сейчас: родные края";
+    }
+
     function show(pin) {
       selected = pin;
       el.querySelectorAll(".map-pin").forEach(function (g) {
         g.classList.toggle("is-selected", pin && g.getAttribute("data-anchor") === pin.anchorId);
       });
+      el.querySelectorAll(".map-chip").forEach(function (btn) {
+        btn.classList.toggle("is-selected", pin && btn.getAttribute("data-chip") === pin.anchorId);
+      });
+      el.querySelectorAll(".map-pin-list__item").forEach(function (row) {
+        row.classList.toggle("is-selected", pin && row.getAttribute("data-list-anchor") === pin.anchorId);
+      });
       if (panel) panel.innerHTML = panelHtml(pin, opts);
+      if (statusEl) statusEl.textContent = statusText();
     }
+    if (statusEl) statusEl.textContent = statusText();
     show(selected);
 
     if (!pins.length) return;
 
     const viewport = el.querySelector(".map-viz-viewport");
     const world = el.querySelector(".map-viz-world");
-    const cam = bindPanZoom(viewport, world, model.box);
+    const cam = bindPanZoom(viewport, world, coreBox);
+    const nodeById = {};
+    model.nodes.forEach(function (n) {
+      nodeById[n.pin.anchorId] = n;
+    });
+
+    function maybeFitPin(pin) {
+      const node = pin && nodeById[pin.anchorId];
+      if (!node) return;
+      if (pinInFrame(viewport, cam.getView(), node)) return;
+      cam.fitBox(boxAroundNode(node, model.box));
+      camMode = "focus";
+      if (statusEl) statusEl.textContent = statusText();
+    }
+
+    function selectPin(pin, doFit) {
+      show(pin);
+      if (doFit) maybeFitPin(pin);
+      if (typeof window !== "undefined" && window.matchMedia && window.matchMedia("(max-width: 800px)").matches && panel) {
+        panel.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      }
+    }
+
     el.querySelectorAll("[data-act]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         const act = btn.getAttribute("data-act");
         if (act === "in") cam.zoomIn();
         else if (act === "out") cam.zoomOut();
-        else cam.fit();
+        else if (act === "fit-core") {
+          cam.fitBox(coreBox);
+          camMode = "core";
+          if (statusEl) statusEl.textContent = statusText();
+        } else {
+          cam.fitBox(model.box);
+          camMode = "all";
+          if (statusEl) statusEl.textContent = statusText();
+        }
+      });
+    });
+
+    el.querySelectorAll(".map-chip").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const id = btn.getAttribute("data-chip");
+        const pin = pins.filter(function (p) {
+          return p.anchorId === id;
+        })[0];
+        const node = nodeById[id];
+        show(pin);
+        if (node) {
+          cam.fitBox(boxAroundNode(node, model.box));
+          camMode = "focus";
+          if (statusEl) statusEl.textContent = statusText();
+        }
       });
     });
 
     el.querySelectorAll(".map-pin").forEach(function (g) {
-      g.addEventListener("click", function (e) {
+      g.addEventListener("click", function () {
         if (cam.didMove()) return;
         const id = g.getAttribute("data-anchor");
         const pin = pins.filter(function (p) {
           return p.anchorId === id;
         })[0];
-        show(pin);
-        if (opts.hasPlaces && pin && pin.primaryPlaceId) {
-          e.preventDefault();
-          location.hash = "#/place/" + encodeURIComponent(pin.primaryPlaceId);
-        }
+        selectPin(pin, true);
       });
     });
+
+    el.querySelectorAll(".map-pin-list__item").forEach(function (row) {
+      row.addEventListener("click", function () {
+        const id = row.getAttribute("data-list-anchor");
+        const pin = pins.filter(function (p) {
+          return p.anchorId === id;
+        })[0];
+        selectPin(pin, true);
+      });
+    });
+
+    const arcsOn = el.querySelector("#map-arcs-on");
+    const arcsLayer = el.querySelector(".map-arcs");
+    const arcsLegendEl = el.querySelector(".map-arcs-legend");
+    if (arcsOn && arcsLayer) {
+      arcsOn.addEventListener("change", function () {
+        const on = !!arcsOn.checked;
+        arcsLayer.style.display = on ? "" : "none";
+        if (arcsLegendEl) arcsLegendEl.hidden = !on;
+      });
+    }
 
     if (typeof window !== "undefined" && window.matchMedia) {
       const mq = window.matchMedia("print");
       const onPrint = function (mql) {
-        if (mql.matches) cam.fit();
+        if (mql.matches) cam.fitBox(model.box);
       };
       if (mq.addEventListener) mq.addEventListener("change", onPrint);
       else if (mq.addListener) mq.addListener(onPrint);
     }
   }
 
-  global.BookMapViz = { render: render };
+  global.BookMapViz = { render: render, splitCore: splitCore };
 })(typeof window !== "undefined" ? window : this);

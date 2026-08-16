@@ -1,0 +1,14 @@
+{
+  "id": "sans-spravochnik",
+  "title_ru": "Справочный гротеск",
+  "when_to_choose": "Современный ясный набор без «театральной» антиквы. Списки имён, даты, таблицы читаются как справочник, не как роман.",
+  "offline": true,
+  "internet_required": false,
+  "css": {
+    "--font-display": "\"Segoe UI\", Calibri, Tahoma, sans-serif",
+    "--font-body": "\"Segoe UI\", Calibri, Tahoma, sans-serif"
+  },
+  "display_stack": "Segoe UI, Calibri, Tahoma, sans-serif",
+  "body_stack": "Segoe UI, Calibri, Tahoma, sans-serif",
+  "notes": "Только системные гротески. Интернет не нужен."
+}

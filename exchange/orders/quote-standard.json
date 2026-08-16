@@ -1,0 +1,98 @@
+{
+  "currency": "RUB",
+  "total_rub": 100000.0,
+  "effort_hours_total": 27.5,
+  "lines": [
+    {
+      "block_id": "base_bundle",
+      "title": "Базовый пакет (главная + люди + карточки + поиск)",
+      "amount_rub": 25000.0,
+      "effort_hours": 6.0,
+      "note": ""
+    },
+    {
+      "block_id": "home",
+      "title": "Главная / обложка рода",
+      "amount_rub": 0.0,
+      "effort_hours": 0.5,
+      "note": ""
+    },
+    {
+      "block_id": "people_index",
+      "title": "Список персон",
+      "amount_rub": 0.0,
+      "effort_hours": 0.5,
+      "note": ""
+    },
+    {
+      "block_id": "person_card",
+      "title": "Карточка персоны",
+      "amount_rub": 0.0,
+      "effort_hours": 1.0,
+      "note": ""
+    },
+    {
+      "block_id": "search",
+      "title": "Поиск",
+      "amount_rub": 0.0,
+      "effort_hours": 0.5,
+      "note": ""
+    },
+    {
+      "block_id": "families",
+      "title": "Каталог и карточки семей",
+      "amount_rub": 5000.0,
+      "effort_hours": 1.0,
+      "note": ""
+    },
+    {
+      "block_id": "tree",
+      "title": "Древо предков и потомков",
+      "amount_rub": 8000.0,
+      "effort_hours": 2.0,
+      "note": ""
+    },
+    {
+      "block_id": "places",
+      "title": "Места",
+      "amount_rub": 5000.0,
+      "effort_hours": 1.0,
+      "note": ""
+    },
+    {
+      "block_id": "media",
+      "title": "Медиа-архив",
+      "amount_rub": 6000.0,
+      "effort_hours": 2.0,
+      "note": ""
+    },
+    {
+      "block_id": "timeline",
+      "title": "Лента времени",
+      "amount_rub": 7000.0,
+      "effort_hours": 2.0,
+      "note": ""
+    },
+    {
+      "block_id": "events",
+      "title": "Каталог событий",
+      "amount_rub": 5000.0,
+      "effort_hours": 1.5,
+      "note": ""
+    },
+    {
+      "block_id": "stats",
+      "title": "Семейная статистика",
+      "amount_rub": 3000.0,
+      "effort_hours": 0.5,
+      "note": ""
+    },
+    {
+      "block_id": "editorial_person",
+      "title": "Редакционные тексты персон",
+      "amount_rub": 36000.0,
+      "effort_hours": 9.0,
+      "note": "x 12"
+    }
+  ]
+}

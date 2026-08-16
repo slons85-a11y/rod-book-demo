@@ -1,0 +1,14 @@
+{
+  "id": "serif-kniga",
+  "title_ru": "Книжная антиква",
+  "when_to_choose": "Вся книга набирается антиквой, как том с полки. Заголовки и текст одного рода — без «сайтового» гротеска.",
+  "offline": true,
+  "internet_required": false,
+  "css": {
+    "--font-display": "Cambria, Georgia, \"Times New Roman\", Times, serif",
+    "--font-body": "Cambria, Georgia, \"Times New Roman\", Times, serif"
+  },
+  "display_stack": "Cambria, Georgia, Times New Roman, Times, serif",
+  "body_stack": "Cambria, Georgia, Times New Roman, Times, serif",
+  "notes": "Системные шрифты Windows/macOS. Веб-файлы не подключаются."
+}

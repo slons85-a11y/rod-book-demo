@@ -1,0 +1,7696 @@
+{
+  "meta": {
+    "fixture": "kennedy",
+    "title": "Семья Кеннеди (демо)",
+    "root_person_id": "I104",
+    "person_count": 100,
+    "family_count": 51,
+    "event_count": 260,
+    "place_count": 69,
+    "source": "https://github.com/D-Jeffrey/gedcom-samples/tree/main/sample-kennedy",
+    "subset": true,
+    "max_people": 100
+  },
+  "people": {
+    "I128": {
+      "id": "I128",
+      "name": "Christopher Kennedy Lawford",
+      "given": "Christopher Kennedy",
+      "surname": "Lawford",
+      "sex": "M",
+      "birth_date": "29 MAR 1955",
+      "birth_place": "Santa Monica, , Los Angeles County, CA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F2"
+      ],
+      "fams": [
+        "F3"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "29 MAR 1955",
+          "place": "Santa Monica, , Los Angeles County, CA, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "actor"
+        }
+      ]
+    },
+    "I192": {
+      "id": "I192",
+      "name": "Amanda Mary Smith",
+      "given": "Amanda Mary",
+      "surname": "Smith",
+      "sex": "F",
+      "birth_date": "30 APR 1967",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F6"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "30 APR 1967",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "I95": {
+      "id": "I95",
+      "name": "Christopher George Kennedy",
+      "given": "Christopher George",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "4 JUL 1963",
+      "birth_place": "Boston, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F9"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "4 JUL 1963",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I191": {
+      "id": "I191",
+      "name": "Stephen Edward Smith Jr.",
+      "given": "Stephen Edward",
+      "surname": "Smith",
+      "sex": "M",
+      "birth_date": "28 JUN 1957",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F6"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "28 JUN 1957",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "I100": {
+      "id": "I100",
+      "name": "Francis Benedict Kennedy",
+      "given": "Francis Benedict",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "11 MAR 1891",
+      "birth_place": "East Boston, , Suffolk County, MA, USA",
+      "death_date": "14 JUN 1892",
+      "death_place": "East Boston, , Suffolk County, MA, USA",
+      "famc": [
+        "F33"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "11 MAR 1891",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "14 JUN 1892",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "christening",
+          "date": "22 MAR 1891",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "",
+          "place": "Malden, , Middlesex County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I163": {
+      "id": "I163",
+      "name": "Jean Edith Olsson",
+      "given": "Jean Edith",
+      "surname": "Olsson",
+      "sex": "F",
+      "birth_date": "24 JAN 1955",
+      "birth_place": "Seoul, , , , Korea",
+      "death_date": "",
+      "death_place": "",
+      "famc": [],
+      "fams": [
+        "F3"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "24 JAN 1955",
+          "place": "Seoul, , , , Korea",
+          "value": ""
+        }
+      ]
+    },
+    "I73": {
+      "id": "I73",
+      "name": "Michael Hannon",
+      "given": "Michael",
+      "surname": "Hannon",
+      "sex": "M",
+      "birth_date": "30 SEP 1832",
+      "birth_place": "",
+      "death_date": "1 FEB 1900",
+      "death_place": "Town of Acton, , Middlesex County, MA, USA",
+      "famc": [
+        "F46"
+      ],
+      "fams": [
+        "F47"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "30 SEP 1832",
+          "place": "",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "1 FEB 1900",
+          "place": "Town of Acton, , Middlesex County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I93": {
+      "id": "I93",
+      "name": "Robert Francis Kennedy Jr.",
+      "given": "Robert Francis",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "17 JAN 1954",
+      "birth_place": "Washington, , , DC, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F9"
+      ],
+      "fams": [
+        "F12"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "17 JAN 1954",
+          "place": "Washington, , , DC, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "Lawyer"
+        }
+      ]
+    },
+    "I195": {
+      "id": "I195",
+      "name": "William Kennedy Smith",
+      "given": "William Kennedy",
+      "surname": "Smith",
+      "sex": "M",
+      "birth_date": "4 SEP 1960",
+      "birth_place": "Boston, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F6"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "4 SEP 1960",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I190": {
+      "id": "I190",
+      "name": "Rushton Skakel",
+      "given": "Rushton",
+      "surname": "Skakel",
+      "sex": "M",
+      "birth_date": "BEF 1928",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F66"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "BEF 1928",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "I180": {
+      "id": "I180",
+      "name": "Mark Kennedy Shriver",
+      "given": "Mark Kennedy",
+      "surname": "Shriver",
+      "sex": "M",
+      "birth_date": "17 FEB 1964",
+      "birth_place": "Washington, , , DC, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F1"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "17 FEB 1964",
+          "place": "Washington, , , DC, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I90": {
+      "id": "I90",
+      "name": "John Fitzgerald Kennedy Jr.",
+      "given": "John Fitzgerald",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "25 NOV 1960",
+      "birth_place": "Washington, , , DC, USA",
+      "death_date": "16 JUL 1999",
+      "death_place": "Martha's Vineyard, , , MA, USA",
+      "famc": [
+        "F8"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "25 NOV 1960",
+          "place": "Washington, , , DC, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "16 JUL 1999",
+          "place": "Martha's Vineyard, , , MA, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "",
+          "place": "New York City, , , NY, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I51": {
+      "id": "I51",
+      "name": "Rosanna Cox",
+      "given": "Rosanna",
+      "surname": "Cox",
+      "sex": "F",
+      "birth_date": "ABT 1836",
+      "birth_place": "",
+      "death_date": "12 MAR 1879",
+      "death_place": "Boston, , Suffolk County, MA, USA",
+      "famc": [
+        "F44"
+      ],
+      "fams": [
+        "F45"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "ABT 1836",
+          "place": "",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "12 MAR 1879",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "",
+          "place": "Malden, , Middlesex County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I158": {
+      "id": "I158",
+      "name": "Bridget Murphy",
+      "given": "Bridget",
+      "surname": "Murphy",
+      "sex": "F",
+      "birth_date": "1821",
+      "birth_place": "Dunganstown, , County Wexford, , Ireland",
+      "death_date": "20 DEC 1888",
+      "death_place": "Boston, , Suffolk County, MA, USA",
+      "famc": [
+        "F16"
+      ],
+      "fams": [
+        "F17"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1821",
+          "place": "Dunganstown, , County Wexford, , Ireland",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "20 DEC 1888",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "",
+          "place": "Malden, , Middlesex County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I69": {
+      "id": "I69",
+      "name": "Victoria Denise Gifford",
+      "given": "Victoria Denise",
+      "surname": "Gifford",
+      "sex": "F",
+      "birth_date": "20 FEB 1957",
+      "birth_place": "Bakersfield, 93380, Kern County, CA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [],
+      "fams": [
+        "F14"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "20 FEB 1957",
+          "place": "Bakersfield, 93380, Kern County, CA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I86": {
+      "id": "I86",
+      "name": "Joseph Patrick Kennedy II",
+      "given": "Joseph Patrick",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "24 SEP 1952",
+      "birth_place": "Boston, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F9"
+      ],
+      "fams": [
+        "F11"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "24 SEP 1952",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "politics"
+        }
+      ]
+    },
+    "I136": {
+      "id": "I136",
+      "name": "Janet Norton Lee",
+      "given": "Janet Norton",
+      "surname": "Lee",
+      "sex": "F",
+      "birth_date": "3 DEC 1907",
+      "birth_place": "",
+      "death_date": "22 JUL 1989",
+      "death_place": "",
+      "famc": [
+        "F61"
+      ],
+      "fams": [
+        "F62",
+        "F65"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "3 DEC 1907",
+          "place": "",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "22 JUL 1989",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "I151": {
+      "id": "I151",
+      "name": "James Peter McKelvey",
+      "given": "James Peter",
+      "surname": "McKelvey",
+      "sex": "M",
+      "birth_date": "4 APR 1955",
+      "birth_place": "Pittsburgh, , Allegheny County, PA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [],
+      "fams": [
+        "F4"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "4 APR 1955",
+          "place": "Pittsburgh, , Allegheny County, PA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I112": {
+      "id": "I112",
+      "name": "Mary Courtney Kennedy",
+      "given": "Mary Courtney",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "9 SEP 1956",
+      "birth_place": "Boston, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F9"
+      ],
+      "fams": [
+        "F13"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "9 SEP 1956",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "",
+          "place": ", , , NY, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I164": {
+      "id": "I164",
+      "name": "Aristotle Socrates Onassis",
+      "given": "Aristotle Socrates",
+      "surname": "Onassis",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "15 MAR 1975",
+      "death_place": "",
+      "famc": [],
+      "fams": [
+        "F70"
+      ],
+      "events": [
+        {
+          "type": "death",
+          "date": "15 MAR 1975",
+          "place": "",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "tycoon"
+        }
+      ]
+    },
+    "I64": {
+      "id": "I64",
+      "name": "Mary Ann Fitzgerald",
+      "given": "Mary Ann",
+      "surname": "Fitzgerald",
+      "sex": "F",
+      "birth_date": "ABT 1832",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F71"
+      ],
+      "fams": [
+        "F47"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "ABT 1832",
+          "place": "",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "I113": {
+      "id": "I113",
+      "name": "Mary Kerry Kennedy",
+      "given": "Mary Kerry",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "8 SEP 1959",
+      "birth_place": "Washington, , , DC, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F9"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "8 SEP 1959",
+          "place": "Washington, , , DC, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I182": {
+      "id": "I182",
+      "name": "Arnold Shwarzenegger",
+      "given": "Arnold",
+      "surname": "Shwarzenegger",
+      "sex": "M",
+      "birth_date": "ABT 1955",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "famc": [],
+      "fams": [
+        "F5"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "ABT 1955",
+          "place": "",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "Actor"
+        }
+      ]
+    },
+    "I193": {
+      "id": "I193",
+      "name": "Kym Marie Smith",
+      "given": "Kym Marie",
+      "surname": "Smith",
+      "sex": "F",
+      "birth_date": "29 NOV 1972",
+      "birth_place": ", , , , Vietnam",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F6"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "29 NOV 1972",
+          "place": ", , , , Vietnam",
+          "value": ""
+        }
+      ]
+    },
+    "I30": {
+      "id": "I30",
+      "name": "Charles Joseph Burke",
+      "given": "Charles Joseph",
+      "surname": "Burke",
+      "sex": "M",
+      "birth_date": "23 AUG 1899",
+      "birth_place": "Medford, , Middlesex County, MA, USA",
+      "death_date": "5 APR 1967",
+      "death_place": "Boston, , Suffolk County, MA, USA",
+      "famc": [
+        "F37"
+      ],
+      "fams": [
+        "F38"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "23 AUG 1899",
+          "place": "Medford, , Middlesex County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "5 APR 1967",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "",
+          "place": "Winthrop, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I15": {
+      "id": "I15",
+      "name": "Emily Ruth Black",
+      "given": "Emily Ruth",
+      "surname": "Black",
+      "sex": "F",
+      "birth_date": "15 OCT 1957",
+      "birth_place": "Bedford, , Lawrence County, IN, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [],
+      "fams": [
+        "F12"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "15 OCT 1957",
+          "place": "Bedford, , Lawrence County, IN, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I183": {
+      "id": "I183",
+      "name": "George Skakel Jr.",
+      "given": "George",
+      "surname": "Skakel",
+      "sex": "M",
+      "birth_date": "BEF 1928",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F66"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "BEF 1928",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "I98": {
+      "id": "I98",
+      "name": "Edward Moore Kennedy",
+      "given": "Edward Moore",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "22 FEB 1932",
+      "birth_place": "Boston, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F0"
+      ],
+      "fams": [
+        "F7"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "22 FEB 1932",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "1988",
+          "place": "Washington, , , DC, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "US Senator"
+        }
+      ]
+    },
+    "I115": {
+      "id": "I115",
+      "name": "Mary Loretta Kennedy",
+      "given": "Mary Loretta",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "6 AUG 1892",
+      "birth_place": "East Boston, , Suffolk County, MA, USA",
+      "death_date": "18 NOV 1972",
+      "death_place": "Winfield, , Du Page County, IL, USA",
+      "famc": [
+        "F33"
+      ],
+      "fams": [
+        "F35"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "6 AUG 1892",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "18 NOV 1972",
+          "place": "Winfield, , Du Page County, IL, USA",
+          "value": ""
+        },
+        {
+          "type": "christening",
+          "date": "18 AUG 1892",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I125": {
+      "id": "I125",
+      "name": "Robert Francis Kennedy",
+      "given": "Robert Francis",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "20 NOV 1925",
+      "birth_place": "Brookline, , Norfolk County, MA, USA",
+      "death_date": "6 JUN 1968",
+      "death_place": "Los Angeles, , Los Angeles County, CA, USA",
+      "famc": [
+        "F0"
+      ],
+      "fams": [
+        "F9"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "20 NOV 1925",
+          "place": "Brookline, , Norfolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "6 JUN 1968",
+          "place": "Los Angeles, , Los Angeles County, CA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "AFT 6 JUN 1968",
+          "place": "Arlington, 22209, Arlington County, VA, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "US Senator"
+        }
+      ]
+    },
+    "I186": {
+      "id": "I186",
+      "name": "George Skakel",
+      "given": "George",
+      "surname": "Skakel",
+      "sex": "M",
+      "birth_date": "1892",
+      "birth_place": "Chicago, , Cook County, IL, USA",
+      "death_date": "1955",
+      "death_place": ", , , OK, USA",
+      "famc": [],
+      "fams": [
+        "F66"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1892",
+          "place": "Chicago, , Cook County, IL, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "1955",
+          "place": ", , , OK, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "manufacturing"
+        }
+      ]
+    },
+    "I189": {
+      "id": "I189",
+      "name": "Patricia Skakel",
+      "given": "Patricia",
+      "surname": "Skakel",
+      "sex": "F",
+      "birth_date": "BEF 1928",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F66"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "BEF 1928",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "I126": {
+      "id": "I126",
+      "name": "Rory Elizabeth Katherine Kennedy",
+      "given": "Rory Elizabeth Katherine",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "12 DEC 1968",
+      "birth_place": "Washington, , , DC, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F9"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "12 DEC 1968",
+          "place": "Washington, , , DC, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I29": {
+      "id": "I29",
+      "name": "Charles Joseph Burke Jr.",
+      "given": "Charles Joseph",
+      "surname": "Burke",
+      "sex": "M",
+      "birth_date": "5 MAY 1928",
+      "birth_place": "Winthrop, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F38"
+      ],
+      "fams": [
+        "F40"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "5 MAY 1928",
+          "place": "Winthrop, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "",
+          "place": "Wellesley Hills, , Norfolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I104": {
+      "id": "I104",
+      "name": "John Fitzgerald KENNEDY",
+      "given": "John Fitzgerald",
+      "surname": "KENNEDY",
+      "sex": "M",
+      "birth_date": "29 MAY 1917",
+      "birth_place": "Brookline, , Norfolk County, MA, USA",
+      "death_date": "22 NOV 1963",
+      "death_place": "Dallas, , Dallas County, TX, USA",
+      "famc": [
+        "F0"
+      ],
+      "fams": [
+        "F8"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "29 MAY 1917",
+          "place": "Brookline, , Norfolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "22 NOV 1963",
+          "place": "Dallas, , Dallas County, TX, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "25 NOV 1963",
+          "place": "Arlington, 22209, Arlington County, VA, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "FROM 20 JAN 1961 TO 22 NOV 1963",
+          "place": "",
+          "value": "US President #35"
+        }
+      ]
+    },
+    "I184": {
+      "id": "I184",
+      "name": "Ann Skakel",
+      "given": "Ann",
+      "surname": "Skakel",
+      "sex": "F",
+      "birth_date": "AFT 1928",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F66"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "AFT 1928",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "I101": {
+      "id": "I101",
+      "name": "Jean Ann Kennedy",
+      "given": "Jean Ann",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "20 FEB 1928",
+      "birth_place": "Boston, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F0"
+      ],
+      "fams": [
+        "F6"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "20 FEB 1928",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I179": {
+      "id": "I179",
+      "name": "Maria Owings Shriver",
+      "given": "Maria Owings",
+      "surname": "Shriver",
+      "sex": "F",
+      "birth_date": "6 NOV 1955",
+      "birth_place": "Chicago, , Cook County, IL, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F1"
+      ],
+      "fams": [
+        "F5"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "6 NOV 1955",
+          "place": "Chicago, , Cook County, IL, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "",
+          "place": "Santa Monica, , Los Angeles County, CA, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "Broadcasting"
+        }
+      ]
+    },
+    "I200": {
+      "id": "I200",
+      "name": "Meaghan Anne Kennedy Townsend",
+      "given": "Meaghan Anne Kennedy",
+      "surname": "Townsend",
+      "sex": "F",
+      "birth_date": "7 NOV 1977",
+      "birth_place": "Santa Fe, , Santa Fe County, NM, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F10"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "7 NOV 1977",
+          "place": "Santa Fe, , Santa Fe County, NM, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I22": {
+      "id": "I22",
+      "name": "Jacqueline Lee Bouvier",
+      "given": "Jacqueline Lee",
+      "surname": "Bouvier",
+      "sex": "F",
+      "birth_date": "28 JUL 1929",
+      "birth_place": "Southampton, , Long Island, NY, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F62"
+      ],
+      "fams": [
+        "F8",
+        "F70"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "28 JUL 1929",
+          "place": "Southampton, , Long Island, NY, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "Editor"
+        }
+      ]
+    },
+    "I168": {
+      "id": "I168",
+      "name": "Sheila Brewster Rauch",
+      "given": "Sheila Brewster",
+      "surname": "Rauch",
+      "sex": "F",
+      "birth_date": "22 MAR 1949",
+      "birth_place": "Bryn Mawr, , Montgomery County, PA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [],
+      "fams": [
+        "F11"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "22 MAR 1949",
+          "place": "Bryn Mawr, , Montgomery County, PA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I48": {
+      "id": "I48",
+      "name": "Mary Louise Connelly",
+      "given": "Mary Louise",
+      "surname": "Connelly",
+      "sex": "F",
+      "birth_date": "21 OCT 1928",
+      "birth_place": "Winthrop, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F35"
+      ],
+      "fams": [
+        "F36"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "21 OCT 1928",
+          "place": "Winthrop, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I178": {
+      "id": "I178",
+      "name": "Anthony Paul Shriver",
+      "given": "Anthony Paul",
+      "surname": "Shriver",
+      "sex": "M",
+      "birth_date": "20 JUL 1965",
+      "birth_place": "Boston, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F1"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "20 JUL 1965",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I31": {
+      "id": "I31",
+      "name": "Margaret Louise Burke",
+      "given": "Margaret Louise",
+      "surname": "Burke",
+      "sex": "F",
+      "birth_date": "2 APR 1926",
+      "birth_place": "Winthrop, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F38"
+      ],
+      "fams": [
+        "F39"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "2 APR 1926",
+          "place": "Winthrop, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "",
+          "place": "Ann Arbor, 48109, Washtenaw County, MI, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I118": {
+      "id": "I118",
+      "name": "Michael LeMoyne Kennedy",
+      "given": "Michael LeMoyne",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "27 FEB 1958",
+      "birth_place": "Washington, , , DC, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F9"
+      ],
+      "fams": [
+        "F14"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "27 FEB 1958",
+          "place": "Washington, , , DC, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "VP-CEC"
+        }
+      ]
+    },
+    "I119": {
+      "id": "I119",
+      "name": "Patricia Kennedy",
+      "given": "Patricia",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "6 MAY 1924",
+      "birth_place": "Brookline, , Norfolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F0"
+      ],
+      "fams": [
+        "F2"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "6 MAY 1924",
+          "place": "Brookline, , Norfolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "",
+          "place": "New York City, , , NY, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I63": {
+      "id": "I63",
+      "name": "John Francis \"Honey Fitz\" Fitzgerald",
+      "given": "John Francis \"Honey Fitz\"",
+      "surname": "Fitzgerald",
+      "sex": "M",
+      "birth_date": "11 FEB 1863",
+      "birth_place": "Boston, , Suffolk County, MA, USA",
+      "death_date": "3 OCT 1950",
+      "death_place": "Boston, , Suffolk County, MA, USA",
+      "famc": [
+        "F45"
+      ],
+      "fams": [
+        "F48"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "11 FEB 1863",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "3 OCT 1950",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "baptism",
+          "date": "12 FEB 1863",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "5 OCT 1950",
+          "place": "West Roxbury, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "Boston Mayor"
+        }
+      ]
+    },
+    "I177": {
+      "id": "I177",
+      "name": "Robert Sargent Shriver Jr.",
+      "given": "Robert Sargent",
+      "surname": "Shriver",
+      "sex": "M",
+      "birth_date": "9 NOV 1915",
+      "birth_place": "Westminster, , Carroll County, MD, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [],
+      "fams": [
+        "F1"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "9 NOV 1915",
+          "place": "Westminster, , Carroll County, MD, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "",
+          "place": "Washington, , , DC, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "Politics"
+        }
+      ]
+    },
+    "I76": {
+      "id": "I76",
+      "name": "Mary Augusta Hickey",
+      "given": "Mary Augusta",
+      "surname": "Hickey",
+      "sex": "F",
+      "birth_date": "6 DEC 1857",
+      "birth_place": "Winthrop, , Suffolk County, MA, USA",
+      "death_date": "20 MAY 1923",
+      "death_place": "Boston, , Suffolk County, MA, USA",
+      "famc": [
+        "F32"
+      ],
+      "fams": [
+        "F33"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "6 DEC 1857",
+          "place": "Winthrop, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "20 MAY 1923",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "",
+          "place": "Malden, , Middlesex County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I106": {
+      "id": "I106",
+      "name": "Kara Ann Kennedy",
+      "given": "Kara Ann",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "27 FEB 1960",
+      "birth_place": "Bronxville, , Westchester County, NY, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F7"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "27 FEB 1960",
+          "place": "Bronxville, , Westchester County, NY, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I107": {
+      "id": "I107",
+      "name": "Kathleen \"Kick\" Kennedy",
+      "given": "Kathleen \"Kick\"",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "20 FEB 1920",
+      "birth_place": "Brookline, , Norfolk County, MA, USA",
+      "death_date": "13 MAY 1948",
+      "death_place": "Saint-Bauzile, , , Ardeche, France",
+      "famc": [
+        "F0"
+      ],
+      "fams": [
+        "F69"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "20 FEB 1920",
+          "place": "Brookline, , Norfolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "13 MAY 1948",
+          "place": "Saint-Bauzile, , , Ardeche, France",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "AFT 13 MAY 1948",
+          "place": "Chatsworth, , Derbyshire, Angleterre, England",
+          "value": ""
+        }
+      ]
+    },
+    "I121": {
+      "id": "I121",
+      "name": "Patrick Kennedy",
+      "given": "Patrick",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "ABT 1823",
+      "birth_place": "Dunganstown, , County Wexford, , Ireland",
+      "death_date": "22 NOV 1858",
+      "death_place": "Boston, , Suffolk County, MA, USA",
+      "famc": [
+        "F15"
+      ],
+      "fams": [
+        "F17"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "ABT 1823",
+          "place": "Dunganstown, , County Wexford, , Ireland",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "22 NOV 1858",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "23 NOV 1858",
+          "place": "Cambridge, , Middlesex County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "cooper"
+        }
+      ]
+    },
+    "I72": {
+      "id": "I72",
+      "name": "Mary Josephine Hannon",
+      "given": "Mary Josephine",
+      "surname": "Hannon",
+      "sex": "F",
+      "birth_date": "31 OCT 1865",
+      "birth_place": "Town of Acton, , Middlesex County, MA, USA",
+      "death_date": "8 AUG 1964",
+      "death_place": "Dorchester, , Suffolk County, MA, USA",
+      "famc": [
+        "F47"
+      ],
+      "fams": [
+        "F48"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "31 OCT 1865",
+          "place": "Town of Acton, , Middlesex County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "8 AUG 1964",
+          "place": "Dorchester, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I88": {
+      "id": "I88",
+      "name": "Robert Francis Kennedy III",
+      "given": "Robert Francis",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "2 SEP 1984",
+      "birth_place": "Mt. Kisco, , Westchester County, NY, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F12"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "2 SEP 1984",
+          "place": "Mt. Kisco, , Westchester County, NY, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I176": {
+      "id": "I176",
+      "name": "Robert Sargent Shriver III",
+      "given": "Robert Sargent",
+      "surname": "Shriver",
+      "sex": "M",
+      "birth_date": "28 APR 1954",
+      "birth_place": "Chicago, , Cook County, IL, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F1"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "28 APR 1954",
+          "place": "Chicago, , Cook County, IL, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I123": {
+      "id": "I123",
+      "name": "Patrick Joseph Kennedy",
+      "given": "Patrick Joseph",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "14 JAN 1858",
+      "birth_place": "East Boston, , Suffolk County, MA, USA",
+      "death_date": "18 MAY 1929",
+      "death_place": "Boston, , Suffolk County, MA, USA",
+      "famc": [
+        "F17"
+      ],
+      "fams": [
+        "F33"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "14 JAN 1858",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "18 MAY 1929",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "christening",
+          "date": "16 JAN 1858",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "",
+          "place": "Malden, , Middlesex County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "politician"
+        }
+      ]
+    },
+    "I130": {
+      "id": "I130",
+      "name": "Robin Elizabeth Lawford",
+      "given": "Robin Elizabeth",
+      "surname": "Lawford",
+      "sex": "F",
+      "birth_date": "2 JUL 1961",
+      "birth_place": "Santa Monica, , Los Angeles County, CA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F2"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "2 JUL 1961",
+          "place": "Santa Monica, , Los Angeles County, CA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I131": {
+      "id": "I131",
+      "name": "Sydney Maleia Lawford",
+      "given": "Sydney Maleia",
+      "surname": "Lawford",
+      "sex": "F",
+      "birth_date": "25 AUG 1956",
+      "birth_place": "Santa Monica, , Los Angeles County, CA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F2"
+      ],
+      "fams": [
+        "F4"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "25 AUG 1956",
+          "place": "Santa Monica, , Los Angeles County, CA, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "",
+          "place": "Baltimore, , Baltimore County, MD, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I87": {
+      "id": "I87",
+      "name": "Joseph Patrick Kennedy III",
+      "given": "Joseph Patrick",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "4 FEB 1980",
+      "birth_place": "Boston, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F11"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "4 FEB 1980",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I117": {
+      "id": "I117",
+      "name": "Matthew Rauch Kennedy",
+      "given": "Matthew Rauch",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "4 OCT 1980",
+      "birth_place": "Boston, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F11"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "4 OCT 1980",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I27": {
+      "id": "I27",
+      "name": "Ann Brannack",
+      "given": "Ann",
+      "surname": "Brannack",
+      "sex": "F",
+      "birth_date": "ABT 1892",
+      "birth_place": "",
+      "death_date": "1955",
+      "death_place": ", , , OK, USA",
+      "famc": [],
+      "fams": [
+        "F66"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "ABT 1892",
+          "place": "",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "1955",
+          "place": ", , , OK, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I116": {
+      "id": "I116",
+      "name": "Matthew Maxwell Taylor Kennedy",
+      "given": "Matthew Maxwell Taylor",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "9 JAN 1965",
+      "birth_place": "New York City, , , NY, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F9"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "9 JAN 1965",
+          "place": "New York City, , , NY, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I199": {
+      "id": "I199",
+      "name": "Maeve Fahey Kennedy Townsend",
+      "given": "Maeve Fahey Kennedy",
+      "surname": "Townsend",
+      "sex": "F",
+      "birth_date": "1 NOV 1979",
+      "birth_place": "New Haven, , New Haven County, CT, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F10"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1 NOV 1979",
+          "place": "New Haven, , New Haven County, CT, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I105": {
+      "id": "I105",
+      "name": "Joseph Patrick Kennedy",
+      "given": "Joseph Patrick",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "6 SEP 1888",
+      "birth_place": "East Boston, , Suffolk County, MA, USA",
+      "death_date": "18 NOV 1969",
+      "death_place": "Hyannis Port, , Barnstable County, MA, USA",
+      "famc": [
+        "F33"
+      ],
+      "fams": [
+        "F0"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "6 SEP 1888",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "18 NOV 1969",
+          "place": "Hyannis Port, , Barnstable County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "christening",
+          "date": "9 SEP 1888",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "AFT 18 NOV 1969",
+          "place": "Brookline, , Norfolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "Ambassador"
+        }
+      ]
+    },
+    "I111": {
+      "id": "I111",
+      "name": "Margaret M. Kennedy",
+      "given": "Margaret M.",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "JUL 1855",
+      "birth_place": "East Boston, , Suffolk County, MA, USA",
+      "death_date": "2 APR 1929",
+      "death_place": "Revere, , Suffolk County, MA, USA",
+      "famc": [
+        "F17"
+      ],
+      "fams": [
+        "F25"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "JUL 1855",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "2 APR 1929",
+          "place": "Revere, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "christening",
+          "date": "22 JUL 1855",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "",
+          "place": "Malden, , Middlesex County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I58": {
+      "id": "I58",
+      "name": "Margaret M. Field",
+      "given": "Margaret M.",
+      "surname": "Field",
+      "sex": "F",
+      "birth_date": "ABT 1836",
+      "birth_place": "",
+      "death_date": "5 JUN 1911",
+      "death_place": "Boston, , Suffolk County, MA, USA",
+      "famc": [
+        "F30"
+      ],
+      "fams": [
+        "F32"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "ABT 1836",
+          "place": "",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "5 JUN 1911",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I67": {
+      "id": "I67",
+      "name": "Thomas Fitzgerald",
+      "given": "Thomas",
+      "surname": "Fitzgerald",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "19 MAY 1885",
+      "death_place": "Boston, , Suffolk County, MA, USA",
+      "famc": [
+        "F43"
+      ],
+      "fams": [
+        "F45"
+      ],
+      "events": [
+        {
+          "type": "death",
+          "date": "19 MAY 1885",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I129": {
+      "id": "I129",
+      "name": "Peter Lawford",
+      "given": "Peter",
+      "surname": "Lawford",
+      "sex": "M",
+      "birth_date": "7 SEP 1923",
+      "birth_place": "London, , , , England",
+      "death_date": "24 DEC 1984",
+      "death_place": "Los Angeles, , Los Angeles County, CA, USA",
+      "famc": [],
+      "fams": [
+        "F2"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "7 SEP 1923",
+          "place": "London, , , , England",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "24 DEC 1984",
+          "place": "Los Angeles, , Los Angeles County, CA, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "actor"
+        }
+      ]
+    },
+    "I47": {
+      "id": "I47",
+      "name": "George William Connelly",
+      "given": "George William",
+      "surname": "Connelly",
+      "sex": "M",
+      "birth_date": "10 JUN 1898",
+      "birth_place": "East Boston, , Suffolk County, MA, USA",
+      "death_date": "29 AUG 1971",
+      "death_place": "St. Augustine, , Saint Johns County, FL, USA",
+      "famc": [
+        "F34"
+      ],
+      "fams": [
+        "F35"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "10 JUN 1898",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "29 AUG 1971",
+          "place": "St. Augustine, , Saint Johns County, FL, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I18": {
+      "id": "I18",
+      "name": "Caroline Lee Bouvier",
+      "given": "Caroline Lee",
+      "surname": "Bouvier",
+      "sex": "F",
+      "birth_date": "1933",
+      "birth_place": "Southampton, , Long Island, NY, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F62"
+      ],
+      "fams": [
+        "F63",
+        "F64"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1933",
+          "place": "Southampton, , Long Island, NY, USA",
+          "value": ""
+        },
+        {
+          "type": "christening",
+          "date": "29 JUL 1933",
+          "place": "New York City, , , NY, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I94": {
+      "id": "I94",
+      "name": "Caroline Bouvier Kennedy",
+      "given": "Caroline Bouvier",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "27 NOV 1957",
+      "birth_place": "New York City, , , NY, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F8"
+      ],
+      "fams": [
+        "F68"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "27 NOV 1957",
+          "place": "New York City, , , NY, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I110": {
+      "id": "I110",
+      "name": "Margaret Louise Kennedy",
+      "given": "Margaret Louise",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "22 OCT 1898",
+      "birth_place": "East Boston, , Suffolk County, MA, USA",
+      "death_date": "14 NOV 1974",
+      "death_place": "Brookline, , Norfolk County, MA, USA",
+      "famc": [
+        "F33"
+      ],
+      "fams": [
+        "F38"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "22 OCT 1898",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "14 NOV 1974",
+          "place": "Brookline, , Norfolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "christening",
+          "date": "30 OCT 1898",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "",
+          "place": "Malden, , Middlesex County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I89": {
+      "id": "I89",
+      "name": "Edward Moore Kennedy Jr.",
+      "given": "Edward Moore",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "26 SEP 1961",
+      "birth_place": "Boston, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F7"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "26 SEP 1961",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I108": {
+      "id": "I108",
+      "name": "Kathleen Hartington Kennedy",
+      "given": "Kathleen Hartington",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "4 JUL 1951",
+      "birth_place": "Greenwich, , Fairfield County, CT, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F9"
+      ],
+      "fams": [
+        "F10"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "4 JUL 1951",
+          "place": "Greenwich, , Fairfield County, CT, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I91": {
+      "id": "I91",
+      "name": "Joseph Patrick Kennedy Jr.",
+      "given": "Joseph Patrick",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "25 JUL 1915",
+      "birth_place": "Hull, , Plymouth County, MA, USA",
+      "death_date": "12 AUG 1944",
+      "death_place": "the air, , Suffolk, Angleterre, England",
+      "famc": [
+        "F0"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "25 JUL 1915",
+          "place": "Hull, , Plymouth County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "12 AUG 1944",
+          "place": "the air, , Suffolk, Angleterre, England",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "Lieutenant"
+        }
+      ]
+    },
+    "I127": {
+      "id": "I127",
+      "name": "Rosemary (Rose Marie) Kennedy",
+      "given": "Rosemary (Rose Marie)",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "20 FEB 1920",
+      "birth_place": "Brookline, , Norfolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F0"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "20 FEB 1920",
+          "place": "Brookline, , Norfolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "",
+          "place": "Jefferson, , Jefferson County, WI, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I103": {
+      "id": "I103",
+      "name": "John Kennedy",
+      "given": "John",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "4 JAN 1854",
+      "birth_place": "East Boston, , Suffolk County, MA, USA",
+      "death_date": "24 SEP 1855",
+      "death_place": "Boston, , Suffolk County, MA, USA",
+      "famc": [
+        "F17"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "4 JAN 1854",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "24 SEP 1855",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "christening",
+          "date": "5 JAN 1854",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "",
+          "place": "Cambridge, , Middlesex County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I188": {
+      "id": "I188",
+      "name": "James Skakel",
+      "given": "James",
+      "surname": "Skakel",
+      "sex": "M",
+      "birth_date": "BEF 1928",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F66"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "BEF 1928",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "I122": {
+      "id": "I122",
+      "name": "Patrick Bouvier Kennedy",
+      "given": "Patrick Bouvier",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "7 AUG 1963",
+      "birth_place": "Falmouth, , Barnstable County, MA, USA",
+      "death_date": "9 AUG 1963",
+      "death_place": "Boston, , Suffolk County, MA, USA",
+      "famc": [
+        "F8"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "7 AUG 1963",
+          "place": "Falmouth, , Barnstable County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "9 AUG 1963",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "",
+          "place": "Brookline, , Norfolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I132": {
+      "id": "I132",
+      "name": "Victoria Francis Lawford",
+      "given": "Victoria Francis",
+      "surname": "Lawford",
+      "sex": "F",
+      "birth_date": "4 NOV 1958",
+      "birth_place": "Santa Monica, , Los Angeles County, CA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F2"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "4 NOV 1958",
+          "place": "Santa Monica, , Los Angeles County, CA, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "public-service"
+        }
+      ]
+    },
+    "I124": {
+      "id": "I124",
+      "name": "Patrick Joseph Kennedy",
+      "given": "Patrick Joseph",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "14 JUL 1967",
+      "birth_place": "Boston, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F7"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "14 JUL 1967",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "student"
+        }
+      ]
+    },
+    "I102": {
+      "id": "I102",
+      "name": "Joanna L. Kennedy",
+      "given": "Joanna L.",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "27 NOV 1852",
+      "birth_place": "East Boston, , Suffolk County, MA, USA",
+      "death_date": "23 FEB 1926",
+      "death_place": "Revere, , Suffolk County, MA, USA",
+      "famc": [
+        "F17"
+      ],
+      "fams": [
+        "F21"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "27 NOV 1852",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "23 FEB 1926",
+          "place": "Revere, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "christening",
+          "date": "4 DEC 1852",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "AFT 23 FEB 1926",
+          "place": "Malden, , Middlesex County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I75": {
+      "id": "I75",
+      "name": "James Hickey",
+      "given": "James",
+      "surname": "Hickey",
+      "sex": "M",
+      "birth_date": "1836",
+      "birth_place": "Cork, , Cork County, Munster Province, Ireland",
+      "death_date": "22 NOV 1900",
+      "death_place": "Boston, , Suffolk County, MA, USA",
+      "famc": [
+        "F31"
+      ],
+      "fams": [
+        "F32"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1836",
+          "place": "Cork, , Cork County, Munster Province, Ireland",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "22 NOV 1900",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I114": {
+      "id": "I114",
+      "name": "Mary L. Kennedy",
+      "given": "Mary L.",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "9 AUG 1851",
+      "birth_place": "East Boston, , Suffolk County, MA, USA",
+      "death_date": "7 MAR 1926",
+      "death_place": "Boston, , Suffolk County, MA, USA",
+      "famc": [
+        "F17"
+      ],
+      "fams": [
+        "F19"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "9 AUG 1851",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "7 MAR 1926",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "christening",
+          "date": "10 AUG 1851",
+          "place": "East Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "AFT 7 MAR 1926",
+          "place": "Malden, , Middlesex County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "skirtmaker"
+        }
+      ]
+    },
+    "I201": {
+      "id": "I201",
+      "name": "Rose Katherine Kennedy Townsend",
+      "given": "Rose Katherine Kennedy",
+      "surname": "Townsend",
+      "sex": "F",
+      "birth_date": "17 DEC 1983",
+      "birth_place": "Weston, , Middlesex County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F10"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "17 DEC 1983",
+          "place": "Weston, , Middlesex County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I28": {
+      "id": "I28",
+      "name": "Thomas Francis Burke II",
+      "given": "Thomas Francis",
+      "surname": "Burke",
+      "sex": "M",
+      "birth_date": "25 MAY 1933",
+      "birth_place": "Winthrop, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F38"
+      ],
+      "fams": [
+        "F41"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "25 MAY 1933",
+          "place": "Winthrop, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "",
+          "place": "Newton, , Middlesex County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I172": {
+      "id": "I172",
+      "name": "Edwin Schlossberg",
+      "given": "Edwin",
+      "surname": "Schlossberg",
+      "sex": "M",
+      "birth_date": "ABT 1945",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "famc": [],
+      "fams": [
+        "F68"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "ABT 1945",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "I187": {
+      "id": "I187",
+      "name": "Georgeanne Skakel",
+      "given": "Georgeanne",
+      "surname": "Skakel",
+      "sex": "F",
+      "birth_date": "BEF 1928",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F66"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "BEF 1928",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "I16": {
+      "id": "I16",
+      "name": "John Vernou Bouvier III",
+      "given": "John Vernou",
+      "surname": "Bouvier",
+      "sex": "M",
+      "birth_date": "19 MAY 1891",
+      "birth_place": "Easthampton, , Hampshire County, MA, USA",
+      "death_date": "2 AUG 1957",
+      "death_place": "New York City, , , NY, USA",
+      "famc": [
+        "F58"
+      ],
+      "fams": [
+        "F62"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "19 MAY 1891",
+          "place": "Easthampton, , Hampshire County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "2 AUG 1957",
+          "place": "New York City, , , NY, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "",
+          "place": "Easthampton, , Hampshire County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I198": {
+      "id": "I198",
+      "name": "David Lee Townsend",
+      "given": "David Lee",
+      "surname": "Townsend",
+      "sex": "M",
+      "birth_date": "17 NOV 1947",
+      "birth_place": "Baltimore, , Baltimore County, MD, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [],
+      "fams": [
+        "F10"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "17 NOV 1947",
+          "place": "Baltimore, , Baltimore County, MD, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I99": {
+      "id": "I99",
+      "name": "Eunice Mary Kennedy",
+      "given": "Eunice Mary",
+      "surname": "Kennedy",
+      "sex": "F",
+      "birth_date": "10 JUL 1921",
+      "birth_place": "Brookline, , Norfolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F0"
+      ],
+      "fams": [
+        "F1"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "10 JUL 1921",
+          "place": "Brookline, , Norfolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "",
+          "place": "Washington, , , DC, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I96": {
+      "id": "I96",
+      "name": "David Anthony Kennedy",
+      "given": "David Anthony",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "15 JUN 1955",
+      "birth_place": "Washington, , , DC, USA",
+      "death_date": "25 APR 1984",
+      "death_place": "Palm Beach, , Palm Beach County, FL, USA",
+      "famc": [
+        "F9"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "15 JUN 1955",
+          "place": "Washington, , , DC, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "25 APR 1984",
+          "place": "Palm Beach, , Palm Beach County, FL, USA",
+          "value": ""
+        },
+        {
+          "type": "burial",
+          "date": "AFT 25 APR 1984",
+          "place": "Brookline, , Norfolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I194": {
+      "id": "I194",
+      "name": "Stephen Edward Smith",
+      "given": "Stephen Edward",
+      "surname": "Smith",
+      "sex": "M",
+      "birth_date": "24 SEP 1927",
+      "birth_place": "Brooklyn, , Kings County, NY, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [],
+      "fams": [
+        "F6"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "24 SEP 1927",
+          "place": "Brooklyn, , Kings County, NY, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I171": {
+      "id": "I171",
+      "name": "Jeffrey Robert Ruhe",
+      "given": "Jeffrey Robert",
+      "surname": "Ruhe",
+      "sex": "M",
+      "birth_date": "21 FEB 1952",
+      "birth_place": "La Porte, , La Porte County, IN, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [],
+      "fams": [
+        "F13"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "21 FEB 1952",
+          "place": "La Porte, , La Porte County, IN, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I185": {
+      "id": "I185",
+      "name": "Ethel Skakel",
+      "given": "Ethel",
+      "surname": "Skakel",
+      "sex": "F",
+      "birth_date": "11 APR 1928",
+      "birth_place": "Chicago, , Cook County, IL, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F66"
+      ],
+      "fams": [
+        "F9"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "11 APR 1928",
+          "place": "Chicago, , Cook County, IL, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "",
+          "place": "McLean, , Fairfax County, VA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I97": {
+      "id": "I97",
+      "name": "Douglas Harriman Kennedy",
+      "given": "Douglas Harriman",
+      "surname": "Kennedy",
+      "sex": "M",
+      "birth_date": "24 MAR 1967",
+      "birth_place": "Washington, , , DC, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F9"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "24 MAR 1967",
+          "place": "Washington, , , DC, USA",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "student"
+        }
+      ]
+    },
+    "I181": {
+      "id": "I181",
+      "name": "Timothy Perry Shriver",
+      "given": "Timothy Perry",
+      "surname": "Shriver",
+      "sex": "M",
+      "birth_date": "29 AUG 1959",
+      "birth_place": "Boston, , Suffolk County, MA, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F1"
+      ],
+      "fams": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "29 AUG 1959",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I13": {
+      "id": "I13",
+      "name": "Virginia Joan Bennett",
+      "given": "Virginia Joan",
+      "surname": "Bennett",
+      "sex": "F",
+      "birth_date": "9 SEP 1936",
+      "birth_place": "Riverdale, , , NY, USA",
+      "death_date": "",
+      "death_place": "",
+      "famc": [
+        "F67"
+      ],
+      "fams": [
+        "F7"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "9 SEP 1936",
+          "place": "Riverdale, , , NY, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I66": {
+      "id": "I66",
+      "name": "Rose Elizabeth Fitzgerald",
+      "given": "Rose Elizabeth",
+      "surname": "Fitzgerald",
+      "sex": "F",
+      "birth_date": "22 JUL 1890",
+      "birth_place": "Boston, , Suffolk County, MA, USA",
+      "death_date": "22 JAN 1995",
+      "death_place": "Hyannis, , , MA, USA",
+      "famc": [
+        "F48"
+      ],
+      "fams": [
+        "F0"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "22 JUL 1890",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "22 JAN 1995",
+          "place": "Hyannis, , , MA, USA",
+          "value": ""
+        },
+        {
+          "type": "residence",
+          "date": "",
+          "place": "Hyannis Port, , Barnstable County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "I43": {
+      "id": "I43",
+      "name": "William John Robert Cavendish",
+      "given": "William John Robert",
+      "surname": "Cavendish",
+      "sex": "M",
+      "birth_date": "10 DEC 1917",
+      "birth_place": "",
+      "death_date": "10 SEP 1944",
+      "death_place": "Heppen, , , , Belgium",
+      "famc": [],
+      "fams": [
+        "F69"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "10 DEC 1917",
+          "place": "",
+          "value": ""
+        },
+        {
+          "type": "death",
+          "date": "10 SEP 1944",
+          "place": "Heppen, , , , Belgium",
+          "value": ""
+        },
+        {
+          "type": "occupation",
+          "date": "",
+          "place": "",
+          "value": "Marquess"
+        }
+      ]
+    }
+  },
+  "families": {
+    "F0": {
+      "id": "F0",
+      "husb": "I105",
+      "wife": "I66",
+      "children": [
+        "I91",
+        "I104",
+        "I127",
+        "I107",
+        "I99",
+        "I119",
+        "I125",
+        "I101",
+        "I98"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "7 OCT 1914",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F1": {
+      "id": "F1",
+      "husb": "I177",
+      "wife": "I99",
+      "children": [
+        "I176",
+        "I179",
+        "I181",
+        "I180",
+        "I178"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "23 MAY 1953",
+          "place": "New York City, , , NY, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F2": {
+      "id": "F2",
+      "husb": "I129",
+      "wife": "I119",
+      "children": [
+        "I128",
+        "I131",
+        "I132",
+        "I130"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "24 APR 1954",
+          "place": "New York City, , , NY, USA",
+          "value": ""
+        },
+        {
+          "type": "divorce",
+          "date": "1966",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F3": {
+      "id": "F3",
+      "husb": "I128",
+      "wife": "I163",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "DEC 1984",
+          "place": "Bequia, , , , West Indies",
+          "value": ""
+        }
+      ]
+    },
+    "F4": {
+      "id": "F4",
+      "husb": "I151",
+      "wife": "I131",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "17 SEP 1983",
+          "place": "Centerville, , Barnstable County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F5": {
+      "id": "F5",
+      "husb": "I182",
+      "wife": "I179",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "25 APR 1986",
+          "place": "Hyannis Port, , Barnstable County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F6": {
+      "id": "F6",
+      "husb": "I194",
+      "wife": "I101",
+      "children": [
+        "I191",
+        "I195",
+        "I192",
+        "I193"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "19 MAY 1956",
+          "place": "New York City, , , NY, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F7": {
+      "id": "F7",
+      "husb": "I98",
+      "wife": "I13",
+      "children": [
+        "I106",
+        "I89",
+        "I124"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "30 NOV 1958",
+          "place": "Bronxville, , Westchester County, NY, USA",
+          "value": ""
+        },
+        {
+          "type": "divorce",
+          "date": "1984",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F8": {
+      "id": "F8",
+      "husb": "I104",
+      "wife": "I22",
+      "children": [
+        "I94",
+        "I90",
+        "I122"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "12 SEP 1953",
+          "place": "Newport, , Newport County, RI, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F9": {
+      "id": "F9",
+      "husb": "I125",
+      "wife": "I185",
+      "children": [
+        "I108",
+        "I86",
+        "I93",
+        "I96",
+        "I112",
+        "I118",
+        "I113",
+        "I95",
+        "I116",
+        "I97",
+        "I126"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "17 JUN 1950",
+          "place": "Greenwich, , Fairfield County, CT, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F10": {
+      "id": "F10",
+      "husb": "I198",
+      "wife": "I108",
+      "children": [
+        "I200",
+        "I199",
+        "I201"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "17 NOV 1973",
+          "place": "Washington, , , DC, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F11": {
+      "id": "F11",
+      "husb": "I86",
+      "wife": "I168",
+      "children": [
+        "I87",
+        "I117"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "3 FEB 1979",
+          "place": "Gladwyne, , Unk County, PA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F12": {
+      "id": "F12",
+      "husb": "I93",
+      "wife": "I15",
+      "children": [
+        "I88"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "3 APR 1982",
+          "place": "Bloomington, , Monroe County, IN, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F13": {
+      "id": "F13",
+      "husb": "I171",
+      "wife": "I112",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "14 JUN 1980",
+          "place": "Washington, , , DC, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F14": {
+      "id": "F14",
+      "husb": "I118",
+      "wife": "I69",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "14 MAR 1981",
+          "place": "New York City, , , NY, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F15": {
+      "id": "F15",
+      "husb": null,
+      "wife": null,
+      "children": [
+        "I121"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": ", , , , Ireland",
+          "value": ""
+        }
+      ]
+    },
+    "F16": {
+      "id": "F16",
+      "husb": null,
+      "wife": null,
+      "children": [
+        "I158"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F17": {
+      "id": "F17",
+      "husb": "I121",
+      "wife": "I158",
+      "children": [
+        "I114",
+        "I102",
+        "I103",
+        "I111",
+        "I123"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "26 SEP 1849",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F19": {
+      "id": "F19",
+      "husb": null,
+      "wife": "I114",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1 JAN 1883",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F21": {
+      "id": "F21",
+      "husb": null,
+      "wife": "I102",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "22 SEP 1872",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F25": {
+      "id": "F25",
+      "husb": null,
+      "wife": "I111",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "21 FEB 1882",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F30": {
+      "id": "F30",
+      "husb": null,
+      "wife": null,
+      "children": [
+        "I58"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F31": {
+      "id": "F31",
+      "husb": null,
+      "wife": null,
+      "children": [
+        "I75"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F32": {
+      "id": "F32",
+      "husb": "I75",
+      "wife": "I58",
+      "children": [
+        "I76"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F33": {
+      "id": "F33",
+      "husb": "I123",
+      "wife": "I76",
+      "children": [
+        "I105",
+        "I100",
+        "I115",
+        "I110"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "23 NOV 1887",
+          "place": "Boston, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F34": {
+      "id": "F34",
+      "husb": null,
+      "wife": null,
+      "children": [
+        "I47"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F35": {
+      "id": "F35",
+      "husb": "I47",
+      "wife": "I115",
+      "children": [
+        "I48"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "12 OCT 1927",
+          "place": "Winthrop, , Suffolk County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F36": {
+      "id": "F36",
+      "husb": null,
+      "wife": "I48",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "29 DEC 1951",
+          "place": "St. Augustine, , Saint Johns County, FL, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F37": {
+      "id": "F37",
+      "husb": null,
+      "wife": null,
+      "children": [
+        "I30"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F38": {
+      "id": "F38",
+      "husb": "I30",
+      "wife": "I110",
+      "children": [
+        "I31",
+        "I29",
+        "I28"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "14 JUN 1924",
+          "place": "Winthrop, , Suffolk County, MA, USA",
+          "value": ""
+        },
+        {
+          "type": "divorce",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F39": {
+      "id": "F39",
+      "husb": null,
+      "wife": "I31",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F40": {
+      "id": "F40",
+      "husb": "I29",
+      "wife": null,
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "4 FEB 1976",
+          "place": "Newton, , Middlesex County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F41": {
+      "id": "F41",
+      "husb": "I28",
+      "wife": null,
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "18 JUN 1960",
+          "place": "Watertown, , Middlesex County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F43": {
+      "id": "F43",
+      "husb": null,
+      "wife": null,
+      "children": [
+        "I67"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F44": {
+      "id": "F44",
+      "husb": null,
+      "wife": null,
+      "children": [
+        "I51"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F45": {
+      "id": "F45",
+      "husb": "I67",
+      "wife": "I51",
+      "children": [
+        "I63"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "15 NOV 1857",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F46": {
+      "id": "F46",
+      "husb": null,
+      "wife": null,
+      "children": [
+        "I73"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F47": {
+      "id": "F47",
+      "husb": "I73",
+      "wife": "I64",
+      "children": [
+        "I72"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "12 FEB 1854",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F48": {
+      "id": "F48",
+      "husb": "I63",
+      "wife": "I72",
+      "children": [
+        "I66"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "18 SEP 1889",
+          "place": "Concord, , Middlesex County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F58": {
+      "id": "F58",
+      "husb": null,
+      "wife": null,
+      "children": [
+        "I16"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F61": {
+      "id": "F61",
+      "husb": null,
+      "wife": null,
+      "children": [
+        "I136"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F62": {
+      "id": "F62",
+      "husb": "I16",
+      "wife": "I136",
+      "children": [
+        "I22",
+        "I18"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "7 JUL 1928",
+          "place": "East Hampton, , Long Island, NY, USA",
+          "value": ""
+        },
+        {
+          "type": "divorce",
+          "date": "1938",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F63": {
+      "id": "F63",
+      "husb": null,
+      "wife": "I18",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "APR 1953",
+          "place": "Washington, , , DC, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F64": {
+      "id": "F64",
+      "husb": null,
+      "wife": "I18",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "MAR 1959",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F65": {
+      "id": "F65",
+      "husb": null,
+      "wife": "I136",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "JUN 1942",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F66": {
+      "id": "F66",
+      "husb": "I186",
+      "wife": "I27",
+      "children": [
+        "I185",
+        "I187",
+        "I188",
+        "I183",
+        "I190",
+        "I189",
+        "I184"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1918",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F67": {
+      "id": "F67",
+      "husb": null,
+      "wife": null,
+      "children": [
+        "I13"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    },
+    "F68": {
+      "id": "F68",
+      "husb": "I172",
+      "wife": "I94",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "19 JUL 1986",
+          "place": "Centerville, , Barnstable County, MA, USA",
+          "value": ""
+        }
+      ]
+    },
+    "F69": {
+      "id": "F69",
+      "husb": "I43",
+      "wife": "I107",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "6 MAY 1944",
+          "place": "London, , , , England",
+          "value": ""
+        }
+      ]
+    },
+    "F70": {
+      "id": "F70",
+      "husb": "I164",
+      "wife": "I22",
+      "children": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "22 OCT 1968",
+          "place": "Skorpios, , , , Greece",
+          "value": ""
+        }
+      ]
+    },
+    "F71": {
+      "id": "F71",
+      "husb": null,
+      "wife": null,
+      "children": [
+        "I64"
+      ],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "",
+          "place": "",
+          "value": ""
+        }
+      ]
+    }
+  },
+  "events": [
+    {
+      "id": "E24",
+      "person_id": "I158",
+      "family_id": null,
+      "type": "birth",
+      "date": "1821",
+      "place": "Dunganstown, , County Wexford, , Ireland",
+      "label": "birth: Bridget Murphy"
+    },
+    {
+      "id": "E101",
+      "person_id": "I121",
+      "family_id": null,
+      "type": "birth",
+      "date": "ABT 1823",
+      "place": "Dunganstown, , County Wexford, , Ireland",
+      "label": "birth: Patrick Kennedy"
+    },
+    {
+      "id": "E11",
+      "person_id": "I73",
+      "family_id": null,
+      "type": "birth",
+      "date": "30 SEP 1832",
+      "place": "",
+      "label": "birth: Michael Hannon"
+    },
+    {
+      "id": "E37",
+      "person_id": "I64",
+      "family_id": null,
+      "type": "birth",
+      "date": "ABT 1832",
+      "place": "",
+      "label": "birth: Mary Ann Fitzgerald"
+    },
+    {
+      "id": "E171",
+      "person_id": "I75",
+      "family_id": null,
+      "type": "birth",
+      "date": "1836",
+      "place": "Cork, , Cork County, Munster Province, Ireland",
+      "label": "birth: James Hickey"
+    },
+    {
+      "id": "E21",
+      "person_id": "I51",
+      "family_id": null,
+      "type": "birth",
+      "date": "ABT 1836",
+      "place": "",
+      "label": "birth: Rosanna Cox"
+    },
+    {
+      "id": "E132",
+      "person_id": "I58",
+      "family_id": null,
+      "type": "birth",
+      "date": "ABT 1836",
+      "place": "",
+      "label": "birth: Margaret M. Field"
+    },
+    {
+      "id": "E225",
+      "person_id": null,
+      "family_id": "F17",
+      "type": "marriage",
+      "date": "26 SEP 1849",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "marriage: family F17"
+    },
+    {
+      "id": "E175",
+      "person_id": "I114",
+      "family_id": null,
+      "type": "christening",
+      "date": "10 AUG 1851",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "christening: Mary L. Kennedy"
+    },
+    {
+      "id": "E173",
+      "person_id": "I114",
+      "family_id": null,
+      "type": "birth",
+      "date": "9 AUG 1851",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "birth: Mary L. Kennedy"
+    },
+    {
+      "id": "E167",
+      "person_id": "I102",
+      "family_id": null,
+      "type": "birth",
+      "date": "27 NOV 1852",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "birth: Joanna L. Kennedy"
+    },
+    {
+      "id": "E169",
+      "person_id": "I102",
+      "family_id": null,
+      "type": "christening",
+      "date": "4 DEC 1852",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "christening: Joanna L. Kennedy"
+    },
+    {
+      "id": "E246",
+      "person_id": null,
+      "family_id": "F47",
+      "type": "marriage",
+      "date": "12 FEB 1854",
+      "place": "",
+      "label": "marriage: family F47"
+    },
+    {
+      "id": "E155",
+      "person_id": "I103",
+      "family_id": null,
+      "type": "birth",
+      "date": "4 JAN 1854",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "birth: John Kennedy"
+    },
+    {
+      "id": "E157",
+      "person_id": "I103",
+      "family_id": null,
+      "type": "christening",
+      "date": "5 JAN 1854",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "christening: John Kennedy"
+    },
+    {
+      "id": "E130",
+      "person_id": "I111",
+      "family_id": null,
+      "type": "christening",
+      "date": "22 JUL 1855",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "christening: Margaret M. Kennedy"
+    },
+    {
+      "id": "E156",
+      "person_id": "I103",
+      "family_id": null,
+      "type": "death",
+      "date": "24 SEP 1855",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "death: John Kennedy"
+    },
+    {
+      "id": "E128",
+      "person_id": "I111",
+      "family_id": null,
+      "type": "birth",
+      "date": "JUL 1855",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "birth: Margaret M. Kennedy"
+    },
+    {
+      "id": "E244",
+      "person_id": null,
+      "family_id": "F45",
+      "type": "marriage",
+      "date": "15 NOV 1857",
+      "place": "",
+      "label": "marriage: family F45"
+    },
+    {
+      "id": "E94",
+      "person_id": "I76",
+      "family_id": null,
+      "type": "birth",
+      "date": "6 DEC 1857",
+      "place": "Winthrop, , Suffolk County, MA, USA",
+      "label": "birth: Mary Augusta Hickey"
+    },
+    {
+      "id": "E109",
+      "person_id": "I123",
+      "family_id": null,
+      "type": "birth",
+      "date": "14 JAN 1858",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "birth: Patrick Joseph Kennedy"
+    },
+    {
+      "id": "E111",
+      "person_id": "I123",
+      "family_id": null,
+      "type": "christening",
+      "date": "16 JAN 1858",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "christening: Patrick Joseph Kennedy"
+    },
+    {
+      "id": "E102",
+      "person_id": "I121",
+      "family_id": null,
+      "type": "death",
+      "date": "22 NOV 1858",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "death: Patrick Kennedy"
+    },
+    {
+      "id": "E103",
+      "person_id": "I121",
+      "family_id": null,
+      "type": "burial",
+      "date": "23 NOV 1858",
+      "place": "Cambridge, , Middlesex County, MA, USA",
+      "label": "burial: Patrick Kennedy"
+    },
+    {
+      "id": "E86",
+      "person_id": "I63",
+      "family_id": null,
+      "type": "birth",
+      "date": "11 FEB 1863",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "birth: John Francis \"Honey Fitz\" Fitzgerald"
+    },
+    {
+      "id": "E88",
+      "person_id": "I63",
+      "family_id": null,
+      "type": "baptism",
+      "date": "12 FEB 1863",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "baptism: John Francis \"Honey Fitz\" Fitzgerald"
+    },
+    {
+      "id": "E105",
+      "person_id": "I72",
+      "family_id": null,
+      "type": "birth",
+      "date": "31 OCT 1865",
+      "place": "Town of Acton, , Middlesex County, MA, USA",
+      "label": "birth: Mary Josephine Hannon"
+    },
+    {
+      "id": "E227",
+      "person_id": null,
+      "family_id": "F21",
+      "type": "marriage",
+      "date": "22 SEP 1872",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "marriage: family F21"
+    },
+    {
+      "id": "E22",
+      "person_id": "I51",
+      "family_id": null,
+      "type": "death",
+      "date": "12 MAR 1879",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "death: Rosanna Cox"
+    },
+    {
+      "id": "E228",
+      "person_id": null,
+      "family_id": "F25",
+      "type": "marriage",
+      "date": "21 FEB 1882",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "marriage: family F25"
+    },
+    {
+      "id": "E226",
+      "person_id": null,
+      "family_id": "F19",
+      "type": "marriage",
+      "date": "1 JAN 1883",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "marriage: family F19"
+    },
+    {
+      "id": "E134",
+      "person_id": "I67",
+      "family_id": null,
+      "type": "death",
+      "date": "19 MAY 1885",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "death: Thomas Fitzgerald"
+    },
+    {
+      "id": "E232",
+      "person_id": null,
+      "family_id": "F33",
+      "type": "marriage",
+      "date": "23 NOV 1887",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "marriage: family F33"
+    },
+    {
+      "id": "E25",
+      "person_id": "I158",
+      "family_id": null,
+      "type": "death",
+      "date": "20 DEC 1888",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "death: Bridget Murphy"
+    },
+    {
+      "id": "E123",
+      "person_id": "I105",
+      "family_id": null,
+      "type": "birth",
+      "date": "6 SEP 1888",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "birth: Joseph Patrick Kennedy"
+    },
+    {
+      "id": "E125",
+      "person_id": "I105",
+      "family_id": null,
+      "type": "christening",
+      "date": "9 SEP 1888",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "christening: Joseph Patrick Kennedy"
+    },
+    {
+      "id": "E247",
+      "person_id": null,
+      "family_id": "F48",
+      "type": "marriage",
+      "date": "18 SEP 1889",
+      "place": "Concord, , Middlesex County, MA, USA",
+      "label": "marriage: family F48"
+    },
+    {
+      "id": "E200",
+      "person_id": "I66",
+      "family_id": null,
+      "type": "birth",
+      "date": "22 JUL 1890",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "birth: Rose Elizabeth Fitzgerald"
+    },
+    {
+      "id": "E6",
+      "person_id": "I100",
+      "family_id": null,
+      "type": "birth",
+      "date": "11 MAR 1891",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "birth: Francis Benedict Kennedy"
+    },
+    {
+      "id": "E183",
+      "person_id": "I16",
+      "family_id": null,
+      "type": "birth",
+      "date": "19 MAY 1891",
+      "place": "Easthampton, , Hampshire County, MA, USA",
+      "label": "birth: John Vernou Bouvier III"
+    },
+    {
+      "id": "E8",
+      "person_id": "I100",
+      "family_id": null,
+      "type": "christening",
+      "date": "22 MAR 1891",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "christening: Francis Benedict Kennedy"
+    },
+    {
+      "id": "E7",
+      "person_id": "I100",
+      "family_id": null,
+      "type": "death",
+      "date": "14 JUN 1892",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "death: Francis Benedict Kennedy"
+    },
+    {
+      "id": "E53",
+      "person_id": "I115",
+      "family_id": null,
+      "type": "christening",
+      "date": "18 AUG 1892",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "christening: Mary Loretta Kennedy"
+    },
+    {
+      "id": "E58",
+      "person_id": "I186",
+      "family_id": null,
+      "type": "birth",
+      "date": "1892",
+      "place": "Chicago, , Cook County, IL, USA",
+      "label": "birth: George Skakel"
+    },
+    {
+      "id": "E51",
+      "person_id": "I115",
+      "family_id": null,
+      "type": "birth",
+      "date": "6 AUG 1892",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "birth: Mary Loretta Kennedy"
+    },
+    {
+      "id": "E119",
+      "person_id": "I27",
+      "family_id": null,
+      "type": "birth",
+      "date": "ABT 1892",
+      "place": "",
+      "label": "birth: Ann Brannack"
+    },
+    {
+      "id": "E138",
+      "person_id": "I47",
+      "family_id": null,
+      "type": "birth",
+      "date": "10 JUN 1898",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "birth: George William Connelly"
+    },
+    {
+      "id": "E143",
+      "person_id": "I110",
+      "family_id": null,
+      "type": "birth",
+      "date": "22 OCT 1898",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "birth: Margaret Louise Kennedy"
+    },
+    {
+      "id": "E145",
+      "person_id": "I110",
+      "family_id": null,
+      "type": "christening",
+      "date": "30 OCT 1898",
+      "place": "East Boston, , Suffolk County, MA, USA",
+      "label": "christening: Margaret Louise Kennedy"
+    },
+    {
+      "id": "E43",
+      "person_id": "I30",
+      "family_id": null,
+      "type": "birth",
+      "date": "23 AUG 1899",
+      "place": "Medford, , Middlesex County, MA, USA",
+      "label": "birth: Charles Joseph Burke"
+    },
+    {
+      "id": "E12",
+      "person_id": "I73",
+      "family_id": null,
+      "type": "death",
+      "date": "1 FEB 1900",
+      "place": "Town of Acton, , Middlesex County, MA, USA",
+      "label": "death: Michael Hannon"
+    },
+    {
+      "id": "E172",
+      "person_id": "I75",
+      "family_id": null,
+      "type": "death",
+      "date": "22 NOV 1900",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "death: James Hickey"
+    },
+    {
+      "id": "E30",
+      "person_id": "I136",
+      "family_id": null,
+      "type": "birth",
+      "date": "3 DEC 1907",
+      "place": "",
+      "label": "birth: Janet Norton Lee"
+    },
+    {
+      "id": "E133",
+      "person_id": "I58",
+      "family_id": null,
+      "type": "death",
+      "date": "5 JUN 1911",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "death: Margaret M. Field"
+    },
+    {
+      "id": "E206",
+      "person_id": null,
+      "family_id": "F0",
+      "type": "marriage",
+      "date": "7 OCT 1914",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "marriage: family F0"
+    },
+    {
+      "id": "E150",
+      "person_id": "I91",
+      "family_id": null,
+      "type": "birth",
+      "date": "25 JUL 1915",
+      "place": "Hull, , Plymouth County, MA, USA",
+      "label": "birth: Joseph Patrick Kennedy Jr."
+    },
+    {
+      "id": "E91",
+      "person_id": "I177",
+      "family_id": null,
+      "type": "birth",
+      "date": "9 NOV 1915",
+      "place": "Westminster, , Carroll County, MD, USA",
+      "label": "birth: Robert Sargent Shriver Jr."
+    },
+    {
+      "id": "E203",
+      "person_id": "I43",
+      "family_id": null,
+      "type": "birth",
+      "date": "10 DEC 1917",
+      "place": "",
+      "label": "birth: William John Robert Cavendish"
+    },
+    {
+      "id": "E65",
+      "person_id": "I104",
+      "family_id": null,
+      "type": "birth",
+      "date": "29 MAY 1917",
+      "place": "Brookline, , Norfolk County, MA, USA",
+      "label": "birth: John Fitzgerald KENNEDY"
+    },
+    {
+      "id": "E255",
+      "person_id": null,
+      "family_id": "F66",
+      "type": "marriage",
+      "date": "1918",
+      "place": "",
+      "label": "marriage: family F66"
+    },
+    {
+      "id": "E98",
+      "person_id": "I107",
+      "family_id": null,
+      "type": "birth",
+      "date": "20 FEB 1920",
+      "place": "Brookline, , Norfolk County, MA, USA",
+      "label": "birth: Kathleen \"Kick\" Kennedy"
+    },
+    {
+      "id": "E153",
+      "person_id": "I127",
+      "family_id": null,
+      "type": "birth",
+      "date": "20 FEB 1920",
+      "place": "Brookline, , Norfolk County, MA, USA",
+      "label": "birth: Rosemary (Rose Marie) Kennedy"
+    },
+    {
+      "id": "E187",
+      "person_id": "I99",
+      "family_id": null,
+      "type": "birth",
+      "date": "10 JUL 1921",
+      "place": "Brookline, , Norfolk County, MA, USA",
+      "label": "birth: Eunice Mary Kennedy"
+    },
+    {
+      "id": "E95",
+      "person_id": "I76",
+      "family_id": null,
+      "type": "death",
+      "date": "20 MAY 1923",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "death: Mary Augusta Hickey"
+    },
+    {
+      "id": "E135",
+      "person_id": "I129",
+      "family_id": null,
+      "type": "birth",
+      "date": "7 SEP 1923",
+      "place": "London, , , , England",
+      "label": "birth: Peter Lawford"
+    },
+    {
+      "id": "E237",
+      "person_id": null,
+      "family_id": "F38",
+      "type": "marriage",
+      "date": "14 JUN 1924",
+      "place": "Winthrop, , Suffolk County, MA, USA",
+      "label": "marriage: family F38"
+    },
+    {
+      "id": "E84",
+      "person_id": "I119",
+      "family_id": null,
+      "type": "birth",
+      "date": "6 MAY 1924",
+      "place": "Brookline, , Norfolk County, MA, USA",
+      "label": "birth: Patricia Kennedy"
+    },
+    {
+      "id": "E54",
+      "person_id": "I125",
+      "family_id": null,
+      "type": "birth",
+      "date": "20 NOV 1925",
+      "place": "Brookline, , Norfolk County, MA, USA",
+      "label": "birth: Robert Francis Kennedy"
+    },
+    {
+      "id": "E80",
+      "person_id": "I31",
+      "family_id": null,
+      "type": "birth",
+      "date": "2 APR 1926",
+      "place": "Winthrop, , Suffolk County, MA, USA",
+      "label": "birth: Margaret Louise Burke"
+    },
+    {
+      "id": "E168",
+      "person_id": "I102",
+      "family_id": null,
+      "type": "death",
+      "date": "23 FEB 1926",
+      "place": "Revere, , Suffolk County, MA, USA",
+      "label": "death: Joanna L. Kennedy"
+    },
+    {
+      "id": "E174",
+      "person_id": "I114",
+      "family_id": null,
+      "type": "death",
+      "date": "7 MAR 1926",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "death: Mary L. Kennedy"
+    },
+    {
+      "id": "E170",
+      "person_id": "I102",
+      "family_id": null,
+      "type": "burial",
+      "date": "AFT 23 FEB 1926",
+      "place": "Malden, , Middlesex County, MA, USA",
+      "label": "burial: Joanna L. Kennedy"
+    },
+    {
+      "id": "E176",
+      "person_id": "I114",
+      "family_id": null,
+      "type": "burial",
+      "date": "AFT 7 MAR 1926",
+      "place": "Malden, , Middlesex County, MA, USA",
+      "label": "burial: Mary L. Kennedy"
+    },
+    {
+      "id": "E234",
+      "person_id": null,
+      "family_id": "F35",
+      "type": "marriage",
+      "date": "12 OCT 1927",
+      "place": "Winthrop, , Suffolk County, MA, USA",
+      "label": "marriage: family F35"
+    },
+    {
+      "id": "E192",
+      "person_id": "I194",
+      "family_id": null,
+      "type": "birth",
+      "date": "24 SEP 1927",
+      "place": "Brooklyn, , Kings County, NY, USA",
+      "label": "birth: Stephen Edward Smith"
+    },
+    {
+      "id": "E194",
+      "person_id": "I185",
+      "family_id": null,
+      "type": "birth",
+      "date": "11 APR 1928",
+      "place": "Chicago, , Cook County, IL, USA",
+      "label": "birth: Ethel Skakel"
+    },
+    {
+      "id": "E70",
+      "person_id": "I101",
+      "family_id": null,
+      "type": "birth",
+      "date": "20 FEB 1928",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "birth: Jean Ann Kennedy"
+    },
+    {
+      "id": "E78",
+      "person_id": "I48",
+      "family_id": null,
+      "type": "birth",
+      "date": "21 OCT 1928",
+      "place": "Winthrop, , Suffolk County, MA, USA",
+      "label": "birth: Mary Louise Connelly"
+    },
+    {
+      "id": "E63",
+      "person_id": "I29",
+      "family_id": null,
+      "type": "birth",
+      "date": "5 MAY 1928",
+      "place": "Winthrop, , Suffolk County, MA, USA",
+      "label": "birth: Charles Joseph Burke Jr."
+    },
+    {
+      "id": "E250",
+      "person_id": null,
+      "family_id": "F62",
+      "type": "marriage",
+      "date": "7 JUL 1928",
+      "place": "East Hampton, , Long Island, NY, USA",
+      "label": "marriage: family F62"
+    },
+    {
+      "id": "E69",
+      "person_id": "I184",
+      "family_id": null,
+      "type": "birth",
+      "date": "AFT 1928",
+      "place": "",
+      "label": "birth: Ann Skakel"
+    },
+    {
+      "id": "E16",
+      "person_id": "I190",
+      "family_id": null,
+      "type": "birth",
+      "date": "BEF 1928",
+      "place": "",
+      "label": "birth: Rushton Skakel"
+    },
+    {
+      "id": "E47",
+      "person_id": "I183",
+      "family_id": null,
+      "type": "birth",
+      "date": "BEF 1928",
+      "place": "",
+      "label": "birth: George Skakel Jr."
+    },
+    {
+      "id": "E61",
+      "person_id": "I189",
+      "family_id": null,
+      "type": "birth",
+      "date": "BEF 1928",
+      "place": "",
+      "label": "birth: Patricia Skakel"
+    },
+    {
+      "id": "E159",
+      "person_id": "I188",
+      "family_id": null,
+      "type": "birth",
+      "date": "BEF 1928",
+      "place": "",
+      "label": "birth: James Skakel"
+    },
+    {
+      "id": "E182",
+      "person_id": "I187",
+      "family_id": null,
+      "type": "birth",
+      "date": "BEF 1928",
+      "place": "",
+      "label": "birth: Georgeanne Skakel"
+    },
+    {
+      "id": "E110",
+      "person_id": "I123",
+      "family_id": null,
+      "type": "death",
+      "date": "18 MAY 1929",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "death: Patrick Joseph Kennedy"
+    },
+    {
+      "id": "E129",
+      "person_id": "I111",
+      "family_id": null,
+      "type": "death",
+      "date": "2 APR 1929",
+      "place": "Revere, , Suffolk County, MA, USA",
+      "label": "death: Margaret M. Kennedy"
+    },
+    {
+      "id": "E75",
+      "person_id": "I22",
+      "family_id": null,
+      "type": "birth",
+      "date": "28 JUL 1929",
+      "place": "Southampton, , Long Island, NY, USA",
+      "label": "birth: Jacqueline Lee Bouvier"
+    },
+    {
+      "id": "E48",
+      "person_id": "I98",
+      "family_id": null,
+      "type": "birth",
+      "date": "22 FEB 1932",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "birth: Edward Moore Kennedy"
+    },
+    {
+      "id": "E140",
+      "person_id": "I18",
+      "family_id": null,
+      "type": "birth",
+      "date": "1933",
+      "place": "Southampton, , Long Island, NY, USA",
+      "label": "birth: Caroline Lee Bouvier"
+    },
+    {
+      "id": "E179",
+      "person_id": "I28",
+      "family_id": null,
+      "type": "birth",
+      "date": "25 MAY 1933",
+      "place": "Winthrop, , Suffolk County, MA, USA",
+      "label": "birth: Thomas Francis Burke II"
+    },
+    {
+      "id": "E141",
+      "person_id": "I18",
+      "family_id": null,
+      "type": "christening",
+      "date": "29 JUL 1933",
+      "place": "New York City, , , NY, USA",
+      "label": "christening: Caroline Lee Bouvier"
+    },
+    {
+      "id": "E199",
+      "person_id": "I13",
+      "family_id": null,
+      "type": "birth",
+      "date": "9 SEP 1936",
+      "place": "Riverdale, , , NY, USA",
+      "label": "birth: Virginia Joan Bennett"
+    },
+    {
+      "id": "E251",
+      "person_id": null,
+      "family_id": "F62",
+      "type": "divorce",
+      "date": "1938",
+      "place": "",
+      "label": "divorce: family F62"
+    },
+    {
+      "id": "E254",
+      "person_id": null,
+      "family_id": "F65",
+      "type": "marriage",
+      "date": "JUN 1942",
+      "place": "",
+      "label": "marriage: family F65"
+    },
+    {
+      "id": "E204",
+      "person_id": "I43",
+      "family_id": null,
+      "type": "death",
+      "date": "10 SEP 1944",
+      "place": "Heppen, , , , Belgium",
+      "label": "death: William John Robert Cavendish"
+    },
+    {
+      "id": "E151",
+      "person_id": "I91",
+      "family_id": null,
+      "type": "death",
+      "date": "12 AUG 1944",
+      "place": "the air, , Suffolk, Angleterre, England",
+      "label": "death: Joseph Patrick Kennedy Jr."
+    },
+    {
+      "id": "E258",
+      "person_id": null,
+      "family_id": "F69",
+      "type": "marriage",
+      "date": "6 MAY 1944",
+      "place": "London, , , , England",
+      "label": "marriage: family F69"
+    },
+    {
+      "id": "E181",
+      "person_id": "I172",
+      "family_id": null,
+      "type": "birth",
+      "date": "ABT 1945",
+      "place": "",
+      "label": "birth: Edwin Schlossberg"
+    },
+    {
+      "id": "E186",
+      "person_id": "I198",
+      "family_id": null,
+      "type": "birth",
+      "date": "17 NOV 1947",
+      "place": "Baltimore, , Baltimore County, MD, USA",
+      "label": "birth: David Lee Townsend"
+    },
+    {
+      "id": "E99",
+      "person_id": "I107",
+      "family_id": null,
+      "type": "death",
+      "date": "13 MAY 1948",
+      "place": "Saint-Bauzile, , , Ardeche, France",
+      "label": "death: Kathleen \"Kick\" Kennedy"
+    },
+    {
+      "id": "E100",
+      "person_id": "I107",
+      "family_id": null,
+      "type": "burial",
+      "date": "AFT 13 MAY 1948",
+      "place": "Chatsworth, , Derbyshire, Angleterre, England",
+      "label": "burial: Kathleen \"Kick\" Kennedy"
+    },
+    {
+      "id": "E77",
+      "person_id": "I168",
+      "family_id": null,
+      "type": "birth",
+      "date": "22 MAR 1949",
+      "place": "Bryn Mawr, , Montgomery County, PA, USA",
+      "label": "birth: Sheila Brewster Rauch"
+    },
+    {
+      "id": "E217",
+      "person_id": null,
+      "family_id": "F9",
+      "type": "marriage",
+      "date": "17 JUN 1950",
+      "place": "Greenwich, , Fairfield County, CT, USA",
+      "label": "marriage: family F9"
+    },
+    {
+      "id": "E87",
+      "person_id": "I63",
+      "family_id": null,
+      "type": "death",
+      "date": "3 OCT 1950",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "death: John Francis \"Honey Fitz\" Fitzgerald"
+    },
+    {
+      "id": "E89",
+      "person_id": "I63",
+      "family_id": null,
+      "type": "burial",
+      "date": "5 OCT 1950",
+      "place": "West Roxbury, , Suffolk County, MA, USA",
+      "label": "burial: John Francis \"Honey Fitz\" Fitzgerald"
+    },
+    {
+      "id": "E235",
+      "person_id": null,
+      "family_id": "F36",
+      "type": "marriage",
+      "date": "29 DEC 1951",
+      "place": "St. Augustine, , Saint Johns County, FL, USA",
+      "label": "marriage: family F36"
+    },
+    {
+      "id": "E149",
+      "person_id": "I108",
+      "family_id": null,
+      "type": "birth",
+      "date": "4 JUL 1951",
+      "place": "Greenwich, , Fairfield County, CT, USA",
+      "label": "birth: Kathleen Hartington Kennedy"
+    },
+    {
+      "id": "E193",
+      "person_id": "I171",
+      "family_id": null,
+      "type": "birth",
+      "date": "21 FEB 1952",
+      "place": "La Porte, , La Porte County, IN, USA",
+      "label": "birth: Jeffrey Robert Ruhe"
+    },
+    {
+      "id": "E28",
+      "person_id": "I86",
+      "family_id": null,
+      "type": "birth",
+      "date": "24 SEP 1952",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "birth: Joseph Patrick Kennedy II"
+    },
+    {
+      "id": "E216",
+      "person_id": null,
+      "family_id": "F8",
+      "type": "marriage",
+      "date": "12 SEP 1953",
+      "place": "Newport, , Newport County, RI, USA",
+      "label": "marriage: family F8"
+    },
+    {
+      "id": "E207",
+      "person_id": null,
+      "family_id": "F1",
+      "type": "marriage",
+      "date": "23 MAY 1953",
+      "place": "New York City, , , NY, USA",
+      "label": "marriage: family F1"
+    },
+    {
+      "id": "E252",
+      "person_id": null,
+      "family_id": "F63",
+      "type": "marriage",
+      "date": "APR 1953",
+      "place": "Washington, , , DC, USA",
+      "label": "marriage: family F63"
+    },
+    {
+      "id": "E13",
+      "person_id": "I93",
+      "family_id": null,
+      "type": "birth",
+      "date": "17 JAN 1954",
+      "place": "Washington, , , DC, USA",
+      "label": "birth: Robert Francis Kennedy Jr."
+    },
+    {
+      "id": "E208",
+      "person_id": null,
+      "family_id": "F2",
+      "type": "marriage",
+      "date": "24 APR 1954",
+      "place": "New York City, , , NY, USA",
+      "label": "marriage: family F2"
+    },
+    {
+      "id": "E108",
+      "person_id": "I176",
+      "family_id": null,
+      "type": "birth",
+      "date": "28 APR 1954",
+      "place": "Chicago, , Cook County, IL, USA",
+      "label": "birth: Robert Sargent Shriver III"
+    },
+    {
+      "id": "E189",
+      "person_id": "I96",
+      "family_id": null,
+      "type": "birth",
+      "date": "15 JUN 1955",
+      "place": "Washington, , , DC, USA",
+      "label": "birth: David Anthony Kennedy"
+    },
+    {
+      "id": "E59",
+      "person_id": "I186",
+      "family_id": null,
+      "type": "death",
+      "date": "1955",
+      "place": ", , , OK, USA",
+      "label": "death: George Skakel"
+    },
+    {
+      "id": "E120",
+      "person_id": "I27",
+      "family_id": null,
+      "type": "death",
+      "date": "1955",
+      "place": ", , , OK, USA",
+      "label": "death: Ann Brannack"
+    },
+    {
+      "id": "E10",
+      "person_id": "I163",
+      "family_id": null,
+      "type": "birth",
+      "date": "24 JAN 1955",
+      "place": "Seoul, , , , Korea",
+      "label": "birth: Jean Edith Olsson"
+    },
+    {
+      "id": "E1",
+      "person_id": "I128",
+      "family_id": null,
+      "type": "birth",
+      "date": "29 MAR 1955",
+      "place": "Santa Monica, , Los Angeles County, CA, USA",
+      "label": "birth: Christopher Kennedy Lawford"
+    },
+    {
+      "id": "E32",
+      "person_id": "I151",
+      "family_id": null,
+      "type": "birth",
+      "date": "4 APR 1955",
+      "place": "Pittsburgh, , Allegheny County, PA, USA",
+      "label": "birth: James Peter McKelvey"
+    },
+    {
+      "id": "E71",
+      "person_id": "I179",
+      "family_id": null,
+      "type": "birth",
+      "date": "6 NOV 1955",
+      "place": "Chicago, , Cook County, IL, USA",
+      "label": "birth: Maria Owings Shriver"
+    },
+    {
+      "id": "E40",
+      "person_id": "I182",
+      "family_id": null,
+      "type": "birth",
+      "date": "ABT 1955",
+      "place": "",
+      "label": "birth: Arnold Shwarzenegger"
+    },
+    {
+      "id": "E213",
+      "person_id": null,
+      "family_id": "F6",
+      "type": "marriage",
+      "date": "19 MAY 1956",
+      "place": "New York City, , , NY, USA",
+      "label": "marriage: family F6"
+    },
+    {
+      "id": "E115",
+      "person_id": "I131",
+      "family_id": null,
+      "type": "birth",
+      "date": "25 AUG 1956",
+      "place": "Santa Monica, , Los Angeles County, CA, USA",
+      "label": "birth: Sydney Maleia Lawford"
+    },
+    {
+      "id": "E33",
+      "person_id": "I112",
+      "family_id": null,
+      "type": "birth",
+      "date": "9 SEP 1956",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "birth: Mary Courtney Kennedy"
+    },
+    {
+      "id": "E46",
+      "person_id": "I15",
+      "family_id": null,
+      "type": "birth",
+      "date": "15 OCT 1957",
+      "place": "Bedford, , Lawrence County, IN, USA",
+      "label": "birth: Emily Ruth Black"
+    },
+    {
+      "id": "E184",
+      "person_id": "I16",
+      "family_id": null,
+      "type": "death",
+      "date": "2 AUG 1957",
+      "place": "New York City, , , NY, USA",
+      "label": "death: John Vernou Bouvier III"
+    },
+    {
+      "id": "E27",
+      "person_id": "I69",
+      "family_id": null,
+      "type": "birth",
+      "date": "20 FEB 1957",
+      "place": "Bakersfield, 93380, Kern County, CA, USA",
+      "label": "birth: Victoria Denise Gifford"
+    },
+    {
+      "id": "E142",
+      "person_id": "I94",
+      "family_id": null,
+      "type": "birth",
+      "date": "27 NOV 1957",
+      "place": "New York City, , , NY, USA",
+      "label": "birth: Caroline Bouvier Kennedy"
+    },
+    {
+      "id": "E5",
+      "person_id": "I191",
+      "family_id": null,
+      "type": "birth",
+      "date": "28 JUN 1957",
+      "place": "",
+      "label": "birth: Stephen Edward Smith Jr."
+    },
+    {
+      "id": "E82",
+      "person_id": "I118",
+      "family_id": null,
+      "type": "birth",
+      "date": "27 FEB 1958",
+      "place": "Washington, , , DC, USA",
+      "label": "birth: Michael LeMoyne Kennedy"
+    },
+    {
+      "id": "E214",
+      "person_id": null,
+      "family_id": "F7",
+      "type": "marriage",
+      "date": "30 NOV 1958",
+      "place": "Bronxville, , Westchester County, NY, USA",
+      "label": "marriage: family F7"
+    },
+    {
+      "id": "E163",
+      "person_id": "I132",
+      "family_id": null,
+      "type": "birth",
+      "date": "4 NOV 1958",
+      "place": "Santa Monica, , Los Angeles County, CA, USA",
+      "label": "birth: Victoria Francis Lawford"
+    },
+    {
+      "id": "E198",
+      "person_id": "I181",
+      "family_id": null,
+      "type": "birth",
+      "date": "29 AUG 1959",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "birth: Timothy Perry Shriver"
+    },
+    {
+      "id": "E39",
+      "person_id": "I113",
+      "family_id": null,
+      "type": "birth",
+      "date": "8 SEP 1959",
+      "place": "Washington, , , DC, USA",
+      "label": "birth: Mary Kerry Kennedy"
+    },
+    {
+      "id": "E253",
+      "person_id": null,
+      "family_id": "F64",
+      "type": "marriage",
+      "date": "MAR 1959",
+      "place": "",
+      "label": "marriage: family F64"
+    },
+    {
+      "id": "E241",
+      "person_id": null,
+      "family_id": "F41",
+      "type": "marriage",
+      "date": "18 JUN 1960",
+      "place": "Watertown, , Middlesex County, MA, USA",
+      "label": "marriage: family F41"
+    },
+    {
+      "id": "E18",
+      "person_id": "I90",
+      "family_id": null,
+      "type": "birth",
+      "date": "25 NOV 1960",
+      "place": "Washington, , , DC, USA",
+      "label": "birth: John Fitzgerald Kennedy Jr."
+    },
+    {
+      "id": "E97",
+      "person_id": "I106",
+      "family_id": null,
+      "type": "birth",
+      "date": "27 FEB 1960",
+      "place": "Bronxville, , Westchester County, NY, USA",
+      "label": "birth: Kara Ann Kennedy"
+    },
+    {
+      "id": "E15",
+      "person_id": "I195",
+      "family_id": null,
+      "type": "birth",
+      "date": "4 SEP 1960",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "birth: William Kennedy Smith"
+    },
+    {
+      "id": "E114",
+      "person_id": "I130",
+      "family_id": null,
+      "type": "birth",
+      "date": "2 JUL 1961",
+      "place": "Santa Monica, , Los Angeles County, CA, USA",
+      "label": "birth: Robin Elizabeth Lawford"
+    },
+    {
+      "id": "E147",
+      "person_id": "I89",
+      "family_id": null,
+      "type": "birth",
+      "date": "26 SEP 1961",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "birth: Edward Moore Kennedy Jr."
+    },
+    {
+      "id": "E68",
+      "person_id": "I104",
+      "family_id": null,
+      "type": "occupation",
+      "date": "FROM 20 JAN 1961 TO 22 NOV 1963",
+      "place": "",
+      "label": "occupation: John Fitzgerald KENNEDY"
+    },
+    {
+      "id": "E66",
+      "person_id": "I104",
+      "family_id": null,
+      "type": "death",
+      "date": "22 NOV 1963",
+      "place": "Dallas, , Dallas County, TX, USA",
+      "label": "death: John Fitzgerald KENNEDY"
+    },
+    {
+      "id": "E67",
+      "person_id": "I104",
+      "family_id": null,
+      "type": "burial",
+      "date": "25 NOV 1963",
+      "place": "Arlington, 22209, Arlington County, VA, USA",
+      "label": "burial: John Fitzgerald KENNEDY"
+    },
+    {
+      "id": "E4",
+      "person_id": "I95",
+      "family_id": null,
+      "type": "birth",
+      "date": "4 JUL 1963",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "birth: Christopher George Kennedy"
+    },
+    {
+      "id": "E160",
+      "person_id": "I122",
+      "family_id": null,
+      "type": "birth",
+      "date": "7 AUG 1963",
+      "place": "Falmouth, , Barnstable County, MA, USA",
+      "label": "birth: Patrick Bouvier Kennedy"
+    },
+    {
+      "id": "E161",
+      "person_id": "I122",
+      "family_id": null,
+      "type": "death",
+      "date": "9 AUG 1963",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "death: Patrick Bouvier Kennedy"
+    },
+    {
+      "id": "E17",
+      "person_id": "I180",
+      "family_id": null,
+      "type": "birth",
+      "date": "17 FEB 1964",
+      "place": "Washington, , , DC, USA",
+      "label": "birth: Mark Kennedy Shriver"
+    },
+    {
+      "id": "E106",
+      "person_id": "I72",
+      "family_id": null,
+      "type": "death",
+      "date": "8 AUG 1964",
+      "place": "Dorchester, , Suffolk County, MA, USA",
+      "label": "death: Mary Josephine Hannon"
+    },
+    {
+      "id": "E79",
+      "person_id": "I178",
+      "family_id": null,
+      "type": "birth",
+      "date": "20 JUL 1965",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "birth: Anthony Paul Shriver"
+    },
+    {
+      "id": "E121",
+      "person_id": "I116",
+      "family_id": null,
+      "type": "birth",
+      "date": "9 JAN 1965",
+      "place": "New York City, , , NY, USA",
+      "label": "birth: Matthew Maxwell Taylor Kennedy"
+    },
+    {
+      "id": "E209",
+      "person_id": null,
+      "family_id": "F2",
+      "type": "divorce",
+      "date": "1966",
+      "place": "",
+      "label": "divorce: family F2"
+    },
+    {
+      "id": "E165",
+      "person_id": "I124",
+      "family_id": null,
+      "type": "birth",
+      "date": "14 JUL 1967",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "birth: Patrick Joseph Kennedy"
+    },
+    {
+      "id": "E196",
+      "person_id": "I97",
+      "family_id": null,
+      "type": "birth",
+      "date": "24 MAR 1967",
+      "place": "Washington, , , DC, USA",
+      "label": "birth: Douglas Harriman Kennedy"
+    },
+    {
+      "id": "E3",
+      "person_id": "I192",
+      "family_id": null,
+      "type": "birth",
+      "date": "30 APR 1967",
+      "place": "",
+      "label": "birth: Amanda Mary Smith"
+    },
+    {
+      "id": "E44",
+      "person_id": "I30",
+      "family_id": null,
+      "type": "death",
+      "date": "5 APR 1967",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "death: Charles Joseph Burke"
+    },
+    {
+      "id": "E62",
+      "person_id": "I126",
+      "family_id": null,
+      "type": "birth",
+      "date": "12 DEC 1968",
+      "place": "Washington, , , DC, USA",
+      "label": "birth: Rory Elizabeth Katherine Kennedy"
+    },
+    {
+      "id": "E259",
+      "person_id": null,
+      "family_id": "F70",
+      "type": "marriage",
+      "date": "22 OCT 1968",
+      "place": "Skorpios, , , , Greece",
+      "label": "marriage: family F70"
+    },
+    {
+      "id": "E55",
+      "person_id": "I125",
+      "family_id": null,
+      "type": "death",
+      "date": "6 JUN 1968",
+      "place": "Los Angeles, , Los Angeles County, CA, USA",
+      "label": "death: Robert Francis Kennedy"
+    },
+    {
+      "id": "E56",
+      "person_id": "I125",
+      "family_id": null,
+      "type": "burial",
+      "date": "AFT 6 JUN 1968",
+      "place": "Arlington, 22209, Arlington County, VA, USA",
+      "label": "burial: Robert Francis Kennedy"
+    },
+    {
+      "id": "E124",
+      "person_id": "I105",
+      "family_id": null,
+      "type": "death",
+      "date": "18 NOV 1969",
+      "place": "Hyannis Port, , Barnstable County, MA, USA",
+      "label": "death: Joseph Patrick Kennedy"
+    },
+    {
+      "id": "E126",
+      "person_id": "I105",
+      "family_id": null,
+      "type": "burial",
+      "date": "AFT 18 NOV 1969",
+      "place": "Brookline, , Norfolk County, MA, USA",
+      "label": "burial: Joseph Patrick Kennedy"
+    },
+    {
+      "id": "E139",
+      "person_id": "I47",
+      "family_id": null,
+      "type": "death",
+      "date": "29 AUG 1971",
+      "place": "St. Augustine, , Saint Johns County, FL, USA",
+      "label": "death: George William Connelly"
+    },
+    {
+      "id": "E52",
+      "person_id": "I115",
+      "family_id": null,
+      "type": "death",
+      "date": "18 NOV 1972",
+      "place": "Winfield, , Du Page County, IL, USA",
+      "label": "death: Mary Loretta Kennedy"
+    },
+    {
+      "id": "E42",
+      "person_id": "I193",
+      "family_id": null,
+      "type": "birth",
+      "date": "29 NOV 1972",
+      "place": ", , , , Vietnam",
+      "label": "birth: Kym Marie Smith"
+    },
+    {
+      "id": "E218",
+      "person_id": null,
+      "family_id": "F10",
+      "type": "marriage",
+      "date": "17 NOV 1973",
+      "place": "Washington, , , DC, USA",
+      "label": "marriage: family F10"
+    },
+    {
+      "id": "E144",
+      "person_id": "I110",
+      "family_id": null,
+      "type": "death",
+      "date": "14 NOV 1974",
+      "place": "Brookline, , Norfolk County, MA, USA",
+      "label": "death: Margaret Louise Kennedy"
+    },
+    {
+      "id": "E35",
+      "person_id": "I164",
+      "family_id": null,
+      "type": "death",
+      "date": "15 MAR 1975",
+      "place": "",
+      "label": "death: Aristotle Socrates Onassis"
+    },
+    {
+      "id": "E240",
+      "person_id": null,
+      "family_id": "F40",
+      "type": "marriage",
+      "date": "4 FEB 1976",
+      "place": "Newton, , Middlesex County, MA, USA",
+      "label": "marriage: family F40"
+    },
+    {
+      "id": "E74",
+      "person_id": "I200",
+      "family_id": null,
+      "type": "birth",
+      "date": "7 NOV 1977",
+      "place": "Santa Fe, , Santa Fe County, NM, USA",
+      "label": "birth: Meaghan Anne Kennedy Townsend"
+    },
+    {
+      "id": "E122",
+      "person_id": "I199",
+      "family_id": null,
+      "type": "birth",
+      "date": "1 NOV 1979",
+      "place": "New Haven, , New Haven County, CT, USA",
+      "label": "birth: Maeve Fahey Kennedy Townsend"
+    },
+    {
+      "id": "E219",
+      "person_id": null,
+      "family_id": "F11",
+      "type": "marriage",
+      "date": "3 FEB 1979",
+      "place": "Gladwyne, , Unk County, PA, USA",
+      "label": "marriage: family F11"
+    },
+    {
+      "id": "E221",
+      "person_id": null,
+      "family_id": "F13",
+      "type": "marriage",
+      "date": "14 JUN 1980",
+      "place": "Washington, , , DC, USA",
+      "label": "marriage: family F13"
+    },
+    {
+      "id": "E117",
+      "person_id": "I87",
+      "family_id": null,
+      "type": "birth",
+      "date": "4 FEB 1980",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "birth: Joseph Patrick Kennedy III"
+    },
+    {
+      "id": "E118",
+      "person_id": "I117",
+      "family_id": null,
+      "type": "birth",
+      "date": "4 OCT 1980",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "birth: Matthew Rauch Kennedy"
+    },
+    {
+      "id": "E222",
+      "person_id": null,
+      "family_id": "F14",
+      "type": "marriage",
+      "date": "14 MAR 1981",
+      "place": "New York City, , , NY, USA",
+      "label": "marriage: family F14"
+    },
+    {
+      "id": "E220",
+      "person_id": null,
+      "family_id": "F12",
+      "type": "marriage",
+      "date": "3 APR 1982",
+      "place": "Bloomington, , Monroe County, IN, USA",
+      "label": "marriage: family F12"
+    },
+    {
+      "id": "E178",
+      "person_id": "I201",
+      "family_id": null,
+      "type": "birth",
+      "date": "17 DEC 1983",
+      "place": "Weston, , Middlesex County, MA, USA",
+      "label": "birth: Rose Katherine Kennedy Townsend"
+    },
+    {
+      "id": "E211",
+      "person_id": null,
+      "family_id": "F4",
+      "type": "marriage",
+      "date": "17 SEP 1983",
+      "place": "Centerville, , Barnstable County, MA, USA",
+      "label": "marriage: family F4"
+    },
+    {
+      "id": "E215",
+      "person_id": null,
+      "family_id": "F7",
+      "type": "divorce",
+      "date": "1984",
+      "place": "",
+      "label": "divorce: family F7"
+    },
+    {
+      "id": "E107",
+      "person_id": "I88",
+      "family_id": null,
+      "type": "birth",
+      "date": "2 SEP 1984",
+      "place": "Mt. Kisco, , Westchester County, NY, USA",
+      "label": "birth: Robert Francis Kennedy III"
+    },
+    {
+      "id": "E136",
+      "person_id": "I129",
+      "family_id": null,
+      "type": "death",
+      "date": "24 DEC 1984",
+      "place": "Los Angeles, , Los Angeles County, CA, USA",
+      "label": "death: Peter Lawford"
+    },
+    {
+      "id": "E190",
+      "person_id": "I96",
+      "family_id": null,
+      "type": "death",
+      "date": "25 APR 1984",
+      "place": "Palm Beach, , Palm Beach County, FL, USA",
+      "label": "death: David Anthony Kennedy"
+    },
+    {
+      "id": "E191",
+      "person_id": "I96",
+      "family_id": null,
+      "type": "burial",
+      "date": "AFT 25 APR 1984",
+      "place": "Brookline, , Norfolk County, MA, USA",
+      "label": "burial: David Anthony Kennedy"
+    },
+    {
+      "id": "E210",
+      "person_id": null,
+      "family_id": "F3",
+      "type": "marriage",
+      "date": "DEC 1984",
+      "place": "Bequia, , , , West Indies",
+      "label": "marriage: family F3"
+    },
+    {
+      "id": "E257",
+      "person_id": null,
+      "family_id": "F68",
+      "type": "marriage",
+      "date": "19 JUL 1986",
+      "place": "Centerville, , Barnstable County, MA, USA",
+      "label": "marriage: family F68"
+    },
+    {
+      "id": "E212",
+      "person_id": null,
+      "family_id": "F5",
+      "type": "marriage",
+      "date": "25 APR 1986",
+      "place": "Hyannis Port, , Barnstable County, MA, USA",
+      "label": "marriage: family F5"
+    },
+    {
+      "id": "E49",
+      "person_id": "I98",
+      "family_id": null,
+      "type": "residence",
+      "date": "1988",
+      "place": "Washington, , , DC, USA",
+      "label": "residence: Edward Moore Kennedy"
+    },
+    {
+      "id": "E31",
+      "person_id": "I136",
+      "family_id": null,
+      "type": "death",
+      "date": "22 JUL 1989",
+      "place": "",
+      "label": "death: Janet Norton Lee"
+    },
+    {
+      "id": "E201",
+      "person_id": "I66",
+      "family_id": null,
+      "type": "death",
+      "date": "22 JAN 1995",
+      "place": "Hyannis, , , MA, USA",
+      "label": "death: Rose Elizabeth Fitzgerald"
+    },
+    {
+      "id": "E19",
+      "person_id": "I90",
+      "family_id": null,
+      "type": "death",
+      "date": "16 JUL 1999",
+      "place": "Martha's Vineyard, , , MA, USA",
+      "label": "death: John Fitzgerald Kennedy Jr."
+    },
+    {
+      "id": "E2",
+      "person_id": "I128",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Christopher Kennedy Lawford"
+    },
+    {
+      "id": "E9",
+      "person_id": "I100",
+      "family_id": null,
+      "type": "burial",
+      "date": "",
+      "place": "Malden, , Middlesex County, MA, USA",
+      "label": "burial: Francis Benedict Kennedy"
+    },
+    {
+      "id": "E14",
+      "person_id": "I93",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Robert Francis Kennedy Jr."
+    },
+    {
+      "id": "E20",
+      "person_id": "I90",
+      "family_id": null,
+      "type": "residence",
+      "date": "",
+      "place": "New York City, , , NY, USA",
+      "label": "residence: John Fitzgerald Kennedy Jr."
+    },
+    {
+      "id": "E23",
+      "person_id": "I51",
+      "family_id": null,
+      "type": "burial",
+      "date": "",
+      "place": "Malden, , Middlesex County, MA, USA",
+      "label": "burial: Rosanna Cox"
+    },
+    {
+      "id": "E26",
+      "person_id": "I158",
+      "family_id": null,
+      "type": "burial",
+      "date": "",
+      "place": "Malden, , Middlesex County, MA, USA",
+      "label": "burial: Bridget Murphy"
+    },
+    {
+      "id": "E29",
+      "person_id": "I86",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Joseph Patrick Kennedy II"
+    },
+    {
+      "id": "E34",
+      "person_id": "I112",
+      "family_id": null,
+      "type": "residence",
+      "date": "",
+      "place": ", , , NY, USA",
+      "label": "residence: Mary Courtney Kennedy"
+    },
+    {
+      "id": "E36",
+      "person_id": "I164",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Aristotle Socrates Onassis"
+    },
+    {
+      "id": "E38",
+      "person_id": "I64",
+      "family_id": null,
+      "type": "death",
+      "date": "",
+      "place": "",
+      "label": "death: Mary Ann Fitzgerald"
+    },
+    {
+      "id": "E41",
+      "person_id": "I182",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Arnold Shwarzenegger"
+    },
+    {
+      "id": "E45",
+      "person_id": "I30",
+      "family_id": null,
+      "type": "burial",
+      "date": "",
+      "place": "Winthrop, , Suffolk County, MA, USA",
+      "label": "burial: Charles Joseph Burke"
+    },
+    {
+      "id": "E50",
+      "person_id": "I98",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Edward Moore Kennedy"
+    },
+    {
+      "id": "E57",
+      "person_id": "I125",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Robert Francis Kennedy"
+    },
+    {
+      "id": "E60",
+      "person_id": "I186",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: George Skakel"
+    },
+    {
+      "id": "E64",
+      "person_id": "I29",
+      "family_id": null,
+      "type": "residence",
+      "date": "",
+      "place": "Wellesley Hills, , Norfolk County, MA, USA",
+      "label": "residence: Charles Joseph Burke Jr."
+    },
+    {
+      "id": "E72",
+      "person_id": "I179",
+      "family_id": null,
+      "type": "residence",
+      "date": "",
+      "place": "Santa Monica, , Los Angeles County, CA, USA",
+      "label": "residence: Maria Owings Shriver"
+    },
+    {
+      "id": "E73",
+      "person_id": "I179",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Maria Owings Shriver"
+    },
+    {
+      "id": "E76",
+      "person_id": "I22",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Jacqueline Lee Bouvier"
+    },
+    {
+      "id": "E81",
+      "person_id": "I31",
+      "family_id": null,
+      "type": "residence",
+      "date": "",
+      "place": "Ann Arbor, 48109, Washtenaw County, MI, USA",
+      "label": "residence: Margaret Louise Burke"
+    },
+    {
+      "id": "E83",
+      "person_id": "I118",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Michael LeMoyne Kennedy"
+    },
+    {
+      "id": "E85",
+      "person_id": "I119",
+      "family_id": null,
+      "type": "residence",
+      "date": "",
+      "place": "New York City, , , NY, USA",
+      "label": "residence: Patricia Kennedy"
+    },
+    {
+      "id": "E90",
+      "person_id": "I63",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: John Francis \"Honey Fitz\" Fitzgerald"
+    },
+    {
+      "id": "E92",
+      "person_id": "I177",
+      "family_id": null,
+      "type": "residence",
+      "date": "",
+      "place": "Washington, , , DC, USA",
+      "label": "residence: Robert Sargent Shriver Jr."
+    },
+    {
+      "id": "E93",
+      "person_id": "I177",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Robert Sargent Shriver Jr."
+    },
+    {
+      "id": "E96",
+      "person_id": "I76",
+      "family_id": null,
+      "type": "burial",
+      "date": "",
+      "place": "Malden, , Middlesex County, MA, USA",
+      "label": "burial: Mary Augusta Hickey"
+    },
+    {
+      "id": "E104",
+      "person_id": "I121",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Patrick Kennedy"
+    },
+    {
+      "id": "E112",
+      "person_id": "I123",
+      "family_id": null,
+      "type": "burial",
+      "date": "",
+      "place": "Malden, , Middlesex County, MA, USA",
+      "label": "burial: Patrick Joseph Kennedy"
+    },
+    {
+      "id": "E113",
+      "person_id": "I123",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Patrick Joseph Kennedy"
+    },
+    {
+      "id": "E116",
+      "person_id": "I131",
+      "family_id": null,
+      "type": "residence",
+      "date": "",
+      "place": "Baltimore, , Baltimore County, MD, USA",
+      "label": "residence: Sydney Maleia Lawford"
+    },
+    {
+      "id": "E127",
+      "person_id": "I105",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Joseph Patrick Kennedy"
+    },
+    {
+      "id": "E131",
+      "person_id": "I111",
+      "family_id": null,
+      "type": "burial",
+      "date": "",
+      "place": "Malden, , Middlesex County, MA, USA",
+      "label": "burial: Margaret M. Kennedy"
+    },
+    {
+      "id": "E137",
+      "person_id": "I129",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Peter Lawford"
+    },
+    {
+      "id": "E146",
+      "person_id": "I110",
+      "family_id": null,
+      "type": "burial",
+      "date": "",
+      "place": "Malden, , Middlesex County, MA, USA",
+      "label": "burial: Margaret Louise Kennedy"
+    },
+    {
+      "id": "E148",
+      "person_id": "I89",
+      "family_id": null,
+      "type": "residence",
+      "date": "",
+      "place": "Boston, , Suffolk County, MA, USA",
+      "label": "residence: Edward Moore Kennedy Jr."
+    },
+    {
+      "id": "E152",
+      "person_id": "I91",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Joseph Patrick Kennedy Jr."
+    },
+    {
+      "id": "E154",
+      "person_id": "I127",
+      "family_id": null,
+      "type": "residence",
+      "date": "",
+      "place": "Jefferson, , Jefferson County, WI, USA",
+      "label": "residence: Rosemary (Rose Marie) Kennedy"
+    },
+    {
+      "id": "E158",
+      "person_id": "I103",
+      "family_id": null,
+      "type": "burial",
+      "date": "",
+      "place": "Cambridge, , Middlesex County, MA, USA",
+      "label": "burial: John Kennedy"
+    },
+    {
+      "id": "E162",
+      "person_id": "I122",
+      "family_id": null,
+      "type": "burial",
+      "date": "",
+      "place": "Brookline, , Norfolk County, MA, USA",
+      "label": "burial: Patrick Bouvier Kennedy"
+    },
+    {
+      "id": "E164",
+      "person_id": "I132",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Victoria Francis Lawford"
+    },
+    {
+      "id": "E166",
+      "person_id": "I124",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Patrick Joseph Kennedy"
+    },
+    {
+      "id": "E177",
+      "person_id": "I114",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Mary L. Kennedy"
+    },
+    {
+      "id": "E180",
+      "person_id": "I28",
+      "family_id": null,
+      "type": "residence",
+      "date": "",
+      "place": "Newton, , Middlesex County, MA, USA",
+      "label": "residence: Thomas Francis Burke II"
+    },
+    {
+      "id": "E185",
+      "person_id": "I16",
+      "family_id": null,
+      "type": "burial",
+      "date": "",
+      "place": "Easthampton, , Hampshire County, MA, USA",
+      "label": "burial: John Vernou Bouvier III"
+    },
+    {
+      "id": "E188",
+      "person_id": "I99",
+      "family_id": null,
+      "type": "residence",
+      "date": "",
+      "place": "Washington, , , DC, USA",
+      "label": "residence: Eunice Mary Kennedy"
+    },
+    {
+      "id": "E195",
+      "person_id": "I185",
+      "family_id": null,
+      "type": "residence",
+      "date": "",
+      "place": "McLean, , Fairfax County, VA, USA",
+      "label": "residence: Ethel Skakel"
+    },
+    {
+      "id": "E197",
+      "person_id": "I97",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: Douglas Harriman Kennedy"
+    },
+    {
+      "id": "E202",
+      "person_id": "I66",
+      "family_id": null,
+      "type": "residence",
+      "date": "",
+      "place": "Hyannis Port, , Barnstable County, MA, USA",
+      "label": "residence: Rose Elizabeth Fitzgerald"
+    },
+    {
+      "id": "E205",
+      "person_id": "I43",
+      "family_id": null,
+      "type": "occupation",
+      "date": "",
+      "place": "",
+      "label": "occupation: William John Robert Cavendish"
+    },
+    {
+      "id": "E223",
+      "person_id": null,
+      "family_id": "F15",
+      "type": "marriage",
+      "date": "",
+      "place": ", , , , Ireland",
+      "label": "marriage: family F15"
+    },
+    {
+      "id": "E224",
+      "person_id": null,
+      "family_id": "F16",
+      "type": "marriage",
+      "date": "",
+      "place": "",
+      "label": "marriage: family F16"
+    },
+    {
+      "id": "E229",
+      "person_id": null,
+      "family_id": "F30",
+      "type": "marriage",
+      "date": "",
+      "place": "",
+      "label": "marriage: family F30"
+    },
+    {
+      "id": "E230",
+      "person_id": null,
+      "family_id": "F31",
+      "type": "marriage",
+      "date": "",
+      "place": "",
+      "label": "marriage: family F31"
+    },
+    {
+      "id": "E231",
+      "person_id": null,
+      "family_id": "F32",
+      "type": "marriage",
+      "date": "",
+      "place": "",
+      "label": "marriage: family F32"
+    },
+    {
+      "id": "E233",
+      "person_id": null,
+      "family_id": "F34",
+      "type": "marriage",
+      "date": "",
+      "place": "",
+      "label": "marriage: family F34"
+    },
+    {
+      "id": "E236",
+      "person_id": null,
+      "family_id": "F37",
+      "type": "marriage",
+      "date": "",
+      "place": "",
+      "label": "marriage: family F37"
+    },
+    {
+      "id": "E238",
+      "person_id": null,
+      "family_id": "F38",
+      "type": "divorce",
+      "date": "",
+      "place": "",
+      "label": "divorce: family F38"
+    },
+    {
+      "id": "E239",
+      "person_id": null,
+      "family_id": "F39",
+      "type": "marriage",
+      "date": "",
+      "place": "",
+      "label": "marriage: family F39"
+    },
+    {
+      "id": "E242",
+      "person_id": null,
+      "family_id": "F43",
+      "type": "marriage",
+      "date": "",
+      "place": "",
+      "label": "marriage: family F43"
+    },
+    {
+      "id": "E243",
+      "person_id": null,
+      "family_id": "F44",
+      "type": "marriage",
+      "date": "",
+      "place": "",
+      "label": "marriage: family F44"
+    },
+    {
+      "id": "E245",
+      "person_id": null,
+      "family_id": "F46",
+      "type": "marriage",
+      "date": "",
+      "place": "",
+      "label": "marriage: family F46"
+    },
+    {
+      "id": "E248",
+      "person_id": null,
+      "family_id": "F58",
+      "type": "marriage",
+      "date": "",
+      "place": "",
+      "label": "marriage: family F58"
+    },
+    {
+      "id": "E249",
+      "person_id": null,
+      "family_id": "F61",
+      "type": "marriage",
+      "date": "",
+      "place": "",
+      "label": "marriage: family F61"
+    },
+    {
+      "id": "E256",
+      "person_id": null,
+      "family_id": "F67",
+      "type": "marriage",
+      "date": "",
+      "place": "",
+      "label": "marriage: family F67"
+    },
+    {
+      "id": "E260",
+      "person_id": null,
+      "family_id": "F71",
+      "type": "marriage",
+      "date": "",
+      "place": "",
+      "label": "marriage: family F71"
+    }
+  ],
+  "places": {
+    "Santa Monica, , Los Angeles County, CA, USA": {
+      "id": "P1",
+      "name": "Santa Monica, , Los Angeles County, CA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I128",
+          "event_id": "E1"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I179",
+          "event_id": "E72"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I130",
+          "event_id": "E114"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I131",
+          "event_id": "E115"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I132",
+          "event_id": "E163"
+        }
+      ]
+    },
+    "Boston, , Suffolk County, MA, USA": {
+      "id": "P2",
+      "name": "Boston, , Suffolk County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I95",
+          "event_id": "E4"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I195",
+          "event_id": "E15"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I51",
+          "event_id": "E22"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I158",
+          "event_id": "E25"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I86",
+          "event_id": "E28"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I112",
+          "event_id": "E33"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I30",
+          "event_id": "E44"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I98",
+          "event_id": "E48"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I101",
+          "event_id": "E70"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I178",
+          "event_id": "E79"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I63",
+          "event_id": "E86"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I63",
+          "event_id": "E87"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I63",
+          "event_id": "E88"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I76",
+          "event_id": "E95"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I121",
+          "event_id": "E102"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I123",
+          "event_id": "E110"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I87",
+          "event_id": "E117"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I117",
+          "event_id": "E118"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I58",
+          "event_id": "E133"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I67",
+          "event_id": "E134"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I89",
+          "event_id": "E147"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I89",
+          "event_id": "E148"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I103",
+          "event_id": "E156"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I122",
+          "event_id": "E161"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I124",
+          "event_id": "E165"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I75",
+          "event_id": "E172"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I114",
+          "event_id": "E174"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I181",
+          "event_id": "E198"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I66",
+          "event_id": "E200"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F0",
+          "event_id": "E206"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F17",
+          "event_id": "E225"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F19",
+          "event_id": "E226"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F21",
+          "event_id": "E227"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F25",
+          "event_id": "E228"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F33",
+          "event_id": "E232"
+        }
+      ]
+    },
+    "East Boston, , Suffolk County, MA, USA": {
+      "id": "P3",
+      "name": "East Boston, , Suffolk County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I100",
+          "event_id": "E6"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I100",
+          "event_id": "E7"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I100",
+          "event_id": "E8"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I115",
+          "event_id": "E51"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I115",
+          "event_id": "E53"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I123",
+          "event_id": "E109"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I123",
+          "event_id": "E111"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I105",
+          "event_id": "E123"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I105",
+          "event_id": "E125"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I111",
+          "event_id": "E128"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I111",
+          "event_id": "E130"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I47",
+          "event_id": "E138"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I110",
+          "event_id": "E143"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I110",
+          "event_id": "E145"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I103",
+          "event_id": "E155"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I103",
+          "event_id": "E157"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I102",
+          "event_id": "E167"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I102",
+          "event_id": "E169"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I114",
+          "event_id": "E173"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I114",
+          "event_id": "E175"
+        }
+      ]
+    },
+    "Malden, , Middlesex County, MA, USA": {
+      "id": "P4",
+      "name": "Malden, , Middlesex County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I100",
+          "event_id": "E9"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I51",
+          "event_id": "E23"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I158",
+          "event_id": "E26"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I76",
+          "event_id": "E96"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I123",
+          "event_id": "E112"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I111",
+          "event_id": "E131"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I110",
+          "event_id": "E146"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I102",
+          "event_id": "E170"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I114",
+          "event_id": "E176"
+        }
+      ]
+    },
+    "Seoul, , , , Korea": {
+      "id": "P5",
+      "name": "Seoul, , , , Korea",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I163",
+          "event_id": "E10"
+        }
+      ]
+    },
+    "Town of Acton, , Middlesex County, MA, USA": {
+      "id": "P6",
+      "name": "Town of Acton, , Middlesex County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I73",
+          "event_id": "E12"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I72",
+          "event_id": "E105"
+        }
+      ]
+    },
+    "Washington, , , DC, USA": {
+      "id": "P7",
+      "name": "Washington, , , DC, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I93",
+          "event_id": "E13"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I180",
+          "event_id": "E17"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I90",
+          "event_id": "E18"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I113",
+          "event_id": "E39"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I98",
+          "event_id": "E49"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I126",
+          "event_id": "E62"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I118",
+          "event_id": "E82"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I177",
+          "event_id": "E92"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I99",
+          "event_id": "E188"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I96",
+          "event_id": "E189"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I97",
+          "event_id": "E196"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F10",
+          "event_id": "E218"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F13",
+          "event_id": "E221"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F63",
+          "event_id": "E252"
+        }
+      ]
+    },
+    "Martha's Vineyard, , , MA, USA": {
+      "id": "P8",
+      "name": "Martha's Vineyard, , , MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I90",
+          "event_id": "E19"
+        }
+      ]
+    },
+    "New York City, , , NY, USA": {
+      "id": "P9",
+      "name": "New York City, , , NY, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I90",
+          "event_id": "E20"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I119",
+          "event_id": "E85"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I116",
+          "event_id": "E121"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I18",
+          "event_id": "E141"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I94",
+          "event_id": "E142"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I16",
+          "event_id": "E184"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F1",
+          "event_id": "E207"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F2",
+          "event_id": "E208"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F6",
+          "event_id": "E213"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F14",
+          "event_id": "E222"
+        }
+      ]
+    },
+    "Dunganstown, , County Wexford, , Ireland": {
+      "id": "P10",
+      "name": "Dunganstown, , County Wexford, , Ireland",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I158",
+          "event_id": "E24"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I121",
+          "event_id": "E101"
+        }
+      ]
+    },
+    "Bakersfield, 93380, Kern County, CA, USA": {
+      "id": "P11",
+      "name": "Bakersfield, 93380, Kern County, CA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I69",
+          "event_id": "E27"
+        }
+      ]
+    },
+    "Pittsburgh, , Allegheny County, PA, USA": {
+      "id": "P12",
+      "name": "Pittsburgh, , Allegheny County, PA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I151",
+          "event_id": "E32"
+        }
+      ]
+    },
+    ", , , NY, USA": {
+      "id": "P13",
+      "name": ", , , NY, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I112",
+          "event_id": "E34"
+        }
+      ]
+    },
+    ", , , , Vietnam": {
+      "id": "P14",
+      "name": ", , , , Vietnam",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I193",
+          "event_id": "E42"
+        }
+      ]
+    },
+    "Medford, , Middlesex County, MA, USA": {
+      "id": "P15",
+      "name": "Medford, , Middlesex County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I30",
+          "event_id": "E43"
+        }
+      ]
+    },
+    "Winthrop, , Suffolk County, MA, USA": {
+      "id": "P16",
+      "name": "Winthrop, , Suffolk County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I30",
+          "event_id": "E45"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I29",
+          "event_id": "E63"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I48",
+          "event_id": "E78"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I31",
+          "event_id": "E80"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I76",
+          "event_id": "E94"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I28",
+          "event_id": "E179"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F35",
+          "event_id": "E234"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F38",
+          "event_id": "E237"
+        }
+      ]
+    },
+    "Bedford, , Lawrence County, IN, USA": {
+      "id": "P17",
+      "name": "Bedford, , Lawrence County, IN, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I15",
+          "event_id": "E46"
+        }
+      ]
+    },
+    "Winfield, , Du Page County, IL, USA": {
+      "id": "P18",
+      "name": "Winfield, , Du Page County, IL, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I115",
+          "event_id": "E52"
+        }
+      ]
+    },
+    "Brookline, , Norfolk County, MA, USA": {
+      "id": "P19",
+      "name": "Brookline, , Norfolk County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I125",
+          "event_id": "E54"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I104",
+          "event_id": "E65"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I119",
+          "event_id": "E84"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I107",
+          "event_id": "E98"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I105",
+          "event_id": "E126"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I110",
+          "event_id": "E144"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I127",
+          "event_id": "E153"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I122",
+          "event_id": "E162"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I99",
+          "event_id": "E187"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I96",
+          "event_id": "E191"
+        }
+      ]
+    },
+    "Los Angeles, , Los Angeles County, CA, USA": {
+      "id": "P20",
+      "name": "Los Angeles, , Los Angeles County, CA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I125",
+          "event_id": "E55"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I129",
+          "event_id": "E136"
+        }
+      ]
+    },
+    "Arlington, 22209, Arlington County, VA, USA": {
+      "id": "P21",
+      "name": "Arlington, 22209, Arlington County, VA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I125",
+          "event_id": "E56"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I104",
+          "event_id": "E67"
+        }
+      ]
+    },
+    "Chicago, , Cook County, IL, USA": {
+      "id": "P22",
+      "name": "Chicago, , Cook County, IL, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I186",
+          "event_id": "E58"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I179",
+          "event_id": "E71"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I176",
+          "event_id": "E108"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I185",
+          "event_id": "E194"
+        }
+      ]
+    },
+    ", , , OK, USA": {
+      "id": "P23",
+      "name": ", , , OK, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I186",
+          "event_id": "E59"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I27",
+          "event_id": "E120"
+        }
+      ]
+    },
+    "Wellesley Hills, , Norfolk County, MA, USA": {
+      "id": "P24",
+      "name": "Wellesley Hills, , Norfolk County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I29",
+          "event_id": "E64"
+        }
+      ]
+    },
+    "Dallas, , Dallas County, TX, USA": {
+      "id": "P25",
+      "name": "Dallas, , Dallas County, TX, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I104",
+          "event_id": "E66"
+        }
+      ]
+    },
+    "Santa Fe, , Santa Fe County, NM, USA": {
+      "id": "P26",
+      "name": "Santa Fe, , Santa Fe County, NM, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I200",
+          "event_id": "E74"
+        }
+      ]
+    },
+    "Southampton, , Long Island, NY, USA": {
+      "id": "P27",
+      "name": "Southampton, , Long Island, NY, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I22",
+          "event_id": "E75"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I18",
+          "event_id": "E140"
+        }
+      ]
+    },
+    "Bryn Mawr, , Montgomery County, PA, USA": {
+      "id": "P28",
+      "name": "Bryn Mawr, , Montgomery County, PA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I168",
+          "event_id": "E77"
+        }
+      ]
+    },
+    "Ann Arbor, 48109, Washtenaw County, MI, USA": {
+      "id": "P29",
+      "name": "Ann Arbor, 48109, Washtenaw County, MI, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I31",
+          "event_id": "E81"
+        }
+      ]
+    },
+    "West Roxbury, , Suffolk County, MA, USA": {
+      "id": "P30",
+      "name": "West Roxbury, , Suffolk County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I63",
+          "event_id": "E89"
+        }
+      ]
+    },
+    "Westminster, , Carroll County, MD, USA": {
+      "id": "P31",
+      "name": "Westminster, , Carroll County, MD, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I177",
+          "event_id": "E91"
+        }
+      ]
+    },
+    "Bronxville, , Westchester County, NY, USA": {
+      "id": "P32",
+      "name": "Bronxville, , Westchester County, NY, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I106",
+          "event_id": "E97"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F7",
+          "event_id": "E214"
+        }
+      ]
+    },
+    "Saint-Bauzile, , , Ardeche, France": {
+      "id": "P33",
+      "name": "Saint-Bauzile, , , Ardeche, France",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I107",
+          "event_id": "E99"
+        }
+      ]
+    },
+    "Chatsworth, , Derbyshire, Angleterre, England": {
+      "id": "P34",
+      "name": "Chatsworth, , Derbyshire, Angleterre, England",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I107",
+          "event_id": "E100"
+        }
+      ]
+    },
+    "Cambridge, , Middlesex County, MA, USA": {
+      "id": "P35",
+      "name": "Cambridge, , Middlesex County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I121",
+          "event_id": "E103"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I103",
+          "event_id": "E158"
+        }
+      ]
+    },
+    "Dorchester, , Suffolk County, MA, USA": {
+      "id": "P36",
+      "name": "Dorchester, , Suffolk County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I72",
+          "event_id": "E106"
+        }
+      ]
+    },
+    "Mt. Kisco, , Westchester County, NY, USA": {
+      "id": "P37",
+      "name": "Mt. Kisco, , Westchester County, NY, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I88",
+          "event_id": "E107"
+        }
+      ]
+    },
+    "Baltimore, , Baltimore County, MD, USA": {
+      "id": "P38",
+      "name": "Baltimore, , Baltimore County, MD, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I131",
+          "event_id": "E116"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I198",
+          "event_id": "E186"
+        }
+      ]
+    },
+    "New Haven, , New Haven County, CT, USA": {
+      "id": "P39",
+      "name": "New Haven, , New Haven County, CT, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I199",
+          "event_id": "E122"
+        }
+      ]
+    },
+    "Hyannis Port, , Barnstable County, MA, USA": {
+      "id": "P40",
+      "name": "Hyannis Port, , Barnstable County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I105",
+          "event_id": "E124"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I66",
+          "event_id": "E202"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F5",
+          "event_id": "E212"
+        }
+      ]
+    },
+    "Revere, , Suffolk County, MA, USA": {
+      "id": "P41",
+      "name": "Revere, , Suffolk County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I111",
+          "event_id": "E129"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I102",
+          "event_id": "E168"
+        }
+      ]
+    },
+    "London, , , , England": {
+      "id": "P42",
+      "name": "London, , , , England",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I129",
+          "event_id": "E135"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F69",
+          "event_id": "E258"
+        }
+      ]
+    },
+    "St. Augustine, , Saint Johns County, FL, USA": {
+      "id": "P43",
+      "name": "St. Augustine, , Saint Johns County, FL, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I47",
+          "event_id": "E139"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F36",
+          "event_id": "E235"
+        }
+      ]
+    },
+    "Greenwich, , Fairfield County, CT, USA": {
+      "id": "P44",
+      "name": "Greenwich, , Fairfield County, CT, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I108",
+          "event_id": "E149"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F9",
+          "event_id": "E217"
+        }
+      ]
+    },
+    "Hull, , Plymouth County, MA, USA": {
+      "id": "P45",
+      "name": "Hull, , Plymouth County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I91",
+          "event_id": "E150"
+        }
+      ]
+    },
+    "the air, , Suffolk, Angleterre, England": {
+      "id": "P46",
+      "name": "the air, , Suffolk, Angleterre, England",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I91",
+          "event_id": "E151"
+        }
+      ]
+    },
+    "Jefferson, , Jefferson County, WI, USA": {
+      "id": "P47",
+      "name": "Jefferson, , Jefferson County, WI, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I127",
+          "event_id": "E154"
+        }
+      ]
+    },
+    "Falmouth, , Barnstable County, MA, USA": {
+      "id": "P48",
+      "name": "Falmouth, , Barnstable County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I122",
+          "event_id": "E160"
+        }
+      ]
+    },
+    "Cork, , Cork County, Munster Province, Ireland": {
+      "id": "P49",
+      "name": "Cork, , Cork County, Munster Province, Ireland",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I75",
+          "event_id": "E171"
+        }
+      ]
+    },
+    "Weston, , Middlesex County, MA, USA": {
+      "id": "P50",
+      "name": "Weston, , Middlesex County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I201",
+          "event_id": "E178"
+        }
+      ]
+    },
+    "Newton, , Middlesex County, MA, USA": {
+      "id": "P51",
+      "name": "Newton, , Middlesex County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I28",
+          "event_id": "E180"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F40",
+          "event_id": "E240"
+        }
+      ]
+    },
+    "Easthampton, , Hampshire County, MA, USA": {
+      "id": "P52",
+      "name": "Easthampton, , Hampshire County, MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I16",
+          "event_id": "E183"
+        },
+        {
+          "type": "person_event",
+          "person_id": "I16",
+          "event_id": "E185"
+        }
+      ]
+    },
+    "Palm Beach, , Palm Beach County, FL, USA": {
+      "id": "P53",
+      "name": "Palm Beach, , Palm Beach County, FL, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I96",
+          "event_id": "E190"
+        }
+      ]
+    },
+    "Brooklyn, , Kings County, NY, USA": {
+      "id": "P54",
+      "name": "Brooklyn, , Kings County, NY, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I194",
+          "event_id": "E192"
+        }
+      ]
+    },
+    "La Porte, , La Porte County, IN, USA": {
+      "id": "P55",
+      "name": "La Porte, , La Porte County, IN, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I171",
+          "event_id": "E193"
+        }
+      ]
+    },
+    "McLean, , Fairfax County, VA, USA": {
+      "id": "P56",
+      "name": "McLean, , Fairfax County, VA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I185",
+          "event_id": "E195"
+        }
+      ]
+    },
+    "Riverdale, , , NY, USA": {
+      "id": "P57",
+      "name": "Riverdale, , , NY, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I13",
+          "event_id": "E199"
+        }
+      ]
+    },
+    "Hyannis, , , MA, USA": {
+      "id": "P58",
+      "name": "Hyannis, , , MA, USA",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I66",
+          "event_id": "E201"
+        }
+      ]
+    },
+    "Heppen, , , , Belgium": {
+      "id": "P59",
+      "name": "Heppen, , , , Belgium",
+      "refs": [
+        {
+          "type": "person_event",
+          "person_id": "I43",
+          "event_id": "E204"
+        }
+      ]
+    },
+    "Bequia, , , , West Indies": {
+      "id": "P60",
+      "name": "Bequia, , , , West Indies",
+      "refs": [
+        {
+          "type": "family_event",
+          "family_id": "F3",
+          "event_id": "E210"
+        }
+      ]
+    },
+    "Centerville, , Barnstable County, MA, USA": {
+      "id": "P61",
+      "name": "Centerville, , Barnstable County, MA, USA",
+      "refs": [
+        {
+          "type": "family_event",
+          "family_id": "F4",
+          "event_id": "E211"
+        },
+        {
+          "type": "family_event",
+          "family_id": "F68",
+          "event_id": "E257"
+        }
+      ]
+    },
+    "Newport, , Newport County, RI, USA": {
+      "id": "P62",
+      "name": "Newport, , Newport County, RI, USA",
+      "refs": [
+        {
+          "type": "family_event",
+          "family_id": "F8",
+          "event_id": "E216"
+        }
+      ]
+    },
+    "Gladwyne, , Unk County, PA, USA": {
+      "id": "P63",
+      "name": "Gladwyne, , Unk County, PA, USA",
+      "refs": [
+        {
+          "type": "family_event",
+          "family_id": "F11",
+          "event_id": "E219"
+        }
+      ]
+    },
+    "Bloomington, , Monroe County, IN, USA": {
+      "id": "P64",
+      "name": "Bloomington, , Monroe County, IN, USA",
+      "refs": [
+        {
+          "type": "family_event",
+          "family_id": "F12",
+          "event_id": "E220"
+        }
+      ]
+    },
+    ", , , , Ireland": {
+      "id": "P65",
+      "name": ", , , , Ireland",
+      "refs": [
+        {
+          "type": "family_event",
+          "family_id": "F15",
+          "event_id": "E223"
+        }
+      ]
+    },
+    "Watertown, , Middlesex County, MA, USA": {
+      "id": "P66",
+      "name": "Watertown, , Middlesex County, MA, USA",
+      "refs": [
+        {
+          "type": "family_event",
+          "family_id": "F41",
+          "event_id": "E241"
+        }
+      ]
+    },
+    "Concord, , Middlesex County, MA, USA": {
+      "id": "P67",
+      "name": "Concord, , Middlesex County, MA, USA",
+      "refs": [
+        {
+          "type": "family_event",
+          "family_id": "F48",
+          "event_id": "E247"
+        }
+      ]
+    },
+    "East Hampton, , Long Island, NY, USA": {
+      "id": "P68",
+      "name": "East Hampton, , Long Island, NY, USA",
+      "refs": [
+        {
+          "type": "family_event",
+          "family_id": "F62",
+          "event_id": "E250"
+        }
+      ]
+    },
+    "Skorpios, , , , Greece": {
+      "id": "P69",
+      "name": "Skorpios, , , , Greece",
+      "refs": [
+        {
+          "type": "family_event",
+          "family_id": "F70",
+          "event_id": "E259"
+        }
+      ]
+    }
+  },
+  "stats": {
+    "person_count": 100,
+    "family_count": 51,
+    "event_count": 260,
+    "place_count": 69,
+    "sex": {
+      "M": 53,
+      "F": 47,
+      "U": 0
+    },
+    "top_surnames": [
+      {
+        "surname": "Kennedy",
+        "count": 38
+      },
+      {
+        "surname": "Skakel",
+        "count": 8
+      },
+      {
+        "surname": "Shriver",
+        "count": 6
+      },
+      {
+        "surname": "Lawford",
+        "count": 5
+      },
+      {
+        "surname": "Smith",
+        "count": 5
+      },
+      {
+        "surname": "Fitzgerald",
+        "count": 4
+      },
+      {
+        "surname": "Burke",
+        "count": 4
+      },
+      {
+        "surname": "Townsend",
+        "count": 4
+      },
+      {
+        "surname": "Bouvier",
+        "count": 3
+      },
+      {
+        "surname": "Hannon",
+        "count": 2
+      },
+      {
+        "surname": "Connelly",
+        "count": 2
+      },
+      {
+        "surname": "Hickey",
+        "count": 2
+      },
+      {
+        "surname": "Olsson",
+        "count": 1
+      },
+      {
+        "surname": "Cox",
+        "count": 1
+      },
+      {
+        "surname": "Murphy",
+        "count": 1
+      }
+    ]
+  }
+}

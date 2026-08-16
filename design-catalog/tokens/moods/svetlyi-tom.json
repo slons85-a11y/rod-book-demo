@@ -1,0 +1,9 @@
+{
+  "id": "svetlyi-tom",
+  "title_ru": "Светлый том",
+  "when_to_choose": "Живая семейная книга без музейной пыли и без ностальгии по альбому. Светло, спокойно, для тех, кто читает с телефона и ноутбука.",
+  "metaphor": "Новый том на столе, не архивная коробка.",
+  "suggested_palette_ids": ["salt-paper", "northern-slate"],
+  "suggested_typeface_ids": ["sans-spravochnik", "para-usadba"],
+  "suggested_density_ids": ["vozduh", "kniga"]
+}

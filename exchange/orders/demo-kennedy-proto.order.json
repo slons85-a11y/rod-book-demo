@@ -1,0 +1,18 @@
+{
+  "id": "demo-kennedy-proto",
+  "fixture": "kennedy",
+  "root_person_id": "I104",
+  "preset": null,
+  "title": "Kennedy — прототип (base + tree + timeline + families + stats)",
+  "blocks": [
+    { "id": "base_bundle" },
+    { "id": "home" },
+    { "id": "people_index" },
+    { "id": "person_card" },
+    { "id": "search" },
+    { "id": "families" },
+    { "id": "tree" },
+    { "id": "timeline" },
+    { "id": "stats" }
+  ]
+}

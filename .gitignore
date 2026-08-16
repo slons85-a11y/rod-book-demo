@@ -1,0 +1,25 @@
+# Secrets / local
+.env
+.env.*
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+.obsidian/
+
+# Community firewall: raw chat exports never in git
+research/community/raw/**
+!research/community/raw/.gitignore
+
+# Local tooling noise
+*.log
+.pytest_cache/

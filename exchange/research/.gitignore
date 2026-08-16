@@ -1,0 +1,7 @@
+# Browser-saved VK IM pages (PII + session chrome). Corpus lives in research/community/raw/.
+Мессенджер.html
+Мессенджер_files/
+Мессенджер1.html
+Мессенджер1_files/
+**/Мессенджер*.html
+**/Мессенджер*_files/

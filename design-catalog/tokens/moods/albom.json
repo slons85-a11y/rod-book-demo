@@ -1,0 +1,9 @@
+{
+  "id": "albom",
+  "title_ru": "Семейный альбом",
+  "when_to_choose": "Подписи под снимками, уголки, чуть выцветшие поля. Ближе к домашнему альбому второй половины XX века, чем к летописи или музею.",
+  "metaphor": "Альбом на коленях, не витрина.",
+  "suggested_palette_ids": ["soviet-album", "archive-linen"],
+  "suggested_typeface_ids": ["serif-kniga", "para-usadba"],
+  "suggested_density_ids": ["kniga"]
+}

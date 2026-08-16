@@ -1,0 +1,14 @@
+{
+  "id": "kniga",
+  "title_ru": "Книга",
+  "when_to_choose": "Обычный книжный ритм: заголовок, абзац, карточка человека. Базовый выбор, если заказчик не просит «энциклопедию» и не просит «воздух».",
+  "css": {
+    "--preview-pad": "1.35rem",
+    "--preview-title": "1.62rem",
+    "--preview-lead": "1.02rem",
+    "--preview-gap": "0.85rem",
+    "--preview-card-pad": "0.9rem",
+    "--preview-list": "0.94rem",
+    "--preview-meta": "0.78rem"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "BlockSpec",
+  "title": "BlockSpec",
+  "type": "object",
+  "required": ["id", "title", "tier", "price_rub", "effort_hours", "nav_label", "route", "enabled_by_default"],
+  "properties": {
+    "id": { "type": "string" },
+    "title": { "type": "string" },
+    "tier": { "enum": ["base", "addon", "editorial"] },
+    "depends_on": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "price_rub": { "type": "number", "minimum": 0 },
+    "effort_hours": { "type": "number", "minimum": 0 },
+    "nav_label": { "type": ["string", "null"] },
+    "route": { "type": ["string", "null"] },
+    "enabled_by_default": { "type": "boolean" },
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "notes": { "type": "string" }
+  }
+}

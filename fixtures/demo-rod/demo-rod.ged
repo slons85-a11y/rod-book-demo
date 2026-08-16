@@ -1,0 +1,1552 @@
+0 HEAD
+1 SOUR DemoRodGenerator
+2 NAME Генератор демо-рода
+2 VERS 1.0
+1 DEST ANY
+1 DATE 15 AUG 2026
+1 FILE demo-rod.ged
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG Russian
+1 NOTE Вымышленный род для демо офлайн-книги. Не историческая генеалогия.
+0 @SUBM@ SUBM
+1 NAME Демо-род Петровых
+0 @I1@ INDI
+1 NAME Тихон Егорович /Петров/
+2 GIVN Тихон Егорович
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 23 AUG 1820
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 BAPM
+2 DATE 24 MAR 1820
+2 PLAC Вознесенский собор, Самара
+1 DEAT
+2 DATE 26 OCT 1891
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Прасковья Васильевна /Иванова/
+2 GIVN Прасковья Васильевна
+2 SURN Иванова
+1 SEX F
+1 BIRT
+2 DATE 15 AUG 1825
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 DEAT
+2 DATE 19 DEC 1898
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME Прасковья Тихоновна /Петрова/
+2 GIVN Прасковья Тихоновна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 27 APR 1850
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 DEAT
+2 DATE 15 MAY 1883
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 FAMC @F1@
+1 FAMS @F2@
+0 @I4@ INDI
+1 NAME Елена Тихоновна /Петрова/
+2 GIVN Елена Тихоновна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 19 AUG 1856
+2 PLAC с. Красный Яр, Самарская губ.
+1 DEAT
+2 DATE 11 JUL 1887
+2 PLAC с. Красный Яр, Самарская губ.
+1 OCCU купец
+1 FAMC @F1@
+1 FAMS @F3@
+0 @I5@ INDI
+1 NAME Иван Тимофеевич /Соколов/
+2 GIVN Иван Тимофеевич
+2 SURN Соколов
+1 SEX M
+1 BIRT
+2 DATE 16 MAR 1852
+2 PLAC Казань, Казанская губ.
+1 BAPM
+2 DATE 11 MAY 1852
+2 PLAC Вознесенский собор, Самара
+1 DEAT
+2 DATE 23 OCT 1904
+2 PLAC Казань, Казанская губ.
+1 FAMS @F2@
+0 @I6@ INDI
+1 NAME Иван Михайлович /Соколов/
+2 GIVN Иван Михайлович
+2 SURN Соколов
+1 SEX M
+1 BIRT
+2 DATE 1 SEP 1856
+2 PLAC Москва
+1 DEAT
+2 DATE 3 APR 1940
+2 PLAC Москва
+1 FAMS @F3@
+0 @I7@ INDI
+1 NAME Григорий Иванович /Соколов/
+2 GIVN Григорий Иванович
+2 SURN Соколов
+1 SEX M
+1 BIRT
+2 DATE 16 JUL 1887
+2 PLAC Казань, Казанская губ.
+1 DEAT
+2 DATE 23 APR 1919
+2 PLAC Казань, Казанская губ.
+1 FAMC @F2@
+1 FAMS @F4@
+0 @I8@ INDI
+1 NAME Дарья Ивановна /Соколова/
+2 GIVN Дарья Ивановна
+2 SURN Соколова
+1 SEX F
+1 BIRT
+2 DATE 16 DEC 1882
+2 PLAC Самара, Самарская губ.
+1 OCCU купец
+1 FAMC @F2@
+1 FAMS @F5@
+0 @I9@ INDI
+1 NAME Николай Иванович /Соколов/
+2 GIVN Николай Иванович
+2 SURN Соколов
+1 SEX M
+1 BIRT
+2 DATE 13 APR 1887
+2 PLAC с. Красный Яр, Самарская губ.
+1 DEAT
+2 DATE 22 MAY 1944
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F2@
+1 FAMS @F6@
+0 @I10@ INDI
+1 NAME Любовь Ивановна /Соколова/
+2 GIVN Любовь Ивановна
+2 SURN Соколова
+1 SEX F
+1 BIRT
+2 DATE 18 AUG 1890
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 FAMC @F2@
+0 @I11@ INDI
+1 NAME Варвара Алексеевна /Иванова/
+2 GIVN Варвара Алексеевна
+2 SURN Иванова
+1 SEX F
+1 BIRT
+2 DATE 18 DEC 1891
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 DEAT
+2 DATE 15 DEC 1945
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 FAMS @F4@
+0 @I12@ INDI
+1 NAME Михаил Павлович /Морозов/
+2 GIVN Михаил Павлович
+2 SURN Морозов
+1 SEX M
+1 BIRT
+2 DATE 8 MAY 1882
+2 PLAC Сызрань, Симбирская губ.
+1 BAPM
+2 DATE 11 APR 1882
+2 PLAC церковь Рождества Христова, с. Рождествено
+1 DEAT
+2 DATE 18 DEC 1944
+2 PLAC Сызрань, Симбирская губ.
+1 FAMS @F5@
+0 @I13@ INDI
+1 NAME Елена Ильинична /Морозова/
+2 GIVN Елена Ильинична
+2 SURN Морозова
+1 SEX F
+1 BIRT
+2 DATE 6 DEC 1890
+2 PLAC с. Красный Яр, Самарская губ.
+1 BAPM
+2 DATE 16 DEC 1890
+2 PLAC Вознесенский собор, Самара
+1 DEAT
+2 DATE 19 DEC 1970
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMS @F6@
+0 @I14@ INDI
+1 NAME Тимофей Иванович /Соколов/
+2 GIVN Тимофей Иванович
+2 SURN Соколов
+1 SEX M
+1 BIRT
+2 DATE 20 SEP 1879
+2 PLAC с. Красный Яр, Самарская губ.
+1 BAPM
+2 DATE 27 FEB 1879
+2 PLAC Казанский собор, Самара
+1 FAMC @F3@
+1 FAMS @F7@
+0 @I15@ INDI
+1 NAME Анна Ивановна /Соколова/
+2 GIVN Анна Ивановна
+2 SURN Соколова
+1 SEX F
+1 BIRT
+2 DATE 6 JUN 1889
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F3@
+0 @I16@ INDI
+1 NAME Дмитрий Иванович /Соколов/
+2 GIVN Дмитрий Иванович
+2 SURN Соколов
+1 SEX M
+1 BIRT
+2 DATE 9 MAR 1885
+2 PLAC Москва
+1 BAPM
+2 DATE 18 JAN 1885
+2 PLAC Вознесенский собор, Самара
+1 DEAT
+2 DATE 5 DEC 1945
+2 PLAC Москва
+1 FAMC @F3@
+1 FAMS @F8@
+0 @I17@ INDI
+1 NAME Зинаида Сергеевна /Попова/
+2 GIVN Зинаида Сергеевна
+2 SURN Попова
+1 SEX F
+1 BIRT
+2 DATE 4 AUG 1880
+2 PLAC с. Красный Яр, Самарская губ.
+1 DEAT
+2 DATE 10 OCT 1936
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMS @F7@
+0 @I18@ INDI
+1 NAME Надежда Романовна /Морозова/
+2 GIVN Надежда Романовна
+2 SURN Морозова
+1 SEX F
+1 BIRT
+2 DATE 11 AUG 1887
+2 PLAC Бугуруслан, Самарская губ.
+1 BAPM
+2 DATE 9 JAN 1887
+2 PLAC церковь Николая Чудотворца, Сызрань
+1 DEAT
+2 DATE 27 FEB 1952
+2 PLAC Бугуруслан, Самарская губ.
+1 OCCU учитель
+1 FAMS @F8@
+0 @I19@ INDI
+1 NAME Пётр Григорьевич /Петров/
+2 GIVN Пётр Григорьевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 19 FEB 1906
+2 PLAC Казань, Казанская губ.
+1 DEAT
+2 DATE 5 JAN 1946
+2 PLAC Казань, Казанская губ.
+1 OCCU солдат
+1 FAMC @F4@
+1 FAMS @F9@
+0 @I20@ INDI
+1 NAME Дарья Григорьевна /Петрова/
+2 GIVN Дарья Григорьевна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 3 MAY 1913
+2 PLAC Казань, Казанская губ.
+1 DEAT
+2 DATE 18 FEB 1992
+2 PLAC Казань, Казанская губ.
+1 FAMC @F4@
+1 FAMS @F10@
+0 @I21@ INDI
+1 NAME Иван Григорьевич /Петров/
+2 GIVN Иван Григорьевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 20 OCT 1917
+2 PLAC Казань, Казанская губ.
+1 FAMC @F4@
+0 @I22@ INDI
+1 NAME Ирина Николаевна /Кузнецова/
+2 GIVN Ирина Николаевна
+2 SURN Кузнецова
+1 SEX F
+1 BIRT
+2 DATE 13 SEP 1910
+2 PLAC Москва
+1 DEAT
+2 DATE 10 AUG 1968
+2 PLAC Москва
+1 FAMS @F9@
+0 @I23@ INDI
+1 NAME Дмитрий Кузьмич /Морозов/
+2 GIVN Дмитрий Кузьмич
+2 SURN Морозов
+1 SEX M
+1 BIRT
+2 DATE 10 JUL 1916
+2 PLAC Казань, Казанская губ.
+1 DEAT
+2 DATE 20 JAN 1967
+2 PLAC Казань, Казанская губ.
+1 FAMS @F10@
+0 @I24@ INDI
+1 NAME Илья Михайлович /Морозов/
+2 GIVN Илья Михайлович
+2 SURN Морозов
+1 SEX M
+1 BIRT
+2 DATE 25 FEB 1913
+2 PLAC Самара, Самарская губ.
+1 BAPM
+2 DATE 9 APR 1913
+2 PLAC церковь Рождества Христова, с. Рождествено
+1 DEAT
+2 DATE 8 MAR 1953
+2 PLAC Самара, Самарская губ.
+1 OCCU крестьянин
+1 FAMC @F5@
+0 @I25@ INDI
+1 NAME Пелагея Михайловна /Морозова/
+2 GIVN Пелагея Михайловна
+2 SURN Морозова
+1 SEX F
+1 BIRT
+2 DATE 1 MAR 1919
+2 PLAC Сызрань, Симбирская губ.
+1 FAMC @F5@
+0 @I26@ INDI
+1 NAME Павел Михайлович /Морозов/
+2 GIVN Павел Михайлович
+2 SURN Морозов
+1 SEX M
+1 BIRT
+2 DATE 10 AUG 1910
+2 PLAC Самара, Самарская губ.
+1 BAPM
+2 DATE 23 MAY 1910
+2 PLAC Вознесенский собор, Самара
+1 DEAT
+2 DATE 28 DEC 1960
+2 PLAC Самара, Самарская губ.
+1 FAMC @F5@
+1 FAMS @F11@
+0 @I27@ INDI
+1 NAME Елена Михайловна /Морозова/
+2 GIVN Елена Михайловна
+2 SURN Морозова
+1 SEX F
+1 BIRT
+2 DATE 8 NOV 1912
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F5@
+0 @I28@ INDI
+1 NAME Ульяна Михайловна /Морозова/
+2 GIVN Ульяна Михайловна
+2 SURN Морозова
+1 SEX F
+1 BIRT
+2 DATE 19 NOV 1911
+2 PLAC Казань, Казанская губ.
+1 DEAT
+2 DATE 14 APR 1967
+2 PLAC Казань, Казанская губ.
+1 OCCU мещанин
+1 FAMS @F11@
+0 @I29@ INDI
+1 NAME Павел Николаевич /Петров/
+2 GIVN Павел Николаевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 5 NOV 1911
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F6@
+1 FAMS @F12@
+0 @I30@ INDI
+1 NAME Прасковья Николаевна /Петрова/
+2 GIVN Прасковья Николаевна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 2 FEB 1910
+2 PLAC с. Красный Яр, Самарская губ.
+1 BAPM
+2 DATE 20 MAY 1910
+2 PLAC Вознесенский собор, Самара
+1 DEAT
+2 DATE 4 AUG 2000
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F6@
+0 @I31@ INDI
+1 NAME Иван Николаевич /Петров/
+2 GIVN Иван Николаевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 23 MAY 1912
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F6@
+1 FAMS @F13@
+0 @I32@ INDI
+1 NAME Ирина Алексеевна /Смирнова/
+2 GIVN Ирина Алексеевна
+2 SURN Смирнова
+1 SEX F
+1 BIRT
+2 DATE 16 SEP 1909
+2 PLAC Сызрань, Симбирская губ.
+1 DEAT
+2 DATE 2 OCT 1981
+2 PLAC Сызрань, Симбирская губ.
+1 FAMS @F12@
+0 @I33@ INDI
+1 NAME Софья Романовна /Иванова/
+2 GIVN Софья Романовна
+2 SURN Иванова
+1 SEX F
+1 BIRT
+2 DATE 11 DEC 1915
+2 PLAC Сызрань, Симбирская губ.
+1 DEAT
+2 DATE 3 JAN 1985
+2 PLAC Сызрань, Симбирская губ.
+1 FAMS @F13@
+0 @I34@ INDI
+1 NAME Егор Тимофеевич /Петров/
+2 GIVN Егор Тимофеевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 27 NOV 1906
+2 PLAC Самара, Самарская губ.
+1 DEAT
+2 DATE 1 OCT 1985
+2 PLAC Самара, Самарская губ.
+1 FAMC @F7@
+1 FAMS @F14@
+0 @I35@ INDI
+1 NAME Ольга Тимофеевна /Петрова/
+2 GIVN Ольга Тимофеевна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 27 NOV 1907
+2 PLAC с. Красный Яр, Самарская губ.
+1 BAPM
+2 DATE 25 JAN 1907
+2 PLAC Казанский собор, Самара
+1 DEAT
+2 DATE 17 AUG 1970
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F7@
+1 FAMS @F15@
+0 @I36@ INDI
+1 NAME Василий Тимофеевич /Петров/
+2 GIVN Василий Тимофеевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 6 MAY 1910
+2 PLAC с. Красный Яр, Самарская губ.
+1 DEAT
+2 DATE 21 JUL 1987
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F7@
+0 @I37@ INDI
+1 NAME Дмитрий Тимофеевич /Петров/
+2 GIVN Дмитрий Тимофеевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 16 FEB 1913
+2 PLAC с. Красный Яр, Самарская губ.
+1 DEAT
+2 DATE 11 JUN 1942
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F7@
+1 FAMS @F16@
+0 @I38@ INDI
+1 NAME Николай Тимофеевич /Петров/
+2 GIVN Николай Тимофеевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 11 MAR 1921
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F7@
+1 FAMS @F17@
+0 @I39@ INDI
+1 NAME Прасковья Михайловна /Смирнова/
+2 GIVN Прасковья Михайловна
+2 SURN Смирнова
+1 SEX F
+1 BIRT
+2 DATE 13 NOV 1904
+2 PLAC Санкт-Петербург
+1 DEAT
+2 DATE 2 SEP 1970
+2 PLAC Санкт-Петербург
+1 FAMS @F14@
+0 @I40@ INDI
+1 NAME Михаил Тихонович /Попов/
+2 GIVN Михаил Тихонович
+2 SURN Попов
+1 SEX M
+1 BIRT
+2 DATE 9 JUN 1905
+2 PLAC Москва
+1 DEAT
+2 DATE 28 JUL 1945
+2 PLAC Москва
+1 FAMS @F15@
+0 @I41@ INDI
+1 NAME Ульяна Яковлевна /Кузнецова/
+2 GIVN Ульяна Яковлевна
+2 SURN Кузнецова
+1 SEX F
+1 BIRT
+2 DATE 22 JAN 1914
+2 PLAC Сызрань, Симбирская губ.
+1 DEAT
+2 DATE 14 AUG 1963
+2 PLAC Сызрань, Симбирская губ.
+1 OCCU солдат
+1 FAMS @F16@
+0 @I42@ INDI
+1 NAME Ульяна Петровна /Смирнова/
+2 GIVN Ульяна Петровна
+2 SURN Смирнова
+1 SEX F
+1 BIRT
+2 DATE 20 JUN 1923
+2 PLAC Самара, Самарская губ.
+1 DEAT
+2 DATE 15 NOV 1983
+2 PLAC Самара, Самарская губ.
+1 FAMS @F17@
+0 @I43@ INDI
+1 NAME Михаил Дмитриевич /Петров/
+2 GIVN Михаил Дмитриевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 9 APR 1913
+2 PLAC Москва
+1 FAMC @F8@
+1 FAMS @F18@
+0 @I44@ INDI
+1 NAME Алексей Дмитриевич /Петров/
+2 GIVN Алексей Дмитриевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 23 AUG 1909
+2 PLAC Москва
+1 OCCU домохозяйка
+1 FAMC @F8@
+1 FAMS @F19@
+0 @I45@ INDI
+1 NAME Роман Дмитриевич /Петров/
+2 GIVN Роман Дмитриевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 26 OCT 1910
+2 PLAC Бугуруслан, Самарская губ.
+1 BAPM
+2 DATE 10 MAR 1910
+2 PLAC церковь Рождества Христова, с. Рождествено
+1 FAMC @F8@
+1 FAMS @F20@
+0 @I46@ INDI
+1 NAME Егор Дмитриевич /Петров/
+2 GIVN Егор Дмитриевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 8 FEB 1912
+2 PLAC Самара, Самарская губ.
+1 FAMC @F8@
+1 FAMS @F21@
+0 @I47@ INDI
+1 NAME Григорий Дмитриевич /Петров/
+2 GIVN Григорий Дмитриевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 4 AUG 1924
+2 PLAC Бугуруслан, Самарская губ.
+1 DEAT
+2 DATE 16 MAR 1960
+2 PLAC Бугуруслан, Самарская губ.
+1 FAMC @F8@
+1 FAMS @F22@
+0 @I48@ INDI
+1 NAME Ирина Алексеевна /Кузнецова/
+2 GIVN Ирина Алексеевна
+2 SURN Кузнецова
+1 SEX F
+1 BIRT
+2 DATE 17 MAY 1914
+2 PLAC Санкт-Петербург
+1 DEAT
+2 DATE 27 JUL 1954
+2 PLAC Санкт-Петербург
+1 FAMS @F18@
+0 @I49@ INDI
+1 NAME Агриппина Сергеевна /Иванова/
+2 GIVN Агриппина Сергеевна
+2 SURN Иванова
+1 SEX F
+1 BIRT
+2 DATE 8 AUG 1911
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 DEAT
+2 DATE 13 MAR 1973
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 OCCU солдат
+1 FAMS @F19@
+0 @I50@ INDI
+1 NAME Ульяна Фёдоровна /Иванова/
+2 GIVN Ульяна Фёдоровна
+2 SURN Иванова
+1 SEX F
+1 BIRT
+2 DATE 24 SEP 1911
+2 PLAC Казань, Казанская губ.
+1 DEAT
+2 DATE 9 FEB 1990
+2 PLAC Казань, Казанская губ.
+1 FAMS @F20@
+0 @I51@ INDI
+1 NAME Ольга Сергеевна /Соколова/
+2 GIVN Ольга Сергеевна
+2 SURN Соколова
+1 SEX F
+1 BIRT
+2 DATE 11 JUL 1912
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 DEAT
+2 DATE 9 SEP 1968
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+1 FAMS @F21@
+0 @I52@ INDI
+1 NAME Варвара Ильинична /Иванова/
+2 GIVN Варвара Ильинична
+2 SURN Иванова
+1 SEX F
+1 BIRT
+2 DATE 24 MAY 1924
+2 PLAC Бугуруслан, Самарская губ.
+1 BAPM
+2 DATE 19 OCT 1924
+2 PLAC церковь Николая Чудотворца, Сызрань
+1 DEAT
+2 DATE 15 MAR 1977
+2 PLAC Бугуруслан, Самарская губ.
+1 FAMS @F22@
+0 @I53@ INDI
+1 NAME Пётр Петрович /Петров/
+2 GIVN Пётр Петрович
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 11 JUN 1939
+2 PLAC Казань, Казанская губ.
+1 FAMC @F9@
+1 FAMS @F23@
+0 @I54@ INDI
+1 NAME Мария Петровна /Петрова/
+2 GIVN Мария Петровна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 11 AUG 1937
+2 PLAC Самара, Самарская губ.
+1 FAMC @F9@
+1 FAMS @F24@
+0 @I55@ INDI
+1 NAME Михаил Петрович /Петров/
+2 GIVN Михаил Петрович
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 19 APR 1943
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F9@
+1 FAMS @F25@
+0 @I56@ INDI
+1 NAME Ольга Петровна /Петрова/
+2 GIVN Ольга Петровна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 2 JUL 1941
+2 PLAC Казань, Казанская губ.
+1 FAMC @F9@
+0 @I57@ INDI
+1 NAME Анна Павловна /Иванова/
+2 GIVN Анна Павловна
+2 SURN Иванова
+1 SEX F
+1 BIRT
+2 DATE 13 JUL 1941
+2 PLAC Казань, Казанская губ.
+1 DEAT
+2 DATE 5 NOV 2015
+2 PLAC Казань, Казанская губ.
+1 FAMS @F23@
+0 @I58@ INDI
+1 NAME Павел Петрович /Смирнов/
+2 GIVN Павел Петрович
+2 SURN Смирнов
+1 SEX M
+1 BIRT
+2 DATE 5 JAN 1937
+2 PLAC Сызрань, Симбирская губ.
+1 DEAT
+2 DATE 11 OCT 1999
+2 PLAC Сызрань, Симбирская губ.
+1 FAMS @F24@
+0 @I59@ INDI
+1 NAME Ульяна Егоровна /Кузнецова/
+2 GIVN Ульяна Егоровна
+2 SURN Кузнецова
+1 SEX F
+1 BIRT
+2 DATE 4 AUG 1947
+2 PLAC с. Красный Яр, Самарская губ.
+1 DEAT
+2 DATE 1 AUG 2015
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMS @F25@
+0 @I60@ INDI
+1 NAME Михаил Дмитриевич /Морозов/
+2 GIVN Михаил Дмитриевич
+2 SURN Морозов
+1 SEX M
+1 BIRT
+2 DATE 28 JUL 1935
+2 PLAC Самара, Самарская губ.
+1 OCCU учитель
+1 FAMC @F10@
+1 FAMS @F26@
+0 @I61@ INDI
+1 NAME Прасковья Дмитриевна /Морозова/
+2 GIVN Прасковья Дмитриевна
+2 SURN Морозова
+1 SEX F
+1 BIRT
+2 DATE 11 MAY 1947
+2 PLAC Самара, Самарская губ.
+1 DEAT
+2 DATE 21 JUL 1980
+2 PLAC Самара, Самарская губ.
+1 OCCU купец
+1 FAMC @F10@
+1 FAMS @F27@
+0 @I62@ INDI
+1 NAME Яков Дмитриевич /Морозов/
+2 GIVN Яков Дмитриевич
+2 SURN Морозов
+1 SEX M
+1 BIRT
+2 DATE 28 NOV 1939
+2 PLAC Казань, Казанская губ.
+1 DEAT
+2 DATE 21 JUN 2015
+2 PLAC Казань, Казанская губ.
+1 FAMC @F10@
+1 FAMS @F28@
+0 @I63@ INDI
+1 NAME Прасковья Васильевна /Волкова/
+2 GIVN Прасковья Васильевна
+2 SURN Волкова
+1 SEX F
+1 BIRT
+2 DATE 28 AUG 1939
+2 PLAC Сызрань, Симбирская губ.
+1 DEAT
+2 DATE 3 OCT 1980
+2 PLAC Сызрань, Симбирская губ.
+1 FAMS @F26@
+0 @I64@ INDI
+1 NAME Дмитрий Павлович /Волков/
+2 GIVN Дмитрий Павлович
+2 SURN Волков
+1 SEX M
+1 BIRT
+2 DATE 10 NOV 1945
+2 PLAC Казань, Казанская губ.
+1 DEAT
+2 DATE 3 DEC 2015
+2 PLAC Казань, Казанская губ.
+1 FAMS @F27@
+0 @I65@ INDI
+1 NAME Ирина Ивановна /Волкова/
+2 GIVN Ирина Ивановна
+2 SURN Волкова
+1 SEX F
+1 BIRT
+2 DATE 25 FEB 1941
+2 PLAC Симбирск, Симбирская губ.
+1 DEAT
+2 DATE 15 FEB 1988
+2 PLAC Симбирск, Симбирская губ.
+1 OCCU купец
+1 FAMS @F28@
+0 @I66@ INDI
+1 NAME Надежда Павловна /Петрова/
+2 GIVN Надежда Павловна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 2 JAN 1944
+2 PLAC Самара, Самарская губ.
+1 OCCU купец
+1 FAMC @F11@
+0 @I67@ INDI
+1 NAME Пелагея Павловна /Петрова/
+2 GIVN Пелагея Павловна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 14 JUN 1946
+2 PLAC Самара, Самарская губ.
+1 BAPM
+2 DATE 14 SEP 1946
+2 PLAC Казанский собор, Самара
+1 DEAT
+2 DATE 6 MAR 1990
+2 PLAC Самара, Самарская губ.
+1 OCCU учитель
+1 FAMC @F11@
+0 @I68@ INDI
+1 NAME Егор Павлович /Петров/
+2 GIVN Егор Павлович
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 22 OCT 1950
+2 PLAC Самара, Самарская губ.
+1 BAPM
+2 DATE 5 OCT 1950
+2 PLAC Казанский собор, Самара
+1 FAMC @F11@
+1 FAMS @F29@
+0 @I69@ INDI
+1 NAME Екатерина Павловна /Петрова/
+2 GIVN Екатерина Павловна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 15 MAY 1951
+2 PLAC Самара, Самарская губ.
+1 BAPM
+2 DATE 26 JAN 1951
+2 PLAC церковь Николая Чудотворца, Сызрань
+1 DEAT
+2 DATE 22 MAY 2013
+2 PLAC Самара, Самарская губ.
+1 FAMC @F11@
+0 @I70@ INDI
+1 NAME Варвара Егоровна /Кузнецова/
+2 GIVN Варвара Егоровна
+2 SURN Кузнецова
+1 SEX F
+1 BIRT
+2 DATE 15 FEB 1952
+2 PLAC Москва
+1 DEAT
+2 DATE 10 OCT 2012
+2 PLAC Москва
+1 FAMS @F29@
+0 @I71@ INDI
+1 NAME Михаил Павлович /Петров/
+2 GIVN Михаил Павлович
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 23 JUL 1941
+2 PLAC Самара, Самарская губ.
+1 BAPM
+2 DATE 7 MAY 1941
+2 PLAC церковь Николая Чудотворца, Сызрань
+1 DEAT
+2 DATE 4 AUG 1961
+2 PLAC Самара, Самарская губ.
+1 FAMC @F12@
+1 FAMS @F30@
+0 @I72@ INDI
+1 NAME Надежда Павловна /Петрова/
+2 GIVN Надежда Павловна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 12 OCT 1940
+2 PLAC Самара, Самарская губ.
+1 DEAT
+2 DATE 10 DEC 2015
+2 PLAC Самара, Самарская губ.
+1 OCCU домохозяйка
+1 FAMC @F12@
+1 FAMS @F31@
+0 @I73@ INDI
+1 NAME Яков Павлович /Петров/
+2 GIVN Яков Павлович
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 9 JUL 1947
+2 PLAC Сызрань, Симбирская губ.
+1 BAPM
+2 DATE 25 NOV 1947
+2 PLAC церковь Рождества Христова, с. Рождествено
+1 FAMC @F12@
+1 FAMS @F32@
+0 @I74@ INDI
+1 NAME Дарья Григорьевна /Морозова/
+2 GIVN Дарья Григорьевна
+2 SURN Морозова
+1 SEX F
+1 BIRT
+2 DATE 16 DEC 1944
+2 PLAC Сызрань, Симбирская губ.
+1 DEAT
+2 DATE 25 MAY 1989
+2 PLAC Сызрань, Симбирская губ.
+1 FAMS @F30@
+0 @I75@ INDI
+1 NAME Иван Петрович /Иванов/
+2 GIVN Иван Петрович
+2 SURN Иванов
+1 SEX M
+1 BIRT
+2 DATE 26 OCT 1939
+2 PLAC Санкт-Петербург
+1 DEAT
+2 DATE 7 NOV 1994
+2 PLAC Санкт-Петербург
+1 FAMS @F31@
+0 @I76@ INDI
+1 NAME Екатерина Тихоновна /Морозова/
+2 GIVN Екатерина Тихоновна
+2 SURN Морозова
+1 SEX F
+1 BIRT
+2 DATE 25 NOV 1949
+2 PLAC Москва
+1 DEAT
+2 DATE 22 NOV 2015
+2 PLAC Москва
+1 FAMS @F32@
+0 @I77@ INDI
+1 NAME Николай Иванович /Петров/
+2 GIVN Николай Иванович
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 4 NOV 1935
+2 PLAC с. Красный Яр, Самарская губ.
+1 DEAT
+2 DATE 2 NOV 2015
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F13@
+0 @I78@ INDI
+1 NAME Прасковья Ивановна /Петрова/
+2 GIVN Прасковья Ивановна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 2 AUG 1945
+2 PLAC с. Красный Яр, Самарская губ.
+1 DEAT
+2 DATE 5 DEC 2015
+2 PLAC с. Красный Яр, Самарская губ.
+1 OCCU купец
+1 FAMC @F13@
+0 @I79@ INDI
+1 NAME Илья Иванович /Петров/
+2 GIVN Илья Иванович
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 24 JUN 1947
+2 PLAC Самара, Самарская губ.
+1 FAMC @F13@
+1 FAMS @F33@
+0 @I80@ INDI
+1 NAME Ульяна Степановна /Соколова/
+2 GIVN Ульяна Степановна
+2 SURN Соколова
+1 SEX F
+1 BIRT
+2 DATE 12 SEP 1948
+2 PLAC Санкт-Петербург
+1 DEAT
+2 DATE 27 MAY 1998
+2 PLAC Санкт-Петербург
+1 OCCU учитель
+1 FAMS @F33@
+0 @I81@ INDI
+1 NAME Дмитрий Егорович /Петров/
+2 GIVN Дмитрий Егорович
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 24 MAY 1945
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F14@
+1 FAMS @F34@
+0 @I82@ INDI
+1 NAME Варвара Егоровна /Петрова/
+2 GIVN Варвара Егоровна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 3 AUG 1938
+2 PLAC Санкт-Петербург
+1 BAPM
+2 DATE 28 APR 1938
+2 PLAC церковь Николая Чудотворца, Сызрань
+1 DEAT
+2 DATE 12 SEP 1998
+2 PLAC Санкт-Петербург
+1 OCCU учитель
+1 FAMC @F14@
+1 FAMS @F35@
+0 @I83@ INDI
+1 NAME Сергей Егорович /Петров/
+2 GIVN Сергей Егорович
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 9 JAN 1940
+2 PLAC Санкт-Петербург
+1 DEAT
+2 DATE 12 AUG 1979
+2 PLAC Санкт-Петербург
+1 FAMC @F14@
+1 FAMS @F36@
+0 @I84@ INDI
+1 NAME Надежда Егоровна /Петрова/
+2 GIVN Надежда Егоровна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 9 NOV 1942
+2 PLAC с. Красный Яр, Самарская губ.
+1 DEAT
+2 DATE 12 NOV 2015
+2 PLAC с. Красный Яр, Самарская губ.
+1 OCCU мещанин
+1 FAMC @F14@
+0 @I85@ INDI
+1 NAME Надежда Тихоновна /Иванова/
+2 GIVN Надежда Тихоновна
+2 SURN Иванова
+1 SEX F
+1 BIRT
+2 DATE 1 AUG 1949
+2 PLAC Самара, Самарская губ.
+1 DEAT
+2 DATE 11 SEP 2015
+2 PLAC Самара, Самарская губ.
+1 FAMS @F34@
+0 @I86@ INDI
+1 NAME Тихон Егорович /Кузнецов/
+2 GIVN Тихон Егорович
+2 SURN Кузнецов
+1 SEX M
+1 BIRT
+2 DATE 21 APR 1938
+2 PLAC Казань, Казанская губ.
+1 BAPM
+2 DATE 23 AUG 1938
+2 PLAC Вознесенский собор, Самара
+1 DEAT
+2 DATE 14 NOV 2012
+2 PLAC Казань, Казанская губ.
+1 OCCU крестьянин
+1 FAMS @F35@
+0 @I87@ INDI
+1 NAME Клавдия Ивановна /Кузнецова/
+2 GIVN Клавдия Ивановна
+2 SURN Кузнецова
+1 SEX F
+1 BIRT
+2 DATE 10 JAN 1941
+2 PLAC Бугуруслан, Самарская губ.
+1 DEAT
+2 DATE 4 FEB 2005
+2 PLAC Бугуруслан, Самарская губ.
+1 FAMS @F36@
+0 @I88@ INDI
+1 NAME Тимофей Михайлович /Попов/
+2 GIVN Тимофей Михайлович
+2 SURN Попов
+1 SEX M
+1 BIRT
+2 DATE 5 SEP 1944
+2 PLAC Москва
+1 FAMC @F15@
+1 FAMS @F37@
+0 @I89@ INDI
+1 NAME Мария Михайловна /Попова/
+2 GIVN Мария Михайловна
+2 SURN Попова
+1 SEX F
+1 BIRT
+2 DATE 23 DEC 1947
+2 PLAC Москва
+1 FAMC @F15@
+0 @I90@ INDI
+1 NAME Наталья Михайловна /Попова/
+2 GIVN Наталья Михайловна
+2 SURN Попова
+1 SEX F
+1 BIRT
+2 DATE 24 DEC 1946
+2 PLAC Москва
+1 BAPM
+2 DATE 21 JUL 1946
+2 PLAC церковь Рождества Христова, с. Рождествено
+1 DEAT
+2 DATE 20 AUG 2007
+2 PLAC Москва
+1 FAMC @F15@
+0 @I91@ INDI
+1 NAME Ирина Михайловна /Попова/
+2 GIVN Ирина Михайловна
+2 SURN Попова
+1 SEX F
+1 BIRT
+2 DATE 2 MAY 1946
+2 PLAC с. Красный Яр, Самарская губ.
+1 DEAT
+2 DATE 15 APR 2015
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F15@
+1 FAMS @F38@
+0 @I92@ INDI
+1 NAME Яков Михайлович /Попов/
+2 GIVN Яков Михайлович
+2 SURN Попов
+1 SEX M
+1 BIRT
+2 DATE 28 APR 1944
+2 PLAC Москва
+1 FAMC @F15@
+1 FAMS @F39@
+0 @I93@ INDI
+1 NAME Елена Петровна /Кузнецова/
+2 GIVN Елена Петровна
+2 SURN Кузнецова
+1 SEX F
+1 BIRT
+2 DATE 18 JUN 1943
+2 PLAC Сызрань, Симбирская губ.
+1 DEAT
+2 DATE 12 NOV 1984
+2 PLAC Сызрань, Симбирская губ.
+1 OCCU купец
+1 FAMS @F37@
+0 @I94@ INDI
+1 NAME Николай Романович /Попов/
+2 GIVN Николай Романович
+2 SURN Попов
+1 SEX M
+1 BIRT
+2 DATE 4 APR 1949
+2 PLAC Санкт-Петербург
+1 DEAT
+2 DATE 3 AUG 2002
+2 PLAC Санкт-Петербург
+1 FAMS @F38@
+0 @I95@ INDI
+1 NAME Дарья Николаевна /Иванова/
+2 GIVN Дарья Николаевна
+2 SURN Иванова
+1 SEX F
+1 BIRT
+2 DATE 21 NOV 1946
+2 PLAC Симбирск, Симбирская губ.
+1 DEAT
+2 DATE 2 JAN 1996
+2 PLAC Симбирск, Симбирская губ.
+1 FAMS @F39@
+0 @I96@ INDI
+1 NAME Тихон Дмитриевич /Петров/
+2 GIVN Тихон Дмитриевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 5 APR 1944
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F16@
+1 FAMS @F40@
+0 @I97@ INDI
+1 NAME Прасковья Дмитриевна /Петрова/
+2 GIVN Прасковья Дмитриевна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 7 SEP 1946
+2 PLAC с. Красный Яр, Самарская губ.
+1 FAMC @F16@
+0 @I98@ INDI
+1 NAME Ольга Романовна /Морозова/
+2 GIVN Ольга Романовна
+2 SURN Морозова
+1 SEX F
+1 BIRT
+2 DATE 11 APR 1946
+2 PLAC Бугуруслан, Самарская губ.
+1 DEAT
+2 DATE 1 OCT 1988
+2 PLAC Бугуруслан, Самарская губ.
+1 FAMS @F40@
+0 @I99@ INDI
+1 NAME Кузьма Николаевич /Петров/
+2 GIVN Кузьма Николаевич
+2 SURN Петров
+1 SEX M
+1 BIRT
+2 DATE 5 MAR 1936
+2 PLAC Самара, Самарская губ.
+1 DEAT
+2 DATE 4 MAR 2009
+2 PLAC Самара, Самарская губ.
+1 FAMC @F17@
+0 @I100@ INDI
+1 NAME Надежда Николаевна /Петрова/
+2 GIVN Надежда Николаевна
+2 SURN Петрова
+1 SEX F
+1 BIRT
+2 DATE 5 JAN 1938
+2 PLAC Самара, Самарская губ.
+1 BAPM
+2 DATE 19 APR 1938
+2 PLAC Вознесенский собор, Самара
+1 OCCU купец
+1 FAMC @F17@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I3@
+1 CHIL @I4@
+1 MARR
+2 DATE 5 JAN 1842
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+0 @F2@ FAM
+1 HUSB @I5@
+1 WIFE @I3@
+1 CHIL @I7@
+1 CHIL @I8@
+1 CHIL @I9@
+1 CHIL @I10@
+1 MARR
+2 DATE 4 SEP 1876
+2 PLAC с. Рождествено, Самарский уезд, Самарская губ.
+0 @F3@ FAM
+1 HUSB @I6@
+1 WIFE @I4@
+1 CHIL @I14@
+1 CHIL @I15@
+1 CHIL @I16@
+1 MARR
+2 DATE 15 AUG 1881
+2 PLAC с. Красный Яр, Самарская губ.
+0 @F4@ FAM
+1 HUSB @I7@
+1 WIFE @I11@
+1 CHIL @I19@
+1 CHIL @I20@
+1 CHIL @I21@
+1 MARR
+2 DATE 19 SEP 1913
+2 PLAC Казанский собор, Самара
+0 @F5@ FAM
+1 HUSB @I12@
+1 WIFE @I8@
+1 CHIL @I24@
+1 CHIL @I25@
+1 CHIL @I26@
+1 CHIL @I27@
+1 MARR
+2 DATE 2 OCT 1906
+2 PLAC Самара, Самарская губ.
+0 @F6@ FAM
+1 HUSB @I9@
+1 WIFE @I13@
+1 CHIL @I29@
+1 CHIL @I30@
+1 CHIL @I31@
+1 MARR
+2 DATE 17 NOV 1915
+2 PLAC церковь Рождества Христова, с. Рождествено
+0 @F7@ FAM
+1 HUSB @I14@
+1 WIFE @I17@
+1 CHIL @I34@
+1 CHIL @I35@
+1 CHIL @I36@
+1 CHIL @I37@
+1 CHIL @I38@
+1 MARR
+2 DATE 16 JAN 1902
+2 PLAC с. Красный Яр, Самарская губ.
+0 @F8@ FAM
+1 HUSB @I16@
+1 WIFE @I18@
+1 CHIL @I43@
+1 CHIL @I44@
+1 CHIL @I45@
+1 CHIL @I46@
+1 CHIL @I47@
+1 MARR
+2 DATE 22 JUL 1908
+2 PLAC церковь Николая Чудотворца, Сызрань
+0 @F9@ FAM
+1 HUSB @I19@
+1 WIFE @I22@
+1 CHIL @I53@
+1 CHIL @I54@
+1 CHIL @I55@
+1 CHIL @I56@
+1 MARR
+2 DATE 3 FEB 1928
+2 PLAC Казанский собор, Самара
+0 @F10@ FAM
+1 HUSB @I23@
+1 WIFE @I20@
+1 CHIL @I60@
+1 CHIL @I61@
+1 CHIL @I62@
+1 MARR
+2 DATE 5 FEB 1934
+2 PLAC Вознесенский собор, Самара
+0 @F11@ FAM
+1 HUSB @I26@
+1 WIFE @I28@
+1 CHIL @I66@
+1 CHIL @I67@
+1 CHIL @I68@
+1 CHIL @I69@
+1 MARR
+2 DATE 20 JUL 1936
+2 PLAC церковь Николая Чудотворца, Сызрань
+0 @F12@ FAM
+1 HUSB @I29@
+1 WIFE @I32@
+1 CHIL @I71@
+1 CHIL @I72@
+1 CHIL @I73@
+1 MARR
+2 DATE 20 SEP 1935
+2 PLAC церковь Рождества Христова, с. Рождествено
+0 @F13@ FAM
+1 HUSB @I31@
+1 WIFE @I33@
+1 CHIL @I77@
+1 CHIL @I78@
+1 CHIL @I79@
+1 MARR
+2 DATE 21 NOV 1939
+2 PLAC с. Красный Яр, Самарская губ.
+0 @F14@ FAM
+1 HUSB @I34@
+1 WIFE @I39@
+1 CHIL @I81@
+1 CHIL @I82@
+1 CHIL @I83@
+1 CHIL @I84@
+1 MARR
+2 DATE 24 SEP 1933
+2 PLAC Самара, Самарская губ.
+0 @F15@ FAM
+1 HUSB @I40@
+1 WIFE @I35@
+1 CHIL @I88@
+1 CHIL @I89@
+1 CHIL @I90@
+1 CHIL @I91@
+1 CHIL @I92@
+1 MARR
+2 DATE 15 JUL 1931
+2 PLAC с. Красный Яр, Самарская губ.
+0 @F16@ FAM
+1 HUSB @I37@
+1 WIFE @I41@
+1 CHIL @I96@
+1 CHIL @I97@
+1 MARR
+2 DATE 11 JUL 1937
+2 PLAC с. Красный Яр, Самарская губ.
+0 @F17@ FAM
+1 HUSB @I38@
+1 WIFE @I42@
+1 CHIL @I99@
+1 CHIL @I100@
+1 MARR
+2 DATE 14 JUL 1941
+2 PLAC с. Красный Яр, Самарская губ.
+0 @F18@ FAM
+1 HUSB @I43@
+1 WIFE @I48@
+1 MARR
+2 DATE 14 JUN 1934
+2 PLAC Вознесенский собор, Самара
+0 @F19@ FAM
+1 HUSB @I44@
+1 WIFE @I49@
+1 MARR
+2 DATE 5 JUN 1932
+2 PLAC Москва
+0 @F20@ FAM
+1 HUSB @I45@
+1 WIFE @I50@
+1 MARR
+2 DATE 3 AUG 1930
+2 PLAC церковь Рождества Христова, с. Рождествено
+0 @F21@ FAM
+1 HUSB @I46@
+1 WIFE @I51@
+1 MARR
+2 DATE 14 FEB 1933
+2 PLAC Вознесенский собор, Самара
+0 @F22@ FAM
+1 HUSB @I47@
+1 WIFE @I52@
+1 MARR
+2 DATE 18 MAR 1947
+2 PLAC Вознесенский собор, Самара
+0 @F23@ FAM
+1 HUSB @I53@
+1 WIFE @I57@
+1 MARR
+2 DATE 4 NOV 1961
+2 PLAC церковь Николая Чудотворца, Сызрань
+0 @F24@ FAM
+1 HUSB @I58@
+1 WIFE @I54@
+1 MARR
+2 DATE 2 DEC 1960
+2 PLAC Самара, Самарская губ.
+0 @F25@ FAM
+1 HUSB @I55@
+1 WIFE @I59@
+1 MARR
+2 DATE 10 OCT 1966
+2 PLAC Казанский собор, Самара
+0 @F26@ FAM
+1 HUSB @I60@
+1 WIFE @I63@
+1 MARR
+2 DATE 22 MAR 1961
+2 PLAC церковь Рождества Христова, с. Рождествено
+0 @F27@ FAM
+1 HUSB @I64@
+1 WIFE @I61@
+1 MARR
+2 DATE 28 JUN 1973
+2 PLAC Самара, Самарская губ.
+0 @F28@ FAM
+1 HUSB @I62@
+1 WIFE @I65@
+1 MARR
+2 DATE 25 FEB 1961
+2 PLAC Казанский собор, Самара
+0 @F29@ FAM
+1 HUSB @I68@
+1 WIFE @I70@
+1 MARR
+2 DATE 28 JUL 1974
+2 PLAC Самара, Самарская губ.
+0 @F30@ FAM
+1 HUSB @I71@
+1 WIFE @I74@
+1 MARR
+2 DATE 20 OCT 1965
+2 PLAC Самара, Самарская губ.
+0 @F31@ FAM
+1 HUSB @I75@
+1 WIFE @I72@
+1 MARR
+2 DATE 1 SEP 1961
+2 PLAC Самара, Самарская губ.
+0 @F32@ FAM
+1 HUSB @I73@
+1 WIFE @I76@
+1 MARR
+2 DATE 27 NOV 1970
+2 PLAC Сызрань, Симбирская губ.
+0 @F33@ FAM
+1 HUSB @I79@
+1 WIFE @I80@
+1 MARR
+2 DATE 6 JAN 1974
+2 PLAC Вознесенский собор, Самара
+0 @F34@ FAM
+1 HUSB @I81@
+1 WIFE @I85@
+1 MARR
+2 DATE 12 JUN 1971
+2 PLAC Казанский собор, Самара
+0 @F35@ FAM
+1 HUSB @I86@
+1 WIFE @I82@
+1 MARR
+2 DATE 22 OCT 1961
+2 PLAC Казанский собор, Самара
+0 @F36@ FAM
+1 HUSB @I83@
+1 WIFE @I87@
+1 MARR
+2 DATE 21 DEC 1966
+2 PLAC Санкт-Петербург
+0 @F37@ FAM
+1 HUSB @I88@
+1 WIFE @I93@
+1 MARR
+2 DATE 24 FEB 1967
+2 PLAC церковь Николая Чудотворца, Сызрань
+0 @F38@ FAM
+1 HUSB @I94@
+1 WIFE @I91@
+1 MARR
+2 DATE 15 JUL 1970
+2 PLAC Вознесенский собор, Самара
+0 @F39@ FAM
+1 HUSB @I92@
+1 WIFE @I95@
+1 MARR
+2 DATE 24 MAY 1965
+2 PLAC церковь Рождества Христова, с. Рождествено
+0 @F40@ FAM
+1 HUSB @I96@
+1 WIFE @I98@
+1 MARR
+2 DATE 5 JAN 1972
+2 PLAC церковь Рождества Христова, с. Рождествено
+0 TRLR

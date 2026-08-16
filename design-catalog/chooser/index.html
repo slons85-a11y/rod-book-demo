@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Книга рода — выбор оформления</title>
+  <link rel="stylesheet" href="chooser.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="studio-head">
+      <div>
+        <p class="kicker">Справочник под заказ</p>
+        <h1>Выбор оформления книги рода</h1>
+        <p>Откройте этот файл двойным щелчком — интернет не нужен. Сравните четыре направления, при желании подберите цвета, шрифты и плотность отдельно. Готовый текст скопируйте в письмо.</p>
+      </div>
+    </header>
+
+    <p class="section-label">Четыре направления</p>
+    <div id="directions" class="directions"></div>
+
+    <div class="studio-grid">
+      <div class="pickers">
+        <section>
+          <p class="section-label">1. Настроение</p>
+          <div id="moods" class="grid-moods"></div>
+        </section>
+        <section>
+          <p class="section-label">2. Цвета</p>
+          <div id="palettes" class="grid-palettes"></div>
+        </section>
+        <section>
+          <p class="section-label">3. Шрифты</p>
+          <div id="typefaces" class="grid-type"></div>
+        </section>
+        <section>
+          <p class="section-label">4. Плотность</p>
+          <div id="densities" class="grid-dens"></div>
+        </section>
+        <section class="notes">
+          <label for="notes">Пожелания (необязательно)</label>
+          <textarea id="notes" placeholder="Например: меньше золота, заголовки спокойнее, плотность как справочник — род большой."></textarea>
+        </section>
+        <div class="actions">
+          <button type="button" class="btn" id="btn-copy">Скопировать текст</button>
+        </div>
+        <p class="status-line" id="status" role="status"></p>
+      </div>
+
+      <aside class="preview-col">
+        <p class="section-label">Образец страницы</p>
+        <div class="preview-shell">
+          <div class="preview" id="preview">
+            <div class="preview-top">
+              <span class="preview-brand">Книга рода</span>
+              <span class="preview-nav">Люди · Семьи · Лента</span>
+            </div>
+            <h2>Ивановы</h2>
+            <p class="lead">Образец страницы, чтобы сравнить оформление. Иван Петров, Самара — вымышленные подписи, не ваш род.</p>
+            <div class="people">
+              <article class="person">
+                <strong>Иван Петров</strong>
+                <div class="meta">1912–1988 · Самара</div>
+                <p>Слесарь. Снимок у ворот, лето 1964.</p>
+              </article>
+              <article class="person">
+                <strong>Мария Соколова</strong>
+                <div class="meta">1915–1994 · Самара</div>
+                <p>Учительница. Подпись на обороте открытки.</p>
+              </article>
+            </div>
+            <ul class="preview-list">
+              <li><span>Алексей Иванов</span><span class="meta">1939–2011</span></li>
+              <li><span>Елена Иванова</span><span class="meta">1942 —</span></li>
+              <li><span>Куйбышев, переезд</span><span class="meta">1958</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="preview-note">Это не ваша семья — только пример, чтобы выбрать стиль.</p>
+
+        <div class="output">
+          <label for="out-letter">Текст для письма</label>
+          <textarea id="out-letter" readonly></textarea>
+        </div>
+      </aside>
+    </div>
+  </div>
+  <noscript>
+    <p>Чтобы листать образцы и скопировать выбор, в браузере должен быть включён JavaScript.</p>
+  </noscript>
+  <script src="catalog.js"></script>
+  <script src="chooser.js"></script>
+</body>
+</html>

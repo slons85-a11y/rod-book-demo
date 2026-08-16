@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Handoff",
+  "title": "Handoff",
+  "type": "object",
+  "required": ["from", "to", "artifact_path", "done_criteria"],
+  "properties": {
+    "from": { "type": "string" },
+    "to": { "type": "string" },
+    "artifact_path": { "type": "string" },
+    "done_criteria": { "type": "string" },
+    "notes": { "type": "string" }
+  }
+}

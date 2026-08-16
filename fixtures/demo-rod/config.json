@@ -1,0 +1,11 @@
+{
+  "fixture_id": "demo-rod",
+  "gedcom": "demo-rod.ged",
+  "title": "Род Петровых (демо)",
+  "root_person_id": "I53",
+  "root_note": "Пётр Петрович Петров",
+  "max_people": 100,
+  "include_spouses": true,
+  "source_url": "local:tools/generate_demo_rod_gedcom.py",
+  "notes": "Вымышленный кириллический род для презентаций русскоязычным клиентам"
+}

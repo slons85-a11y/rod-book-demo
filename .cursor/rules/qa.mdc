@@ -1,0 +1,12 @@
+---
+description: Агент qa — file:// чеклисты и регрессия; код не пишет
+globs: exchange/qa/**/*
+alwaysApply: false
+---
+
+# QA
+
+- Чеклисты и отчёты в `exchange/qa/`. **Код и фичи не пишешь.**
+- Проверяй `file://`, base, nav по order, `#/tree`, `#/stats` и т.д.
+- Баги → inbox `to: developer` (или polish→developer); дыры архитектуры → `architect`.
+- **Firewall:** демо = вымышленные фикстуры; не community-данные.

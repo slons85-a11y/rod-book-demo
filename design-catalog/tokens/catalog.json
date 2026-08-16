@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "updated": "2026-08-16",
+  "directions": [
+    {
+      "id": "dir-usadba",
+      "title_ru": "Усадебный том",
+      "when_to_choose": "Дом, достоинство, кремовая бумага и зелёный переплёт.",
+      "mood_id": "usadba",
+      "palette_id": "manor-ink",
+      "typeface_id": "para-usadba",
+      "density_id": "kniga"
+    },
+    {
+      "id": "dir-arhiv",
+      "title_ru": "Архивная опись",
+      "when_to_choose": "Документ и картотека: лён, машинка, плотный список.",
+      "mood_id": "arhiv",
+      "palette_id": "archive-linen",
+      "typeface_id": "mashinka-arhiv",
+      "density_id": "spravochnik"
+    },
+    {
+      "id": "dir-albom",
+      "title_ru": "Альбом поколений",
+      "when_to_choose": "Домашний альбом: бордо, подписи, книжный набор.",
+      "mood_id": "albom",
+      "palette_id": "soviet-album",
+      "typeface_id": "serif-kniga",
+      "density_id": "kniga"
+    },
+    {
+      "id": "dir-svetlyi",
+      "title_ru": "Светлая книга",
+      "when_to_choose": "Современный том без музея: соль, гротеск, воздух.",
+      "mood_id": "svetlyi-tom",
+      "palette_id": "salt-paper",
+      "typeface_id": "sans-spravochnik",
+      "density_id": "vozduh"
+    }
+  ]
+}

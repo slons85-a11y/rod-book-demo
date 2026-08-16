@@ -1,0 +1,14 @@
+{
+  "id": "vozduh",
+  "title_ru": "Воздух",
+  "when_to_choose": "Крупный набор, широкие поля, мало пунктов на экране. Книга для медленного чтения, не для сверки сотен имён сразу.",
+  "css": {
+    "--preview-pad": "2.15rem",
+    "--preview-title": "2.05rem",
+    "--preview-lead": "1.12rem",
+    "--preview-gap": "1.25rem",
+    "--preview-card-pad": "1.15rem",
+    "--preview-list": "1.02rem",
+    "--preview-meta": "0.82rem"
+  }
+}

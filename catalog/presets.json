@@ -1,0 +1,66 @@
+{
+  "presets": [
+    {
+      "id": "starter",
+      "title": "Каталог рода",
+      "target_price_rub": 25000,
+      "blocks": [
+        { "id": "base_bundle" },
+        { "id": "home" },
+        { "id": "people_index" },
+        { "id": "person_card" },
+        { "id": "search" },
+        { "id": "families" },
+        { "id": "tree" },
+        { "id": "places" },
+        { "id": "media" }
+      ],
+      "notes": "Витринный якорь ~25 000 ₽; фактическая сумма quote может отличаться — калибровка после пилотов"
+    },
+    {
+      "id": "standard",
+      "title": "Книга рода",
+      "target_price_rub": 70000,
+      "blocks": [
+        { "id": "base_bundle" },
+        { "id": "home" },
+        { "id": "people_index" },
+        { "id": "person_card" },
+        { "id": "search" },
+        { "id": "families" },
+        { "id": "tree" },
+        { "id": "places" },
+        { "id": "media" },
+        { "id": "timeline" },
+        { "id": "events" },
+        { "id": "stats" },
+        { "id": "editorial_person", "params": { "count": 12 } }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "Наследие",
+      "target_price_rub": 150000,
+      "blocks": [
+        { "id": "base_bundle" },
+        { "id": "home" },
+        { "id": "people_index" },
+        { "id": "person_card" },
+        { "id": "search" },
+        { "id": "families" },
+        { "id": "tree" },
+        { "id": "places" },
+        { "id": "media" },
+        { "id": "timeline" },
+        { "id": "events" },
+        { "id": "stats" },
+        { "id": "records" },
+        { "id": "map" },
+        { "id": "paths" },
+        { "id": "churches" },
+        { "id": "editorial_person", "params": { "count": 28 } },
+        { "id": "editorial_places", "params": { "count": 5 } }
+      ]
+    }
+  ]
+}

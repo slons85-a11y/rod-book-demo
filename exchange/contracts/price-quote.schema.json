@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "PriceQuote",
+  "title": "PriceQuote",
+  "type": "object",
+  "required": ["currency", "total_rub", "lines"],
+  "properties": {
+    "currency": { "type": "string" },
+    "total_rub": { "type": "number" },
+    "effort_hours_total": { "type": "number" },
+    "lines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["block_id", "amount_rub"],
+        "properties": {
+          "block_id": { "type": "string" },
+          "title": { "type": "string" },
+          "amount_rub": { "type": "number" },
+          "effort_hours": { "type": "number" },
+          "note": { "type": "string" }
+        }
+      }
+    }
+  }
+}

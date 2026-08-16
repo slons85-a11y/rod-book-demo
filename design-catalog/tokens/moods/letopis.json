@@ -1,0 +1,9 @@
+{
+  "id": "letopis",
+  "title_ru": "Летопись",
+  "when_to_choose": "От века к веку: торжественно и собранно. Для заказчика, который говорит «это история рода», а не «семейный сайт».",
+  "metaphor": "Хроника, набор крупным заголовком, мало украшений.",
+  "suggested_palette_ids": ["northern-slate", "manor-ink"],
+  "suggested_typeface_ids": ["serif-kniga", "sans-spravochnik"],
+  "suggested_density_ids": ["kniga", "spravochnik"]
+}

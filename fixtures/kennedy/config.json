@@ -1,0 +1,10 @@
+{
+  "fixture_id": "kennedy",
+  "gedcom": "kennedy.ged",
+  "title": "Семья Кеннеди (демо)",
+  "root_person_id": "I104",
+  "root_note": "John Fitzgerald Kennedy",
+  "max_people": 100,
+  "include_spouses": true,
+  "source_url": "https://github.com/D-Jeffrey/gedcom-samples/tree/main/sample-kennedy"
+}

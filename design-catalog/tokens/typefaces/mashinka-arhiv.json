@@ -1,0 +1,16 @@
+{
+  "id": "mashinka-arhiv",
+  "title_ru": "Машинка и архив",
+  "when_to_choose": "Заголовок — книжная антиква; подписи, даты и «инвентарные» строки — моноширинные, как картотека. Для настроения архива, не для всей книги целиком мелким Courier.",
+  "offline": true,
+  "internet_required": false,
+  "css": {
+    "--font-display": "Constantia, Cambria, Georgia, serif",
+    "--font-body": "Georgia, Cambria, \"Times New Roman\", serif",
+    "--font-meta": "Consolas, \"Courier New\", monospace"
+  },
+  "display_stack": "Constantia, Cambria, Georgia, serif",
+  "body_stack": "Georgia, Cambria, Times New Roman, serif",
+  "meta_stack": "Consolas, Courier New, monospace",
+  "notes": "Мета-строки (даты, места, id) в превью chooser набираются --font-meta."
+}

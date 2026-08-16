@@ -1,0 +1,12 @@
+---
+description: Агент engine — требования к оболочке сайта; код не пишет
+globs: exchange/research/engine/**/*,exchange/inbox/*engine*
+alwaysApply: false
+---
+
+# Engine
+
+- Зона ответственности: требования к shell, hash-роутеру, base (home / people / person / search), `file://`.
+- Пишешь ТЗ и регрессионные ожидания; **код не пишешь** (`developer` после `architect` при крупных изменениях).
+- Не меняешь `catalog/`. Аддоны — `blocks` / профильные агенты.
+- **Firewall:** community не в демо-граф.

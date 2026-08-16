@@ -1,0 +1,14 @@
+{
+  "id": "spravochnik",
+  "title_ru": "Справочник",
+  "when_to_choose": "Плотные списки, больше имён на экран, поля уже. Для больших родов, где важна сверка, а не разворот «как в альбоме».",
+  "css": {
+    "--preview-pad": "0.78rem",
+    "--preview-title": "1.28rem",
+    "--preview-lead": "0.92rem",
+    "--preview-gap": "0.45rem",
+    "--preview-card-pad": "0.55rem",
+    "--preview-list": "0.84rem",
+    "--preview-meta": "0.72rem"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "para-usadba",
+  "title_ru": "Усадебная пара",
+  "when_to_choose": "Торжественный заголовок (антиква) и спокойный текст гротеском — удобно читать длинные биографии на экране.",
+  "offline": true,
+  "internet_required": false,
+  "css": {
+    "--font-display": "\"Palatino Linotype\", Palatino, \"Book Antiqua\", Constantia, Georgia, serif",
+    "--font-body": "\"Segoe UI\", Calibri, Tahoma, sans-serif"
+  },
+  "display_stack": "Palatino Linotype, Palatino, Book Antiqua, Constantia, Georgia, serif",
+  "body_stack": "Segoe UI, Calibri, Tahoma, sans-serif",
+  "notes": "Системные стеки. На Windows Palatino Linotype обычно есть."
+}

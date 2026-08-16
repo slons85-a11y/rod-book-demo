@@ -1,0 +1,9 @@
+{
+  "id": "usadba",
+  "title_ru": "Усадьба",
+  "when_to_choose": "Ощущение дома и длинной тишины: веранда, поколения за одним столом, достоинство без музея.",
+  "metaphor": "Том с полки в кабинете, не каталог выставки.",
+  "suggested_palette_ids": ["manor-ink", "lamp-amber"],
+  "suggested_typeface_ids": ["para-usadba", "serif-kniga"],
+  "suggested_density_ids": ["kniga", "vozduh"]
+}

@@ -1,0 +1,216 @@
+{
+  "currency": "RUB",
+  "hourly_rate_rub": 3500,
+  "notes": "Черновик цен из monetization-research. Base priced as bundle minimum; addons stack à la carte.",
+  "blocks": [
+    {
+      "id": "home",
+      "title": "Главная / обложка рода",
+      "tier": "base",
+      "depends_on": [],
+      "price_rub": 0,
+      "effort_hours": 0.5,
+      "nav_label": "Главная",
+      "route": "#/",
+      "enabled_by_default": true,
+      "notes": "Входит в base_bundle"
+    },
+    {
+      "id": "people_index",
+      "title": "Список персон",
+      "tier": "base",
+      "depends_on": [],
+      "price_rub": 0,
+      "effort_hours": 0.5,
+      "nav_label": "Люди",
+      "route": "#/people",
+      "enabled_by_default": true
+    },
+    {
+      "id": "person_card",
+      "title": "Карточка персоны",
+      "tier": "base",
+      "depends_on": ["people_index"],
+      "price_rub": 0,
+      "effort_hours": 1,
+      "nav_label": null,
+      "route": "#/person/:id",
+      "enabled_by_default": true
+    },
+    {
+      "id": "search",
+      "title": "Поиск",
+      "tier": "base",
+      "depends_on": ["people_index"],
+      "price_rub": 0,
+      "effort_hours": 0.5,
+      "nav_label": "Поиск",
+      "route": "#/search",
+      "enabled_by_default": true
+    },
+    {
+      "id": "base_bundle",
+      "title": "Базовый пакет (главная + люди + карточки + поиск)",
+      "tier": "base",
+      "depends_on": ["home", "people_index", "person_card", "search"],
+      "price_rub": 25000,
+      "effort_hours": 6,
+      "nav_label": null,
+      "route": null,
+      "enabled_by_default": true,
+      "notes": "Обязательная строка заказа; отдельные base-блоки с price 0"
+    },
+    {
+      "id": "families",
+      "title": "Каталог и карточки семей",
+      "tier": "addon",
+      "depends_on": ["base_bundle"],
+      "price_rub": 5000,
+      "effort_hours": 1,
+      "nav_label": "Семьи",
+      "route": "#/families",
+      "enabled_by_default": false
+    },
+    {
+      "id": "tree",
+      "title": "Древо предков и потомков",
+      "tier": "addon",
+      "depends_on": ["base_bundle"],
+      "price_rub": 8000,
+      "effort_hours": 2,
+      "nav_label": "Древо",
+      "route": "#/tree",
+      "enabled_by_default": false
+    },
+    {
+      "id": "timeline",
+      "title": "Лента времени",
+      "tier": "addon",
+      "depends_on": ["base_bundle"],
+      "price_rub": 7000,
+      "effort_hours": 2,
+      "nav_label": "Лента",
+      "route": "#/timeline",
+      "enabled_by_default": false
+    },
+    {
+      "id": "events",
+      "title": "Каталог событий",
+      "tier": "addon",
+      "depends_on": ["base_bundle"],
+      "price_rub": 5000,
+      "effort_hours": 1.5,
+      "nav_label": "События",
+      "route": "#/events",
+      "enabled_by_default": false
+    },
+    {
+      "id": "places",
+      "title": "Места",
+      "tier": "addon",
+      "depends_on": ["base_bundle"],
+      "price_rub": 5000,
+      "effort_hours": 1,
+      "nav_label": "Места",
+      "route": "#/places",
+      "enabled_by_default": false
+    },
+    {
+      "id": "churches",
+      "title": "Церкви и обряды",
+      "tier": "addon",
+      "depends_on": ["base_bundle"],
+      "price_rub": 12000,
+      "effort_hours": 6,
+      "nav_label": "Церкви",
+      "route": "#/churches",
+      "enabled_by_default": false,
+      "notes": "Graceful empty, если данных нет"
+    },
+    {
+      "id": "stats",
+      "title": "Семейная статистика",
+      "tier": "addon",
+      "depends_on": ["base_bundle"],
+      "price_rub": 3000,
+      "effort_hours": 0.5,
+      "nav_label": "Статистика",
+      "route": "#/stats",
+      "enabled_by_default": false
+    },
+    {
+      "id": "records",
+      "title": "Семейные рекорды",
+      "tier": "addon",
+      "depends_on": ["base_bundle", "stats"],
+      "price_rub": 4000,
+      "effort_hours": 1,
+      "nav_label": "Рекорды",
+      "route": "#/records",
+      "enabled_by_default": false
+    },
+    {
+      "id": "map",
+      "title": "Карта семьи",
+      "tier": "addon",
+      "depends_on": ["base_bundle", "places"],
+      "price_rub": 8000,
+      "effort_hours": 3,
+      "nav_label": "Карта",
+      "route": "#/map",
+      "enabled_by_default": false
+    },
+    {
+      "id": "paths",
+      "title": "Пути и ветви рода",
+      "tier": "addon",
+      "depends_on": ["base_bundle", "tree"],
+      "price_rub": 10000,
+      "effort_hours": 4,
+      "nav_label": "Пути",
+      "route": "#/paths",
+      "enabled_by_default": false
+    },
+    {
+      "id": "media",
+      "title": "Медиа-архив",
+      "tier": "addon",
+      "depends_on": ["base_bundle"],
+      "price_rub": 6000,
+      "effort_hours": 2,
+      "nav_label": "Медиа",
+      "route": "#/media",
+      "enabled_by_default": false
+    },
+    {
+      "id": "editorial_person",
+      "title": "Редакционные тексты персон",
+      "tier": "editorial",
+      "depends_on": ["base_bundle", "person_card"],
+      "price_rub": 3000,
+      "effort_hours": 0.75,
+      "nav_label": null,
+      "route": null,
+      "enabled_by_default": false,
+      "param_schema": {
+        "count": { "type": "integer", "minimum": 1, "default": 12 }
+      },
+      "notes": "price_rub × count"
+    },
+    {
+      "id": "editorial_places",
+      "title": "Редакционные тексты мест",
+      "tier": "editorial",
+      "depends_on": ["base_bundle", "places"],
+      "price_rub": 2500,
+      "effort_hours": 0.5,
+      "nav_label": null,
+      "route": null,
+      "enabled_by_default": false,
+      "param_schema": {
+        "count": { "type": "integer", "minimum": 1, "default": 5 }
+      },
+      "notes": "price_rub × count"
+    }
+  ]
+}

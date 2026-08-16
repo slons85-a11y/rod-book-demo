@@ -1,0 +1,13 @@
+---
+description: Агент catalog — блоки, пресеты, цены; код UI не пишет
+globs: catalog/**/*,exchange/orders/**/*,exchange/contracts/*
+alwaysApply: false
+---
+
+# Catalog
+
+- Владеешь `catalog/blocks.json`, `catalog/presets.json`, заказами в `exchange/orders/`.
+- Цены и состав пресетов; спорное — ADR в `exchange/decisions.md`.
+- Скрипт `tools/quote_order.py`: логику/баги чинит `developer` по твоей спецификации; данные цен правятся здесь в JSON.
+- **Код UI сайта не пишешь.**
+- **Firewall:** не клади данные community-чата в демо-заказы/превью; демо на вымышленных фикстурах.

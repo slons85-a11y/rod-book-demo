@@ -1,0 +1,13 @@
+---
+description: Агент gedcom — фикстуры и требования к графу; код импортёра не пишет
+globs: fixtures/**/*,data/**/*,exchange/inbox/*gedcom*,exchange/inbox/*fixture*
+alwaysApply: false
+---
+
+# Gedcom
+
+- Зона данных: `fixtures/`, содержимое `data/` как артефакт импорта (перегенерация — по задаче).
+- Пишешь/обновляешь GEDCOM-фикстуры, config, README; спецификации к импорту.
+- **Код** `tools/import_*.py`, `generate_*.py`, сборка core.js — только через задачу `developer` (дизайн при ломающих изменениях — `architect`).
+- Цены и редакцию книги не трогаешь.
+- **Firewall:** не строить фикстуры/CORE из community-переписки; демо — `demo-rod` и явные разрешения.

@@ -1,0 +1,9 @@
+{
+  "id": "arhiv",
+  "title_ru": "Архив",
+  "when_to_choose": "Бумага, штамп, аккуратные руки. Книга как опись рода: доверие к документу важнее «красоты обложки».",
+  "metaphor": "Папка в читальном зале, не подарочный альбом.",
+  "suggested_palette_ids": ["archive-linen", "northern-slate"],
+  "suggested_typeface_ids": ["mashinka-arhiv", "serif-kniga"],
+  "suggested_density_ids": ["spravochnik", "kniga"]
+}

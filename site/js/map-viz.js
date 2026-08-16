@@ -69,6 +69,52 @@
     world.setAttribute("transform", "translate(" + view.x + "," + view.y + ") scale(" + view.k + ")");
   }
 
+  function bindPinch(viewport, zoomAt, onPinch) {
+    let pinching = false;
+    let lastDist = 0;
+    function dist(a, b) {
+      const dx = a.clientX - b.clientX;
+      const dy = a.clientY - b.clientY;
+      return Math.sqrt(dx * dx + dy * dy) || 1;
+    }
+    viewport.addEventListener(
+      "touchstart",
+      function (e) {
+        if (e.touches.length < 2) return;
+        e.preventDefault();
+        pinching = true;
+        lastDist = dist(e.touches[0], e.touches[1]);
+        if (onPinch) onPinch();
+      },
+      { passive: false }
+    );
+    viewport.addEventListener(
+      "touchmove",
+      function (e) {
+        if (!pinching || e.touches.length < 2) return;
+        e.preventDefault();
+        const d = dist(e.touches[0], e.touches[1]);
+        const factor = d / lastDist;
+        lastDist = d;
+        const rect = viewport.getBoundingClientRect();
+        const mx = (e.touches[0].clientX + e.touches[1].clientX) / 2 - rect.left;
+        const my = (e.touches[0].clientY + e.touches[1].clientY) / 2 - rect.top;
+        zoomAt(mx, my, factor);
+      },
+      { passive: false }
+    );
+    function endPinch(e) {
+      if (!e.touches || e.touches.length < 2) pinching = false;
+    }
+    viewport.addEventListener("touchend", endPinch);
+    viewport.addEventListener("touchcancel", function () {
+      pinching = false;
+    });
+    return function isPinching() {
+      return pinching;
+    };
+  }
+
   function bindPanZoom(viewport, world, box) {
     const view = { x: 0, y: 0, k: 1 };
     fitView(view, box, viewport);
@@ -88,8 +134,15 @@
       applyView(world, view);
     }
 
+    const isPinching = bindPinch(viewport, zoomAt, function () {
+      moved = true;
+      dragging = false;
+      viewport.classList.remove("is-panning");
+    });
+
     viewport.addEventListener("pointerdown", function (e) {
       if (e.button != null && e.button !== 0) return;
+      if (isPinching()) return;
       dragging = true;
       moved = false;
       lastX = e.clientX;
@@ -98,7 +151,7 @@
       viewport.classList.add("is-panning");
     });
     viewport.addEventListener("pointermove", function (e) {
-      if (!dragging) return;
+      if (!dragging || isPinching()) return;
       const dx = e.clientX - lastX;
       const dy = e.clientY - lastY;
       if (!moved && dx * dx + dy * dy > 25) moved = true;
@@ -253,7 +306,7 @@
       '<button type="button" class="tree-viz-btn" data-act="fit" title="Вписать">⊡</button>' +
       '<button type="button" class="tree-viz-btn" data-act="in" title="Крупнее">+</button>' +
       "</div>" +
-      '<span class="muted map-viz-hint">Перетаскивание — сдвиг, колесо — масштаб. Клик по пину — карточка места.</span>' +
+      '<span class="muted map-viz-hint">Перетаскивание — сдвиг. Масштаб — кнопки − ⊡ + или щипок. Клик по пину — карточка места.</span>' +
       "</div>" +
       '<div class="map-viz-body">' +
       (pins.length

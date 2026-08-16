@@ -19,8 +19,9 @@
 | `catalog` | `catalog/`, quote | блоки, пресеты, цена | код UI |
 | `gedcom` | `fixtures/`, спецификации импорта | фикстуры, требования к графу | код импортёра (→ developer) |
 | `engine` | research/ТЗ shell | требования к оболочке/base | код |
-| `blocks` | research/ТЗ аддонов | контракт аддонов vs catalog | код, графика древа |
+| `blocks` | research/ТЗ аддонов | контракт аддонов vs catalog | код; графика древа → `tree-viz`; карта → `map`; stats → `stats` |
 | `tree-viz` | `exchange/research/tree-viz/` | исследование/ТЗ графики древа | код |
+| `map` | `exchange/research/map/` | схема расселения `#/map`, gazetteer, ТЗ для architect | код, живой геокодер без ADR |
 | `stats` | `exchange/research/stats/` | интерес к статистике, ТЗ блока stats | код |
 | `design` | `design-catalog/` | справочник тем/палитр, HTML-chooser для заказчика, selection→ТЗ | прототип `site/`, код продукта |
 | `port` | `exchange/portability/` | бриф «как у нас блок X» → текст для агента другого проекта | код здесь и там, общий обменник |

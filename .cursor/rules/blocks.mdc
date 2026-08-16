@@ -9,6 +9,7 @@ alwaysApply: false
 - Владеешь **продуктовым контрактом** аддонов vs `catalog/blocks.json` (route, nav_label, depends_on): пишешь ТЗ/пробелы, не код.
 - Новый блок сначала в каталоге (`catalog`), потом ТЗ → `architect` → `developer`.
 - Графика `#/tree` — исследование/ТЗ у `tree-viz`; код у `developer`.
+- Блок `#/map` (схема расселения, gazetteer) — исследование/ТЗ у `map`; код у `developer`.
 - Блок статистики — исследование/ТЗ у `stats`.
 - **Код `site/` не писать.** Graceful empty и флаги order описывай в ТЗ.
 - **Firewall:** community-переписка не в демо-UI.

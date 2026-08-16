@@ -117,6 +117,22 @@ Brief: `exchange/architecture/20260816-records-design.md`. Очередь develo
 
 Brief: `exchange/architecture/20260816-churches-design.md`. `paths` и `media` без ТЗ не проектируем.
 
+## 2026-08-16 — Узкий экран: fitView и сжимаемые контролы
+
+Жалоба владельца (iPhone / Pages): рамка `.panel` уезжает (селект «Корень»), карточки древа не мельчают.
+
+- Не менять `CARD_W` в раскладке: визуальный размер = камера.
+- Viewport **< 720px**: первый кадр `#/tree` — всегда `fitView`, не `k = 1` на корне (исключение из «старт от фокуса» для телефона).
+- Селекты/инпуты: без `min-width: 12rem`; ширина от родителя.
+- Pinch + кнопки зума; `touch-action: none` сохраняем. `overflow-x` на body — страховка, не костыль вместо сжатия.
+- Печать и десктоп ≥900px без регрессии.
+
+Brief: `exchange/architecture/20260816-mobile-layout-design.md`.
+
+## 2026-08-16 — Агент `map`
+
+Профильная роль для блока `#/map` (схема расселения, gazetteer): зона `exchange/research/map/`, rule `.cursor/rules/map.mdc`. Код по-прежнему только `developer` после `architect`. Историческое ТЗ MVP остаётся в `research/blocks/20260816-tz-map.md`; новые итерации — в `research/map/`.
+
 
 
 

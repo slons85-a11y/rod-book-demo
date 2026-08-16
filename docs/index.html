@@ -29,6 +29,7 @@ html, body {
   color: var(--ink);
   font-family: var(--font-body);
   min-height: 100%;
+  overflow-x: hidden;
 }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -37,6 +38,7 @@ a:hover { text-decoration: underline; }
   max-width: 1100px;
   margin: 0 auto;
   padding: 1rem 1.25rem 3rem;
+  width: 100%;
 }
 
 .topbar {
@@ -106,6 +108,7 @@ a:hover { text-decoration: underline; }
   border-radius: 10px;
   padding: 1rem 1.1rem;
   margin: 1rem 0;
+  max-width: 100%;
 }
 .panel h2 {
   font-family: var(--font-display);
@@ -120,6 +123,8 @@ a:hover { text-decoration: underline; }
   gap: 0.75rem;
   align-items: center;
   margin-bottom: 0.75rem;
+  min-width: 0;
+  width: 100%;
 }
 .toolbar-filters {
   align-items: flex-end;
@@ -130,10 +135,15 @@ a:hover { text-decoration: underline; }
   gap: 0.2rem;
   font-size: 0.85rem;
   color: var(--muted);
+  min-width: 0;
+  flex: 1 1 8rem;
 }
-.toolbar-filters select {
+.toolbar-filters select,
+.toolbar-filters input {
   color: var(--ink);
-  min-width: 10rem;
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
 }
 input[type="search"], input[type="text"], select {
   border: 1px solid var(--line);
@@ -141,7 +151,13 @@ input[type="search"], input[type="text"], select {
   padding: 0.45rem 0.65rem;
   border-radius: 6px;
   font: inherit;
-  min-width: 12rem;
+  min-width: 0;
+  max-width: 100%;
+}
+.toolbar input[type="search"],
+.toolbar input[type="text"] {
+  width: 100%;
+  max-width: 24rem;
 }
 
 .list {
@@ -248,6 +264,23 @@ a.stat:hover {
 }
 @media (max-width: 720px) {
   .stats-split { grid-template-columns: 1fr; }
+  .shell { padding: 0.75rem 0.75rem 2.5rem; }
+  .panel { padding: 0.85rem 0.75rem; }
+  .timeline-item { grid-template-columns: 1fr; }
+  .tree-level {
+    margin-left: 0.35rem;
+    padding-left: 0.4rem;
+  }
+  .tree-viz-btn {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+.stats-table-wrap {
+  overflow-x: auto;
+  max-width: 100%;
 }
 .stats-table {
   width: 100%;
@@ -310,13 +343,19 @@ a.stat:hover {
   gap: 0.65rem 1rem;
   align-items: center;
   margin-bottom: 0.65rem;
+  min-width: 0;
+}
+.tree-viz-toolbar > * {
+  min-width: 0;
 }
 .tree-viz-modes {
   display: inline-flex;
+  flex-wrap: wrap;
   border: 1px solid var(--line);
   border-radius: 8px;
   overflow: hidden;
   background: #fff;
+  max-width: 100%;
 }
 .tree-viz-mode {
   border: 0;
@@ -340,9 +379,11 @@ a.stat:hover {
   gap: 0.4rem;
   font-size: 0.92rem;
   color: var(--muted);
+  min-width: 0;
 }
 .tree-viz-gens select {
-  min-width: 9rem;
+  min-width: 0;
+  max-width: 100%;
 }
 .tree-viz-zoom {
   display: inline-flex;
@@ -368,6 +409,7 @@ a.stat:hover {
 .tree-viz-viewport {
   height: min(70vh, 640px);
   width: 100%;
+  max-width: 100%;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 10px;
@@ -459,6 +501,24 @@ a.stat:hover {
   margin-bottom: 0.5rem;
 }
 
+@media (max-width: 720px) {
+  .tree-viz-viewport {
+    height: min(55vh, 420px);
+  }
+  .tree-viz-modes {
+    display: flex;
+    width: 100%;
+  }
+  .tree-viz-mode {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+  .tree-viz-gens {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+}
+
 @media print {
   .tree-viz-viewport {
     height: auto;
@@ -490,6 +550,10 @@ a.stat:hover {
   gap: 0.65rem 1rem;
   align-items: center;
   margin-bottom: 0.65rem;
+  min-width: 0;
+}
+.map-viz-toolbar > * {
+  min-width: 0;
 }
 .map-viz-zoom {
   display: inline-flex;
@@ -507,9 +571,15 @@ a.stat:hover {
 @media (max-width: 800px) {
   .map-viz-body { grid-template-columns: 1fr; }
 }
+@media (max-width: 720px) {
+  .map-viz-viewport {
+    height: min(55vh, 420px);
+  }
+}
 .map-viz-viewport {
   height: min(62vh, 560px);
   width: 100%;
+  max-width: 100%;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 10px;
@@ -8496,10 +8566,10 @@ window.CATALOG_NAV = {
         ? `<p>Заполнено <strong>${fill.occupied}</strong> из ${fill.slots} слотов предков (${fill.gens} колена вверх).</p>`
         : "";
       genHtml = `<p class="muted">${gens.distinct || 0} поколений от корня</p>
-        <table class="stats-table">
+        <div class="stats-table-wrap"><table class="stats-table">
           <thead><tr><th>Поколение</th><th>Персон</th></tr></thead>
           <tbody>${rows || '<tr><td colspan="2" class="empty">—</td></tr>'}</tbody>
-        </table>
+        </table></div>
         ${unreach}${fillHtml}`;
     }
 
@@ -8719,12 +8789,12 @@ window.CATALOG_NAV = {
           `<p class="muted">${gens.distinct || 0} поколений от корня. ↑ предки, ↓ потомки.</p>` +
           (C ? chartWrap(C.vbars(items, { aria: "Персоны по поколениям" })) : "") +
           (fill && C ? chartWrap(C.tracks(fillItems, { aria: "Заполненность предков" })) : "") +
-          `<table class="stats-table">
+          `<div class="stats-table-wrap"><table class="stats-table">
             <thead><tr><th>Поколение</th><th>Персон</th></tr></thead>
             <tbody>${(gens.rows || [])
               .map((r) => `<tr><td>${escapeHtml(genLabel(r.g))}</td><td>${r.count}</td></tr>`)
               .join("")}</tbody>
-          </table>` +
+          </table></div>` +
           (gens.unreachable > 0
             ? `<p class="muted">${gens.unreachable} человек в срезе не связаны с корнем этим обходом</p>`
             : "") +
@@ -8906,7 +8976,7 @@ window.CATALOG_NAV = {
       return `
         <div class="panel panel--tree">
           <h2>Древо</h2>
-          <div class="toolbar">
+          <div class="toolbar toolbar-filters">
             <label>Корень
               <select id="tree-root">${options}</select>
             </label>
@@ -10903,6 +10973,10 @@ window.CATALOG_NAV = {
   }
 
   function initialView(view, box, viewport, nodes, m, rootId) {
+    if (viewport.clientWidth < 720) {
+      fitView(view, box, viewport);
+      return;
+    }
     const vw = Math.max(120, viewport.clientWidth);
     const vh = Math.max(120, viewport.clientHeight);
     const tooWide = box.w > vw * 1.35 || box.h > vh * 1.35;
@@ -10916,6 +10990,52 @@ window.CATALOG_NAV = {
       return;
     }
     fitView(view, box, viewport);
+  }
+
+  function bindPinch(viewport, zoomAt, onPinch) {
+    let pinching = false;
+    let lastDist = 0;
+    function dist(a, b) {
+      const dx = a.clientX - b.clientX;
+      const dy = a.clientY - b.clientY;
+      return Math.sqrt(dx * dx + dy * dy) || 1;
+    }
+    viewport.addEventListener(
+      "touchstart",
+      function (e) {
+        if (e.touches.length < 2) return;
+        e.preventDefault();
+        pinching = true;
+        lastDist = dist(e.touches[0], e.touches[1]);
+        if (onPinch) onPinch();
+      },
+      { passive: false }
+    );
+    viewport.addEventListener(
+      "touchmove",
+      function (e) {
+        if (!pinching || e.touches.length < 2) return;
+        e.preventDefault();
+        const d = dist(e.touches[0], e.touches[1]);
+        const factor = d / lastDist;
+        lastDist = d;
+        const rect = viewport.getBoundingClientRect();
+        const mx = (e.touches[0].clientX + e.touches[1].clientX) / 2 - rect.left;
+        const my = (e.touches[0].clientY + e.touches[1].clientY) / 2 - rect.top;
+        zoomAt(mx, my, factor);
+      },
+      { passive: false }
+    );
+    function endPinch(e) {
+      if (!e.touches || e.touches.length < 2) pinching = false;
+    }
+    viewport.addEventListener("touchend", endPinch);
+    viewport.addEventListener("touchcancel", function () {
+      pinching = false;
+    });
+    return function isPinching() {
+      return pinching;
+    };
   }
 
   function bindPanZoom(viewport, world, box, m, nodes, rootId) {
@@ -10938,8 +11058,16 @@ window.CATALOG_NAV = {
       applyView(world, view);
     }
 
+    const isPinching = bindPinch(viewport, zoomAt, function () {
+      moved = true;
+      dragging = false;
+      cardId = null;
+      viewport.classList.remove("is-panning");
+    });
+
     viewport.addEventListener("pointerdown", function (e) {
       if (e.button != null && e.button !== 0) return;
+      if (isPinching()) return;
       const profile = e.target.closest && e.target.closest(".tree-card__profile");
       if (profile) return;
       const card = e.target.closest && e.target.closest(".tree-card");
@@ -10952,7 +11080,7 @@ window.CATALOG_NAV = {
       viewport.classList.add("is-panning");
     });
     viewport.addEventListener("pointermove", function (e) {
-      if (!dragging) return;
+      if (!dragging || isPinching()) return;
       const dx = e.clientX - lastX;
       const dy = e.clientY - lastY;
       if (!moved && dx * dx + dy * dy > 25) moved = true;
@@ -11073,7 +11201,7 @@ window.CATALOG_NAV = {
       (n
         ? '<div class="tree-viz-viewport" tabindex="0">' + renderSvg(core, model) + "</div>"
         : '<p class="empty">Некого показать на схеме.</p>') +
-      '<p class="tree-viz-hint muted">Клик по карточке — сделать её корнем. Перетаскивание — сдвиг, колесо — масштаб. «профиль» открывает карточку персоны.</p>' +
+      '<p class="tree-viz-hint muted">Перетаскивание — сдвиг. Масштаб — кнопки − ⊡ + или щипок. Карточка — новый корень, «профиль» — персона.</p>' +
       "</div>";
 
     if (!n) {
@@ -11557,6 +11685,52 @@ window.CATALOG_NAV = {
     world.setAttribute("transform", "translate(" + view.x + "," + view.y + ") scale(" + view.k + ")");
   }
 
+  function bindPinch(viewport, zoomAt, onPinch) {
+    let pinching = false;
+    let lastDist = 0;
+    function dist(a, b) {
+      const dx = a.clientX - b.clientX;
+      const dy = a.clientY - b.clientY;
+      return Math.sqrt(dx * dx + dy * dy) || 1;
+    }
+    viewport.addEventListener(
+      "touchstart",
+      function (e) {
+        if (e.touches.length < 2) return;
+        e.preventDefault();
+        pinching = true;
+        lastDist = dist(e.touches[0], e.touches[1]);
+        if (onPinch) onPinch();
+      },
+      { passive: false }
+    );
+    viewport.addEventListener(
+      "touchmove",
+      function (e) {
+        if (!pinching || e.touches.length < 2) return;
+        e.preventDefault();
+        const d = dist(e.touches[0], e.touches[1]);
+        const factor = d / lastDist;
+        lastDist = d;
+        const rect = viewport.getBoundingClientRect();
+        const mx = (e.touches[0].clientX + e.touches[1].clientX) / 2 - rect.left;
+        const my = (e.touches[0].clientY + e.touches[1].clientY) / 2 - rect.top;
+        zoomAt(mx, my, factor);
+      },
+      { passive: false }
+    );
+    function endPinch(e) {
+      if (!e.touches || e.touches.length < 2) pinching = false;
+    }
+    viewport.addEventListener("touchend", endPinch);
+    viewport.addEventListener("touchcancel", function () {
+      pinching = false;
+    });
+    return function isPinching() {
+      return pinching;
+    };
+  }
+
   function bindPanZoom(viewport, world, box) {
     const view = { x: 0, y: 0, k: 1 };
     fitView(view, box, viewport);
@@ -11576,8 +11750,15 @@ window.CATALOG_NAV = {
       applyView(world, view);
     }
 
+    const isPinching = bindPinch(viewport, zoomAt, function () {
+      moved = true;
+      dragging = false;
+      viewport.classList.remove("is-panning");
+    });
+
     viewport.addEventListener("pointerdown", function (e) {
       if (e.button != null && e.button !== 0) return;
+      if (isPinching()) return;
       dragging = true;
       moved = false;
       lastX = e.clientX;
@@ -11586,7 +11767,7 @@ window.CATALOG_NAV = {
       viewport.classList.add("is-panning");
     });
     viewport.addEventListener("pointermove", function (e) {
-      if (!dragging) return;
+      if (!dragging || isPinching()) return;
       const dx = e.clientX - lastX;
       const dy = e.clientY - lastY;
       if (!moved && dx * dx + dy * dy > 25) moved = true;
@@ -11741,7 +11922,7 @@ window.CATALOG_NAV = {
       '<button type="button" class="tree-viz-btn" data-act="fit" title="Вписать">⊡</button>' +
       '<button type="button" class="tree-viz-btn" data-act="in" title="Крупнее">+</button>' +
       "</div>" +
-      '<span class="muted map-viz-hint">Перетаскивание — сдвиг, колесо — масштаб. Клик по пину — карточка места.</span>' +
+      '<span class="muted map-viz-hint">Перетаскивание — сдвиг. Масштаб — кнопки − ⊡ + или щипок. Клик по пину — карточка места.</span>' +
       "</div>" +
       '<div class="map-viz-body">' +
       (pins.length

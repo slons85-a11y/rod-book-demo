@@ -1,8 +1,8 @@
 # STATUS
 
-**Спринт:** навести порядок в обменнике + открытая очередь ниже  
+**Спринт:** агент `map` + открытая очередь ниже  
 **Владелец:** orchestrator  
-**Обновлено:** 2026-08-16
+**Обновлено:** 2026-08-16 (вечер)
 
 ## Сначала всем агентам
 
@@ -25,6 +25,7 @@
 | catalog | `20260816-catalog-stats-effort.md`, `…-map-effort.md`, `…-records-notes.md` |
 | blocks | `20260816-blocks-paths-media-tz.md` |
 | tree-viz | `20260816-tree-viz-paths-tz.md` |
+| map | `20260816-map-zone-bootstrap.md` (новая роль) |
 
 Сданные handoff смотрите в `outbox/` — **это не очередь**. После выполнения inbox-файл переносите в `inbox/done/`.
 

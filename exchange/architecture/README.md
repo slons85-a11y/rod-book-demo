@@ -7,6 +7,7 @@
 
 | Файл | Статус |
 |------|--------|
+| `20260816-mobile-layout-design.md` | **brief** телефон 320px / iPhone (high → developer) |
 | `20260816-stats-design.md` | brief `#/stats` — **код сдан**, ждёт qa |
 | `20260816-map-design.md` | **brief для developer** (схема расселения) |
 | `20260816-timeline-filters-design.md` | **brief для developer** (охват + тип) |

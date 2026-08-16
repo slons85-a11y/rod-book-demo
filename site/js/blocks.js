@@ -277,10 +277,10 @@
         ? `<p>Заполнено <strong>${fill.occupied}</strong> из ${fill.slots} слотов предков (${fill.gens} колена вверх).</p>`
         : "";
       genHtml = `<p class="muted">${gens.distinct || 0} поколений от корня</p>
-        <table class="stats-table">
+        <div class="stats-table-wrap"><table class="stats-table">
           <thead><tr><th>Поколение</th><th>Персон</th></tr></thead>
           <tbody>${rows || '<tr><td colspan="2" class="empty">—</td></tr>'}</tbody>
-        </table>
+        </table></div>
         ${unreach}${fillHtml}`;
     }
 
@@ -500,12 +500,12 @@
           `<p class="muted">${gens.distinct || 0} поколений от корня. ↑ предки, ↓ потомки.</p>` +
           (C ? chartWrap(C.vbars(items, { aria: "Персоны по поколениям" })) : "") +
           (fill && C ? chartWrap(C.tracks(fillItems, { aria: "Заполненность предков" })) : "") +
-          `<table class="stats-table">
+          `<div class="stats-table-wrap"><table class="stats-table">
             <thead><tr><th>Поколение</th><th>Персон</th></tr></thead>
             <tbody>${(gens.rows || [])
               .map((r) => `<tr><td>${escapeHtml(genLabel(r.g))}</td><td>${r.count}</td></tr>`)
               .join("")}</tbody>
-          </table>` +
+          </table></div>` +
           (gens.unreachable > 0
             ? `<p class="muted">${gens.unreachable} человек в срезе не связаны с корнем этим обходом</p>`
             : "") +
@@ -687,7 +687,7 @@
       return `
         <div class="panel panel--tree">
           <h2>Древо</h2>
-          <div class="toolbar">
+          <div class="toolbar toolbar-filters">
             <label>Корень
               <select id="tree-root">${options}</select>
             </label>

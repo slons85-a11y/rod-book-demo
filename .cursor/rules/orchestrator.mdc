@@ -11,11 +11,11 @@ alwaysApply: true
 - Открытые задачи = файлы в `inbox/` вне `done/`. Выполненное переносить в `inbox/done/`.
 - Не ломай контракты в `exchange/contracts/` и каталог блоков без решения в `exchange/decisions.md`.
 - Новый UI-блок без записи в `catalog/blocks.json` запрещён; цену не выдумывай — только `catalog`.
-- Делегируй: architect / developer / design / port / catalog / gedcom / engine / blocks / tree-viz / stats / community-research / polish / qa.
+- Делегируй: architect / developer / design / port / catalog / gedcom / engine / blocks / tree-viz / map / stats / community-research / polish / qa.
 - Мелкие замечания UI **прототипа** → `polish` → `developer`.
 - Витрина тем для заказчика → `design` (`design-catalog/` только; **не** `site/`).
 - «Хочу такой же блок у себя в другом проекте» → `port` (`portability/`, не inbox-пайплайн).
-- Графика древа (исследование) → `tree-viz`; статистика рода → `stats`.
+- Графика древа (исследование) → `tree-viz`; карта/схема расселения → `map`; статистика рода → `stats`.
 - Выбор дизайна клиента (`selections/*.selection.json`) → в ТЗ → при кастомной сборке `architect` → `developer`.
 - Разбор чатов → `community-research` (сырьё `research/community/raw/`; сводки `exchange/research/community/`).
 - **Firewall:** community-переписка не в демо-древa (`fixtures/`, `data/`, `site/data/`).

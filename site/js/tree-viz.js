@@ -286,6 +286,10 @@
   }
 
   function initialView(view, box, viewport, nodes, m, rootId) {
+    if (viewport.clientWidth < 720) {
+      fitView(view, box, viewport);
+      return;
+    }
     const vw = Math.max(120, viewport.clientWidth);
     const vh = Math.max(120, viewport.clientHeight);
     const tooWide = box.w > vw * 1.35 || box.h > vh * 1.35;
@@ -299,6 +303,52 @@
       return;
     }
     fitView(view, box, viewport);
+  }
+
+  function bindPinch(viewport, zoomAt, onPinch) {
+    let pinching = false;
+    let lastDist = 0;
+    function dist(a, b) {
+      const dx = a.clientX - b.clientX;
+      const dy = a.clientY - b.clientY;
+      return Math.sqrt(dx * dx + dy * dy) || 1;
+    }
+    viewport.addEventListener(
+      "touchstart",
+      function (e) {
+        if (e.touches.length < 2) return;
+        e.preventDefault();
+        pinching = true;
+        lastDist = dist(e.touches[0], e.touches[1]);
+        if (onPinch) onPinch();
+      },
+      { passive: false }
+    );
+    viewport.addEventListener(
+      "touchmove",
+      function (e) {
+        if (!pinching || e.touches.length < 2) return;
+        e.preventDefault();
+        const d = dist(e.touches[0], e.touches[1]);
+        const factor = d / lastDist;
+        lastDist = d;
+        const rect = viewport.getBoundingClientRect();
+        const mx = (e.touches[0].clientX + e.touches[1].clientX) / 2 - rect.left;
+        const my = (e.touches[0].clientY + e.touches[1].clientY) / 2 - rect.top;
+        zoomAt(mx, my, factor);
+      },
+      { passive: false }
+    );
+    function endPinch(e) {
+      if (!e.touches || e.touches.length < 2) pinching = false;
+    }
+    viewport.addEventListener("touchend", endPinch);
+    viewport.addEventListener("touchcancel", function () {
+      pinching = false;
+    });
+    return function isPinching() {
+      return pinching;
+    };
   }
 
   function bindPanZoom(viewport, world, box, m, nodes, rootId) {
@@ -321,8 +371,16 @@
       applyView(world, view);
     }
 
+    const isPinching = bindPinch(viewport, zoomAt, function () {
+      moved = true;
+      dragging = false;
+      cardId = null;
+      viewport.classList.remove("is-panning");
+    });
+
     viewport.addEventListener("pointerdown", function (e) {
       if (e.button != null && e.button !== 0) return;
+      if (isPinching()) return;
       const profile = e.target.closest && e.target.closest(".tree-card__profile");
       if (profile) return;
       const card = e.target.closest && e.target.closest(".tree-card");
@@ -335,7 +393,7 @@
       viewport.classList.add("is-panning");
     });
     viewport.addEventListener("pointermove", function (e) {
-      if (!dragging) return;
+      if (!dragging || isPinching()) return;
       const dx = e.clientX - lastX;
       const dy = e.clientY - lastY;
       if (!moved && dx * dx + dy * dy > 25) moved = true;
@@ -456,7 +514,7 @@
       (n
         ? '<div class="tree-viz-viewport" tabindex="0">' + renderSvg(core, model) + "</div>"
         : '<p class="empty">Некого показать на схеме.</p>') +
-      '<p class="tree-viz-hint muted">Клик по карточке — сделать её корнем. Перетаскивание — сдвиг, колесо — масштаб. «профиль» открывает карточку персоны.</p>' +
+      '<p class="tree-viz-hint muted">Перетаскивание — сдвиг. Масштаб — кнопки − ⊡ + или щипок. Карточка — новый корень, «профиль» — персона.</p>' +
       "</div>";
 
     if (!n) {

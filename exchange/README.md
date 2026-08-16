@@ -21,7 +21,7 @@
 | `inbox/` | orchestrator или handoff «следующему» | **открытые** задачи (`to: роль`) |
 | `outbox/` | исполнитель | «я сделал» + ссылка на артефакт |
 | `architecture/` | **architect** | tech design / brief |
-| `research/<тема>/` | профильные (stats, blocks, tree-viz, …) | обзоры и **ТЗ** |
+| `research/<тема>/` | профильные (stats, map, blocks, tree-viz, …) | обзоры и **ТЗ** |
 | `notes/` | **polish** (+ владелец) | замечания, не код |
 | `qa/` | **qa** | чеклисты и отчёты прогона |
 | `orders/` | **catalog** | примеры заказов и quote |

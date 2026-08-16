@@ -30,4 +30,7 @@
 
 ## Демо
 
-`site/index.html` или `site/книга-рода.html`. Lookbook: `design-catalog/chooser/index.html`.
+- Локально: `site/index.html` или `site/книга-рода.html`
+- **Ссылка для ВК / iPhone:** https://slons85-a11y.github.io/rod-book-demo/  
+  (репо https://github.com/slons85-a11y/rod-book-demo , Pages из `docs/`)
+- Lookbook: `design-catalog/chooser/index.html`

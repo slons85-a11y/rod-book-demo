@@ -136,16 +136,25 @@
       else undated.push(e);
     });
     const sign = dir === "desc" ? -1 : 1;
+    function tie(a, b) {
+      const tr = typeRank(a && a.type) - typeRank(b && b.type);
+      if (tr) return tr;
+      const ida = String((a && a.id) || "");
+      const idb = String((b && b.id) || "");
+      if (ida || idb) {
+        const c = ida.localeCompare(idb, "ru");
+        if (c) return c;
+      }
+      const t = String((a && a.type) || "").localeCompare(String((b && b.type) || ""), "ru");
+      if (t) return t;
+      return String((a && a.place) || "").localeCompare(String((b && b.place) || ""), "ru");
+    }
     dated.sort(function (a, b) {
       const c = compareEventDates(a, b);
       if (c) return sign * c;
-      const tr = typeRank(a.type) - typeRank(b.type);
-      if (tr) return tr;
-      return String(a.id || "").localeCompare(String(b.id || ""), "ru");
+      return tie(a, b);
     });
-    undated.sort(function (a, b) {
-      return String(a.id || "").localeCompare(String(b.id || ""), "ru");
-    });
+    undated.sort(tie);
     return dated.concat(undated);
   }
 

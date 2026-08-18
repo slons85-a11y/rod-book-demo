@@ -21,7 +21,6 @@ html, body {
   color: var(--ink);
   font-family: var(--font-body);
   min-height: 100%;
-  overflow-x: hidden;
 }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -32,7 +31,12 @@ a:hover { text-decoration: underline; }
   padding: 1rem 1.25rem 3rem;
   width: 100%;
 }
+main#app {
+  min-width: 0;
+  overflow-x: hidden;
+}
 
+.chrome,
 .topbar {
   display: flex;
   flex-wrap: wrap;
@@ -63,6 +67,60 @@ a:hover { text-decoration: underline; }
 }
 .nav a.active { color: var(--accent2); font-weight: 600; }
 
+@media (min-width: 721px) {
+  .shell {
+    display: grid;
+    grid-template-columns: 13rem minmax(0, 1fr);
+    align-items: start;
+    max-width: calc(13rem + 1100px);
+    column-gap: 1.5rem;
+  }
+  .chrome,
+  .topbar {
+    position: sticky;
+    top: 0;
+    max-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 1rem;
+    border-bottom: 0;
+    margin-bottom: 0;
+    padding-right: 0.35rem;
+  }
+  .nav {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 0.12rem;
+  }
+  .nav a {
+    display: block;
+    padding: 0.28rem 0.45rem 0.28rem 0.55rem;
+    border-radius: 4px;
+  }
+  .nav a.active {
+    box-shadow: inset 3px 0 0 var(--accent2);
+    background: rgba(139, 58, 42, 0.07);
+  }
+}
+
+@media print {
+  .chrome,
+  .topbar {
+    display: none;
+  }
+  .shell {
+    display: block;
+    max-width: none;
+    padding: 0;
+  }
+}
+
 .hero {
   padding: 2rem 0 1.5rem;
 }
@@ -78,6 +136,120 @@ a:hover { text-decoration: underline; }
   color: var(--muted);
   font-size: 1.05rem;
   line-height: 1.5;
+}
+.home {
+  margin: 0 0 1.5rem;
+}
+.home-cover {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem 1.5rem;
+}
+.home-cover__plate {
+  order: -1;
+}
+.home-cover__plate .card-photo {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+}
+.home-cover__plate .card-photo--place {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+.home-cover__title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 500;
+  margin: 0 0 0.85rem;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.home-passport {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+}
+.home-copy {
+  max-width: 38rem;
+}
+.home-copy p {
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+.home-copy p:last-child {
+  margin-bottom: 0;
+}
+.home-tease {
+  margin: 1.25rem 0 0;
+  padding: 0.85rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.home-tease__line {
+  margin: 0 0 0.55rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.home-tease__line:last-child {
+  margin-bottom: 0;
+}
+.home-entries {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin: 1.25rem 0 0;
+}
+a.home-entry {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.85rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: inherit;
+  text-decoration: none;
+}
+a.home-entry:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.home-entry__title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+}
+.home-entry__hint {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 0.2rem;
+}
+@media (max-width: 720px) {
+  .home-cover__title {
+    display: none;
+  }
+}
+@media (min-width: 721px) {
+  .home-cover {
+    display: grid;
+    grid-template-columns: 1fr minmax(14rem, 40%);
+    align-items: start;
+  }
+  .home-cover__main {
+    grid-column: 1;
+  }
+  .home-cover__plate {
+    grid-column: 2;
+    order: 0;
+  }
+  .home-entries {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 .meta-row {
   display: flex;
@@ -107,6 +279,107 @@ a:hover { text-decoration: underline; }
   font-weight: 500;
   margin: 0 0 0.75rem;
   font-size: 1.35rem;
+  overflow-wrap: anywhere;
+}
+.card-photo {
+  margin: 0 0 0.75rem;
+  padding: 0;
+  background: var(--bg2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 100%;
+}
+.card-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card-photo--person {
+  width: 8rem;
+  height: 8rem;
+  flex: 0 0 8rem;
+}
+.card-photo--place,
+.card-photo--church {
+  width: min(100%, 20rem);
+  aspect-ratio: 4 / 3;
+}
+.card-head--family {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+  min-width: 0;
+}
+.list-avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: 0 0 2.5rem;
+  margin: 0;
+  padding: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--bg2);
+}
+.list-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.list-avatars--couple {
+  display: flex;
+  flex: 0 0 auto;
+  flex-shrink: 0;
+  gap: 0.25rem;
+}
+.list li.list-row {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.65rem 0.75rem;
+  justify-content: flex-start;
+}
+.list-row__body {
+  min-width: 0;
+  flex: 1 1 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  justify-content: space-between;
+  overflow-wrap: anywhere;
+}
+.card-head--person {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+  min-width: 0;
+}
+.card-head--person .card-photo {
+  margin: 0;
+}
+.card-head__text {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+.card-head__text h2 {
+  margin-top: 0;
+}
+@media (max-width: 720px) {
+  .card-head--person {
+    flex-direction: column;
+  }
+  .card-photo--person {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    flex: none;
+  }
 }
 .person-bio {
   margin: 0.85rem 0 1rem;
@@ -225,6 +498,10 @@ input[type="search"], input[type="text"], select {
   justify-content: space-between;
 }
 .list li:first-child { border-top: 0; }
+.list a,
+.family-link {
+  overflow-wrap: anywhere;
+}
 .muted { color: var(--muted); }
 .grid-stats {
   display: grid;

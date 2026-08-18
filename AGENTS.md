@@ -23,7 +23,8 @@
 | `tree-viz` | `exchange/research/tree-viz/` | исследование/ТЗ графики древа | код |
 | `map` | `exchange/research/map/` | схема расселения `#/map`, gazetteer, ТЗ для architect | код, живой геокодер без ADR |
 | `stats` | `exchange/research/stats/` | интерес к статистике, ТЗ блока stats | код |
-| `design` | `design-catalog/` | справочник тем/палитр, HTML-chooser для заказчика, selection→ТЗ | прототип `site/`, код продукта |
+| `design` | `design-catalog/` | справочник тем/палитр, HTML-chooser для заказчика, selection→ТЗ | прототип `site/`, код продукта, картинки книги |
+| `art` | `art/`, `fixtures/…/media/` | иллюстрации, заглушки фото, обложки (генерация картинок) | код, витрина `design-catalog/` |
 | `port` | `exchange/portability/` | бриф «как у нас блок X» → текст для агента другого проекта | код здесь и там, общий обменник |
 | `community-research` | `research/community/` | паттерны чатов, Obsidian | код, демо-древо из чата |
 | `polish` | `exchange/notes/` | сбор замечаний, патч-запросы | прямой правкой кода (→ developer) |
@@ -56,7 +57,7 @@
 4. Прототип открывается через `file://` без сервера.
 5. Сырые экспорты чужих чатов — только в `research/community/raw/`; не в `site/` и не в клиентские демо.
 6. **Firewall community-чата:** данные переписки не попадают в пробные/демо древa (`fixtures/`, `data/`, `site/data/`).
-7. **Код продукта (`site/`, `tools/`) только у `developer`.** Исключение: агент `design` владеет HTML/CSS/JS **только** внутри `design-catalog/chooser/` (витрина для заказчика), не трогая прототип.
+7. **Код продукта (`site/`, `tools/`) только у `developer`.** Исключения: агент `design` владеет HTML/CSS/JS **только** внутри `design-catalog/chooser/`; агент `art` пишет **картинки** в `art/` и `fixtures/demo-rod/media/` (не JS/CSS). В `site/media/` копирует developer.
 
 ## Как стартовать сессию
 

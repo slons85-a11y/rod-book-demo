@@ -96,7 +96,28 @@
     return EVENT_TYPES_RU[key.toLowerCase()] || key;
   }
 
-  function formatEventLabel(label, type) {
+  function familyTitle(core, famOrId) {
+    if (global.BookPersonName && typeof global.BookPersonName.familyTitle === "function") {
+      return global.BookPersonName.familyTitle(core, famOrId);
+    }
+    return "Семья";
+  }
+
+  function familyLink(core, famOrId) {
+    if (global.BookPersonName && typeof global.BookPersonName.familyLink === "function") {
+      return global.BookPersonName.familyLink(core, famOrId);
+    }
+    return escapeHtml(familyTitle(core, famOrId));
+  }
+
+  function whoLink(core, personId, familyId) {
+    const person = personId && core && core.people && core.people[personId];
+    if (person) return personLink(person, core);
+    if (familyId) return familyLink(core, familyId);
+    return "";
+  }
+
+  function formatEventLabel(label, type, core) {
     if (label == null || String(label).trim() === "") return formatEventType(type);
     const s = String(label).trim();
     const m = s.match(/^([a-z_]+):\s*(.*)$/i);
@@ -104,8 +125,22 @@
     const ruType = formatEventType(m[1]);
     const rest = m[2];
     const fam = rest.match(/^family\s+(.+)$/i);
-    if (fam) return `${ruType}: семья ${fam[1]}`;
+    if (fam) {
+      const title = familyTitle(core || global.CORE_DATA, fam[1].trim());
+      if (title) return ruType ? `${ruType} · ${title}` : title;
+      return ruType;
+    }
     return `${ruType}: ${rest}`;
+  }
+
+  function eventCardTitle(core, e) {
+    if (!e) return "";
+    if (e.family_id) {
+      const typeRu = formatEventType(e.type);
+      const title = familyTitle(core, e.family_id);
+      return typeRu ? `${typeRu} · ${title}` : title;
+    }
+    return formatEventLabel(e.label, e.type, core) || e.id;
   }
 
   function getParents(core, person) {
@@ -792,12 +827,9 @@
           .map((g) => {
             const lis = g.items
               .map((e) => {
-                const who = e.person_id
-                  ? personLink(core.people[e.person_id])
-                  : e.family_id
-                    ? `<a href="#/family/${e.family_id}">Семья ${escapeHtml(e.family_id)}</a>`
-                    : "";
-                return `<li class="tl-event">${escapeHtml(formatEventType(e.type))} · ${who}
+                const who = whoLink(core, e.person_id, e.family_id);
+                const whoBit = who ? " · " + who : "";
+                return `<li class="tl-event">${escapeHtml(formatEventType(e.type))}${whoBit}
                   ${e.place ? `<div class="muted">${escapeHtml(e.place)}</div>` : ""}</li>`;
               })
               .join("");
@@ -819,9 +851,16 @@
         const husb = fam.husb ? core.people[fam.husb] : null;
         const wife = fam.wife ? core.people[fam.wife] : null;
         const kids = (fam.children || []).map((id) => core.people[id]).filter(Boolean);
+        const couple =
+          window.BookMedia && window.BookMedia.coupleAvatars ? window.BookMedia.coupleAvatars(core, fam) : "";
         return `<div class="panel">
-          <h2>Семья ${escapeHtml(fam.id)}</h2>
-          <p>Супруги: ${personLink(husb)} · ${personLink(wife)}</p>
+          <div class="card-head card-head--family">
+            ${couple}
+            <div class="card-head__text">
+              <h2>${escapeHtml(familyTitle(core, fam))}</h2>
+              <p>Супруги: ${personLink(husb)} · ${personLink(wife)}</p>
+            </div>
+          </div>
           <h3>Дети</h3>
           <ul class="list">${kids.map((k) => `<li>${personLink(k)} <span class="muted">${escapeHtml(formatDate(k.birth_date))}</span></li>`).join("") || '<li class="empty">—</li>'}</ul>
           <p><a href="#/families">← Все семьи</a></p>
@@ -829,17 +868,11 @@
       }
       const list = Object.values(core.families)
         .map((fam) => {
-          const husb = fam.husb ? core.people[fam.husb] : null;
-          const wife = fam.wife ? core.people[fam.wife] : null;
-          const label =
-            [
-              husb && ((global.BookPersonName && global.BookPersonName.displayName(husb, core)) || husb.name),
-              wife && ((global.BookPersonName && global.BookPersonName.displayName(wife, core)) || wife.name),
-            ]
-              .filter(Boolean)
-              .join(" + ") || fam.id;
-          return `<li><a href="#/family/${fam.id}">${escapeHtml(label)}</a>
-            <span class="muted">${(fam.children || []).length} дет.</span></li>`;
+          const couple =
+            window.BookMedia && window.BookMedia.coupleAvatars ? window.BookMedia.coupleAvatars(core, fam) : "";
+          return `<li class="list-row">${couple}
+            <span class="list-row__body">${familyLink(core, fam)}
+            <span class="muted">${(fam.children || []).length} дет.</span></span></li>`;
         })
         .join("");
       return `<div class="panel"><h2>Семьи</h2><ul class="list">${list}</ul></div>`;
@@ -867,14 +900,26 @@
           return `<div class="panel"><h2>Место</h2><p class="empty">Не найдено.</p>
             <p><a href="#/places">← Все места</a></p></div>`;
         }
-        const refs = (place.refs || [])
-          .map((ref) => {
-            const ev = findEventById(core, ref && ref.event_id);
-            const who = ref && ref.person_id
-              ? personLink(core.people[ref.person_id])
-              : ref && ref.family_id
-                ? `<a href="#/family/${encodeURIComponent(ref.family_id)}">Семья ${escapeHtml(ref.family_id)}</a>`
-                : "";
+        const refRows = (place.refs || []).map((ref) => {
+          const ev = findEventById(core, ref && ref.event_id);
+          return {
+            date: (ev && ev.date) || (ref && ref.date) || "",
+            type: (ev && ev.type) || (ref && ref.type) || "",
+            place: (ev && ev.place) || "",
+            id: (ev && ev.id) || (ref && ref.event_id) || "",
+            ref: ref,
+            ev: ev,
+          };
+        });
+        const sortedRefs =
+          window.BookTimeline && typeof window.BookTimeline.sortEvents === "function"
+            ? window.BookTimeline.sortEvents(refRows, "asc")
+            : refRows;
+        const refs = sortedRefs
+          .map((row) => {
+            const ref = row.ref;
+            const ev = row.ev;
+            const who = whoLink(core, ref && ref.person_id, ref && ref.family_id);
             const evLink = ev
               ? `<a href="#/event/${encodeURIComponent(ev.id)}">${escapeHtml(formatEventType(ev.type) || "событие")}</a>`
               : escapeHtml(formatEventType((ref && ref.type) || ""));
@@ -883,6 +928,7 @@
           })
           .join("");
         return `<div class="panel">
+          ${window.BookMedia ? window.BookMedia.cardPhoto("place", place, place.name || place.id) : ""}
           <h2>${escapeHtml(place.name || place.id)}</h2>
           <p class="muted">${(place.refs || []).length} упоминаний</p>
           <h3>События</h3>
@@ -898,8 +944,13 @@
         .sort((a, b) => String(a.name || a.id || "").localeCompare(String(b.name || b.id || ""), "ru"))
         .map((p) => {
           const n = (p.refs || []).length;
-          return `<li><a href="#/place/${encodeURIComponent(p.id)}">${escapeHtml(p.name || p.id)}</a>
-            <span class="muted">${n} соб.</span></li>`;
+          const av =
+            window.BookMedia && window.BookMedia.listAvatar
+              ? window.BookMedia.listAvatar("place", p, p.name || p.id)
+              : "";
+          return `<li class="list-row">${av}
+            <span class="list-row__body"><a href="#/place/${encodeURIComponent(p.id)}">${escapeHtml(p.name || p.id)}</a>
+            <span class="muted">${n} соб.</span></span></li>`;
         })
         .join("");
       return `<div class="panel"><h2>Места</h2>
@@ -915,11 +966,7 @@
           return `<div class="panel"><h2>Событие</h2><p class="empty">Не найдено.</p>
             <p><a href="#/events">← Все события</a></p></div>`;
         }
-        const who = e.person_id
-          ? personLink(core.people[e.person_id])
-          : e.family_id
-            ? `<a href="#/family/${encodeURIComponent(e.family_id)}">Семья ${escapeHtml(e.family_id)}</a>`
-            : '<span class="muted">—</span>';
+        const who = whoLink(core, e.person_id, e.family_id) || '<span class="muted">—</span>';
         const placeObj = findPlaceByName(core, e.place);
         const placeHtml = e.place
           ? placeObj
@@ -927,7 +974,7 @@
             : escapeHtml(e.place)
           : '<span class="muted">место не указано</span>';
         return `<div class="panel">
-          <h2>${escapeHtml(formatEventLabel(e.label, e.type) || e.id)}</h2>
+          <h2>${escapeHtml(eventCardTitle(core, e))}</h2>
           <p><strong>${escapeHtml(formatEventType(e.type))}</strong>
             <span class="muted">${escapeHtml(formatDate(e.date) || "без даты")}</span></p>
           <p>Кто: ${who}</p>
@@ -945,11 +992,7 @@
           : items.slice().sort(compareEvents);
       const rows = sorted
         .map((e) => {
-          const who = e.person_id
-            ? personLink(core.people[e.person_id])
-            : e.family_id
-              ? `<a href="#/family/${encodeURIComponent(e.family_id)}">Семья ${escapeHtml(e.family_id)}</a>`
-              : "";
+          const who = whoLink(core, e.person_id, e.family_id);
           return `<li>
             <span><a href="#/event/${encodeURIComponent(e.id)}">${escapeHtml(formatEventType(e.type) || e.id)}</a>
               ${who ? " · " + who : ""}
@@ -1022,11 +1065,7 @@
         return p ? personLink(p) : '<span class="muted">—</span>';
       }
       function familyLabel(husbId, wifeId, familyId) {
-        const names = [husbId && people[husbId] && people[husbId].name, wifeId && people[wifeId] && people[wifeId].name]
-          .filter(Boolean)
-          .join(" + ");
-        const text = escapeHtml(names || familyId);
-        return `<a href="#/family/${encodeURIComponent(familyId)}">${text}</a>`;
+        return familyLink(core, familyId);
       }
       function extraNote(n) {
         return n ? `<p class="muted">ещё ${n} с тем же результатом</p>` : "";
@@ -1132,10 +1171,9 @@
         }
         const rites = (temple.rites || [])
           .map((r) => {
-            const who = r.personId && core.people[r.personId]
-              ? personLink(core.people[r.personId])
-              : '<span class="muted">—</span>';
-            return `<li><span>${escapeHtml(formatEventType(r.type))} · ${who}</span>
+            const who = whoLink(core, r.personId, r.familyId);
+            const whoBit = who ? " · " + who : "";
+            return `<li><span>${escapeHtml(formatEventType(r.type))}${whoBit}</span>
               <span class="muted">${escapeHtml(formatDate(r.date) || "—")}</span></li>`;
           })
           .join("");
@@ -1144,6 +1182,7 @@
             ? `<p><a href="#/place/${encodeURIComponent(temple.placeId)}">Карточка места</a></p>`
             : "";
         return `<div class="panel">
+          ${window.BookMedia ? window.BookMedia.cardPhoto("church", temple, temple.name) : ""}
           <h2>${escapeHtml(temple.name)}</h2>
           <p class="muted">${temple.riteCount} обрядов</p>
           <ul class="list">${rites || '<li class="empty">—</li>'}</ul>
@@ -1158,11 +1197,15 @@
           <p class="empty">В срезе нет церквей и обрядов при храме.</p></div>`;
       }
       const rows = temples
-        .map(
-          (t) =>
-            `<li><a href="${templeHref(t)}">${escapeHtml(t.name)}</a>
-            <span class="muted">${t.riteCount} обрядов</span></li>`
-        )
+        .map((t) => {
+          const av =
+            window.BookMedia && window.BookMedia.listAvatar
+              ? window.BookMedia.listAvatar("church", t, t.name)
+              : "";
+          return `<li class="list-row">${av}
+            <span class="list-row__body"><a href="${templeHref(t)}">${escapeHtml(t.name)}</a>
+            <span class="muted">${t.riteCount} обрядов</span></span></li>`;
+        })
         .join("");
       return `<div class="panel"><h2>Церкви</h2>
         <p class="muted">${escapeHtml(mapNote)}</p>
@@ -1177,6 +1220,8 @@
     formatDate,
     formatEventType,
     formatEventLabel,
+    familyTitle,
+    familyLink,
     getParents,
     getChildren,
     getSpouses,

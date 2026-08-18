@@ -3,6 +3,8 @@
   const R_SETTLE = [8, 11, 14, 18];
   const R_REGION = [6, 8, 11, 14];
   const CORE_DEG = 6;
+  const PLATE = { west: 28, east: 56, south: 50, north: 62, W: 1120, H: 630 };
+  const PLATE_REL = "media/map/map-backdrop-eu-ru-19c.svg";
 
   function escapeHtml(s) {
     return String(s || "")
@@ -72,27 +74,40 @@
     return { x: n.x - field, y: n.y - field, w: field * 2, h: field * 2 };
   }
 
+  function lonLatToXY(lon, lat) {
+    const x = ((lon - PLATE.west) / (PLATE.east - PLATE.west)) * PLATE.W;
+    const y = ((PLATE.north - lat) / (PLATE.north - PLATE.south)) * PLATE.H;
+    return { x: x, y: y };
+  }
+
+  function plateHref() {
+    const map = global.BOOK_MAP_SRC;
+    if (map && map[PLATE_REL]) return map[PLATE_REL];
+    return PLATE_REL;
+  }
+
+  function plateHtml() {
+    const href = plateHref();
+    return (
+      '<g class="map-viz-plate" pointer-events="none">' +
+      '<image href="' +
+      escapeHtml(href) +
+      '" xlink:href="' +
+      escapeHtml(href) +
+      '" x="0" y="0" width="' +
+      PLATE.W +
+      '" height="' +
+      PLATE.H +
+      '" preserveAspectRatio="none"></image></g>'
+    );
+  }
+
   function projectPins(pins) {
-    if (!pins.length) return { nodes: [], box: { x: 0, y: 0, w: 400, h: 280 } };
-    let minLon = Infinity;
-    let maxLon = -Infinity;
-    let minLat = Infinity;
-    let maxLat = -Infinity;
-    pins.forEach(function (p) {
-      minLon = Math.min(minLon, p.lon);
-      maxLon = Math.max(maxLon, p.lon);
-      minLat = Math.min(minLat, p.lat);
-      maxLat = Math.max(maxLat, p.lat);
-    });
-    const spanLon = Math.max(0.8, maxLon - minLon);
-    const spanLat = Math.max(0.5, maxLat - minLat);
-    const pad = 70;
-    const W = 920;
-    const H = 520;
+    const plateBox = { x: 0, y: 0, w: PLATE.W, h: PLATE.H };
+    if (!pins.length) return { nodes: [], box: plateBox };
     const nodes = pins.map(function (p) {
-      const x = pad + ((p.lon - minLon) / spanLon) * (W - pad * 2);
-      const y = pad + ((maxLat - p.lat) / spanLat) * (H - pad * 2);
-      return { pin: p, x: x, y: y, r: radiusOf(p) };
+      const xy = lonLatToXY(p.lon, p.lat);
+      return { pin: p, x: xy.x, y: xy.y, r: radiusOf(p) };
     });
     return { nodes: nodes, box: boxOfNodes(nodes) };
   }
@@ -355,9 +370,10 @@
       })
       .join("");
     return (
-      '<svg class="map-viz-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Схема расселения">' +
+      '<svg class="map-viz-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Схема расселения">' +
       '<rect class="map-viz-ground" x="-2000" y="-2000" width="6000" height="6000"></rect>' +
       '<g class="map-viz-world">' +
+      plateHtml() +
       '<g class="map-arcs"' +
       (showArcs ? "" : ' style="display:none"') +
       ">" +

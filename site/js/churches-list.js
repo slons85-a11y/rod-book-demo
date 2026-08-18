@@ -76,6 +76,7 @@
         date: ev.date || "",
         place: ev.place || "",
         personId: pid,
+        familyId: ev.family_id || null,
       });
     }
     eventsArray(core).forEach(function (ev) {
@@ -135,21 +136,21 @@
       }
       temple.rites.push({
         eventId: ev.eventId,
+        id: ev.eventId || "",
         type: ev.type,
         date: ev.date,
+        place: ev.place || "",
         personId: ev.personId,
+        familyId: ev.familyId || null,
       });
     });
 
     const temples = Object.keys(byKey)
       .map(function (k) {
         const t = byKey[k];
-        t.rites.sort(function (a, b) {
-          if (!a.date && !b.date) return 0;
-          if (!a.date) return 1;
-          if (!b.date) return -1;
-          return String(a.date).localeCompare(String(b.date));
-        });
+        if (global.BookTimeline && typeof global.BookTimeline.sortEvents === "function") {
+          t.rites = global.BookTimeline.sortEvents(t.rites, "asc");
+        }
         t.riteCount = t.rites.length;
         return t;
       })

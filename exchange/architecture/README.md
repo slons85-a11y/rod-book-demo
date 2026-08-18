@@ -7,9 +7,16 @@
 
 | Файл | Статус |
 |------|--------|
-| `20260817-timeline-flow-design.md` | **brief** сорт старые/новые + поток ленты по годам — ждёт developer |
-| `20260817-map-readability-design.md` | **brief** читаемость `#/map` (R1–R6) — ждёт developer, **раньше** дуг |
-| `20260817-map-arcs-design.md` | **brief** дуги родился→умер (G9), тумблер default off — **после** читаемости |
+| `20260818-event-list-chrono-design.md` | **brief** хронология списков событий — ждёт developer |
+| `20260818-map-backdrop-design.md` | brief вклейка подложки — файл в `art/map/`, ждёт developer |
+| `20260818-nav-sidebar-design.md` | brief меню слева sticky — **код сдан**, qa |
+| `20260818-home-cover-design.md` | brief главная-обложка — **код сдан**, qa |
+| `20260818-list-avatars-design.md` | brief круги в списках — **код сдан**, qa |
+| `20260817-family-title-design.md` | brief имя семьи — **код сдан**, qa |
+| `20260817-card-photo-slots-design.md` | brief слоты на карточках — **код сдан**, qa; списки → list-avatars |
+| `20260817-timeline-flow-design.md` | brief сорт + поток ленты — **код сдан**, qa |
+| `20260817-map-readability-design.md` | brief читаемость `#/map` — **код сдан**, qa |
+| `20260817-map-arcs-design.md` | brief дуги G9 — **код сдан**, qa |
 | `20260817-timeline-types-multiselect-design.md` | **brief** порядок core + мультивыбор ленты |
 | `20260817-editorial-person-design.md` | brief био на `#/person` — **код сдан**, qa |
 | `20260816-map-ui-design.md` | brief клик=выбор, сердцевина+чипы |

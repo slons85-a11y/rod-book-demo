@@ -12,7 +12,8 @@
 | `records` | да | `20260816-records-design.md` | inbox | developer после map |
 | `churches` | да | `20260816-churches-design.md` | inbox low | developer после records |
 | `paths` | да | **нет** | stub | ТЗ `tree-viz` + `blocks` |
-| `media` | да (уже в starter) | **нет** | stub | ТЗ `blocks` (в CORE нет фото) |
+| `media` | да (уже в starter) | галерея **нет**; слоты на карточках — `20260817-card-photo-slots-design.md` | stub `#/media` | ТЗ `blocks` на архив; слоты — отдельный developer |
+
 | `editorial_*` | да | не экран nav | — | не этот backlog |
 | источники/дела | **нет id** | — | — | вопрос catalog, не путать с `records` |
 

@@ -1,5 +1,5 @@
 (function () {
-  const { escapeHtml, personLink, formatDate, formatEventType, displayName } = window.BookBlockUtils;
+  const { escapeHtml, personLink, formatDate, formatEventType, displayName, familyLink } = window.BookBlockUtils;
 
   function enabledIds(order) {
     return new Set((order.blocks || []).map((b) => b.id));
@@ -52,28 +52,137 @@
       .join("");
   }
 
+  function eventYearSpan(core) {
+    const yearOf = window.BookStats && window.BookStats.yearOf;
+    if (!yearOf) return "";
+    const raw = core && core.events;
+    const events = Array.isArray(raw) ? raw : Object.keys(raw || {}).map((k) => raw[k]);
+    let min = null;
+    let max = null;
+    events.forEach((e) => {
+      const n = Number(yearOf(e && e.date));
+      if (!n) return;
+      if (min == null || n < min) min = n;
+      if (max == null || n > max) max = n;
+    });
+    if (min == null) return "";
+    return min === max ? String(min) : min + "–" + max;
+  }
+
+  function clipText(s, n) {
+    const t = String(s || "").trim();
+    if (t.length <= n) return t;
+    const cut = t.slice(0, n);
+    const sp = cut.lastIndexOf(" ");
+    return (sp > n * 0.6 ? cut.slice(0, sp) : cut).trim() + "…";
+  }
+
+  function homePassport(core, order, root) {
+    const m = core.meta || {};
+    const pills = [];
+    if (m.person_count != null) pills.push(m.person_count + " персон");
+    if (m.family_count != null) pills.push(m.family_count + " семей");
+    if (m.event_count != null) pills.push(m.event_count + " событий");
+    if (m.place_count != null) pills.push(m.place_count + " мест");
+    if (root) pills.push("Корень: " + displayName(root, core));
+    const years = eventYearSpan(core);
+    if (years) pills.push("Годы: " + years);
+    if (has(order, "stats") && window.BookStats && typeof window.BookStats.compute === "function") {
+      const snap = window.BookStats.compute(core, {
+        rootId: order.root_person_id || (core.meta && core.meta.root_person_id),
+        order: order,
+      });
+      const top = snap && snap.surnames && snap.surnames.items && snap.surnames.items[0];
+      if (top && top.label) pills.push("Чаще всех: " + top.label);
+    }
+    if (!pills.length) return "";
+    return `<div class="home-passport">${pills.map((t) => `<span class="pill">${escapeHtml(t)}</span>`).join("")}</div>`;
+  }
+
+  function homeTeasers(core, order, root) {
+    const bits = [];
+    if (has(order, "records") && window.BookRecords && typeof window.BookRecords.compute === "function") {
+      const snap = window.BookRecords.compute(core);
+      const row = snap && snap.longest_life && snap.longest_life[0];
+      if (row) {
+        const p = core.people && core.people[row.personId];
+        const name = (p && displayName(p, core)) || row.name || "";
+        bits.push(
+          `<p class="home-tease__line">${escapeHtml(name)}, ${row.age} лет
+            <a href="#/records">Рекорды →</a></p>`
+        );
+      }
+    }
+    if (has(order, "editorial_person")) {
+      let who = root && root.editorial && Array.isArray(root.editorial.paragraphs) && root.editorial.paragraphs[0] ? root : null;
+      if (!who) {
+        const people = Object.values(core.people || {});
+        who = people.find((p) => p && p.editorial && p.editorial.paragraphs && p.editorial.paragraphs[0]) || null;
+      }
+      const para = who && who.editorial && who.editorial.paragraphs && who.editorial.paragraphs[0];
+      if (para) {
+        bits.push(
+          `<p class="home-tease__line">${escapeHtml(clipText(para, 280))}
+            <a href="#/person/${encodeURIComponent(who.id)}">Читать</a></p>`
+        );
+      }
+    }
+    if (!bits.length) return "";
+    return `<div class="home-tease">${bits.join("")}</div>`;
+  }
+
+  function homeEntries(core, order, root) {
+    const hasTree = has(order, "tree");
+    const hasMap = has(order, "map");
+    const items = [];
+    function push(id, href, title, hint) {
+      if (!has(order, id) || items.length >= 4) return;
+      items.push({ href: href, title: title, hint: hint || "" });
+    }
+    if (!hasTree && !hasMap) {
+      push("people_index", "#/people", "Люди", core.meta.person_count != null ? core.meta.person_count + " персон" : "");
+      push("search", "#/search", "Поиск", "");
+    } else {
+      push("people_index", "#/people", "Люди", core.meta.person_count != null ? core.meta.person_count + " персон" : "");
+      push("tree", "#/tree", "Древо", root ? "от " + displayName(root, core) : "");
+      push("timeline", "#/timeline", "Лента", core.meta.event_count != null ? core.meta.event_count + " событий" : "");
+      if (hasMap) {
+        push("map", "#/map", "Карта", core.meta.place_count != null ? core.meta.place_count + " мест" : "");
+      } else {
+        push("places", "#/places", "Места", core.meta.place_count != null ? core.meta.place_count + " мест" : "");
+      }
+    }
+    if (!items.length) return "";
+    const cards = items
+      .map(
+        (it) =>
+          `<a class="home-entry" href="${it.href}"><span class="home-entry__title">${escapeHtml(it.title)}</span>${
+            it.hint ? `<span class="home-entry__hint">${escapeHtml(it.hint)}</span>` : ""
+          }</a>`
+      )
+      .join("");
+    return `<nav class="home-entries">${cards}</nav>`;
+  }
+
   function renderHome(core, order) {
     const root = core.people[order.root_person_id || core.meta.root_person_id];
+    const plate = window.BookMedia ? window.BookMedia.cardPhoto("place", {}, "") : "";
     return `
-      <section class="hero">
-        <h1>${escapeHtml(core.meta.title || "Книга рода")}</h1>
-        <p>Офлайн-книга рода: люди, семьи, древо, места и события — открывается без интернета.</p>
-        <div class="meta-row">
-          <span class="pill">${core.meta.person_count} персон</span>
-          <span class="pill">${core.meta.family_count} семей</span>
-          <span class="pill">${core.meta.event_count} событий</span>
-          ${root ? `<span class="pill">Корень: ${escapeHtml(displayName(root, core))}</span>` : ""}
+      <section class="home">
+        <div class="home-cover">
+          <div class="home-cover__main">
+            <h1 class="home-cover__title">${escapeHtml(core.meta.title || "Книга рода")}</h1>
+            ${homePassport(core, order, root)}
+            <div class="home-copy">
+              <p>Это готовый экземпляр для родственников: открывается без программы и без интернета.</p>
+              <p>Правки — в настольной родословной; сайт собирают заново из нового файла.</p>
+              <p>Не обязательно ждать конца всего поиска — достаточно спелой ветки.</p>
+            </div>
+          </div>
+          <div class="home-cover__plate">${plate}</div>
         </div>
-        <p style="margin-top:1.25rem">
-          <a href="#/people">К списку людей →</a>
-          ${has(order, "tree") ? ` · <a href="#/tree">Древо</a>` : ""}
-          ${has(order, "timeline") ? ` · <a href="#/timeline">Лента</a>` : ""}
-          ${has(order, "events") ? ` · <a href="#/events">События</a>` : ""}
-          ${has(order, "places") ? ` · <a href="#/places">Места</a>` : ""}
-          ${has(order, "map") ? ` · <a href="#/map">Карта</a>` : ""}
-          ${has(order, "records") ? ` · <a href="#/records">Рекорды</a>` : ""}
-          ${has(order, "churches") ? ` · <a href="#/churches">Церкви</a>` : ""}
-        </p>
+        ${homeTeasers(core, order, root)}
+        ${homeEntries(core, order, root)}
       </section>`;
   }
 
@@ -105,12 +214,18 @@
         </div>
         <ul class="list">
           ${people
-            .map(
-              (p) => `<li>
-              <span>${personLink(p)}</span>
-              <span class="muted">${escapeHtml(formatDate(p.birth_date) || "—")} · ${escapeHtml(p.birth_place || "")}</span>
-            </li>`
-            )
+            .map((p) => {
+              const av =
+                window.BookMedia && window.BookMedia.listAvatar
+                  ? window.BookMedia.listAvatar("person", p, displayName(p, core))
+                  : "";
+              return `<li class="list-row">${av}
+              <span class="list-row__body">
+                <span>${personLink(p)}</span>
+                <span class="muted">${escapeHtml(formatDate(p.birth_date) || "—")} · ${escapeHtml(p.birth_place || "")}</span>
+              </span>
+            </li>`;
+            })
             .join("")}
         </ul>
       </div>`;
@@ -136,21 +251,53 @@
   function renderPerson(core, order, id) {
     const p = core.people[id];
     if (!p) return `<div class="panel"><h2>Персона</h2><p class="empty">Не найдена.</p></div>`;
-    const events = (p.events || [])
-      .map(
-        (e) =>
-          `<li><strong>${escapeHtml(formatEventType(e.type))}</strong> ${escapeHtml(formatDate(e.date))}
-          <span class="muted">${escapeHtml(e.place || e.value || "")}</span></li>`
-      )
+    const eventRows = [];
+    const seenEv = {};
+    function pushEvent(e, familyId) {
+      if (!e) return;
+      const key = String(e.type || "") + "|" + String(e.date || "") + "|" + String(e.place || "") + "|" + String(familyId || "");
+      if (seenEv[key]) return;
+      seenEv[key] = true;
+      eventRows.push({ e: e, familyId: familyId || null });
+    }
+    (p.events || []).forEach((e) => pushEvent(e, null));
+    (p.fams || []).forEach((fid) => {
+      const fam = core.families && core.families[fid];
+      (fam && fam.events ? fam.events : []).forEach((e) => pushEvent(e, fid));
+    });
+    const sortedRows =
+      window.BookTimeline && typeof window.BookTimeline.sortEvents === "function"
+        ? window.BookTimeline.sortEvents(
+            eventRows.map((row) => ({
+              date: row.e.date,
+              type: row.e.type,
+              place: row.e.place,
+              id: row.e.id,
+              e: row.e,
+              familyId: row.familyId,
+            })),
+            "asc"
+          )
+        : eventRows;
+    const events = sortedRows
+      .map((row) => {
+        const e = row.e || row;
+        const who = row.familyId ? familyLink(core, row.familyId) : "";
+        return `<li><strong>${escapeHtml(formatEventType(e.type))}</strong>${who ? " · " + who : ""} ${escapeHtml(formatDate(e.date))}
+          <span class="muted">${escapeHtml(e.place || e.value || "")}</span></li>`;
+      })
       .join("");
-    const fams = (p.fams || [])
-      .map((fid) => `<li><a href="#/family/${fid}">Семья ${escapeHtml(fid)}</a></li>`)
-      .join("");
+    const fams = (p.fams || []).map((fid) => `<li>${familyLink(core, fid)}</li>`).join("");
     return `
       <div class="panel">
-        <h2>${escapeHtml(displayName(p, core))}</h2>
-        <p class="muted">${escapeHtml(p.sex)} · ${escapeHtml(formatDate(p.birth_date) || "?")} — ${escapeHtml(formatDate(p.death_date))}</p>
-        <p>${escapeHtml(p.birth_place || "")}</p>
+        <div class="card-head card-head--person">
+          ${window.BookMedia ? window.BookMedia.cardPhoto("person", p, displayName(p, core)) : ""}
+          <div class="card-head__text">
+            <h2>${escapeHtml(displayName(p, core))}</h2>
+            <p class="muted">${escapeHtml(p.sex)} · ${escapeHtml(formatDate(p.birth_date) || "?")} — ${escapeHtml(formatDate(p.death_date))}</p>
+            <p>${escapeHtml(p.birth_place || "")}</p>
+          </div>
+        </div>
         ${renderPersonBio(p, order)}
         <p><a href="#/tree/${p.id}">Открыть древо от этой персоны</a></p>
         <h3>События</h3>

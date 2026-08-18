@@ -11,9 +11,10 @@ alwaysApply: true
 - Открытые задачи = файлы в `inbox/` вне `done/`. Выполненное переносить в `inbox/done/`.
 - Не ломай контракты в `exchange/contracts/` и каталог блоков без решения в `exchange/decisions.md`.
 - Новый UI-блок без записи в `catalog/blocks.json` запрещён; цену не выдумывай — только `catalog`.
-- Делегируй: architect / developer / design / port / catalog / gedcom / engine / blocks / tree-viz / map / stats / community-research / polish / qa.
+- Делегируй: architect / developer / design / art / port / catalog / gedcom / engine / blocks / tree-viz / map / stats / community-research / polish / qa.
 - Мелкие замечания UI **прототипа** → `polish` → `developer`.
 - Витрина тем для заказчика → `design` (`design-catalog/` только; **не** `site/`).
+- Картинки книги (заглушки аватаров, иллюстрации мест/храмов, обложки) → `art` (`art/`, копии в `fixtures/…/media/`). В `site/media/` — только через `developer`. Не просить polish/developer «нарисовать PNG скриптом».
 - «Хочу такой же блок у себя в другом проекте» → `port` (`portability/`, не inbox-пайплайн).
 - Графика древа (исследование) → `tree-viz`; карта/схема расселения → `map`; статистика рода → `stats`.
 - Выбор дизайна клиента (`selections/*.selection.json`) → в ТЗ → при кастомной сборке `architect` → `developer`.

@@ -84,6 +84,8 @@ Brief: `exchange/architecture/20260816-stats-design.md`.
 
 **2026-08-17:** читаемость схемы (подписи, «Родные края» / «Все места», список якорей, камера за выбором) — `exchange/architecture/20260817-map-readability-design.md`. Дуги родился→умер (G9), тумблер default off, очередь **после** читаемости — `exchange/architecture/20260817-map-arcs-design.md`.
 
+**2026-08-18:** подложка — локальный SVG/PNG на георамке 28°E–56°E / 50°N–62°N, та же проекция что пины; pan-zoom вместе. **Не** живые тайлы. Brief: `exchange/architecture/20260818-map-backdrop-design.md`. Код — когда файл в `art/map/`.
+
 Brief: `exchange/architecture/20260816-map-design.md`. Should G9 (дуги) и G11 (фильтр веса) отложены; G10 (панель якоря) — в спринте.
 
 ## 2026-08-16 — Охват ленты = прямая линия, не только предки
@@ -101,6 +103,8 @@ Brief: `exchange/architecture/20260816-map-design.md`. Should G9 (дуги) и G
 **Уточнение 2026-08-17:** один `<select>` типа заменён мультивыбором (ИЛИ) и фиксированным порядком core. Brief: `exchange/architecture/20260817-timeline-types-multiselect-design.md`. Охват без изменений. Исходный brief охвата: `exchange/architecture/20260816-timeline-filters-design.md`.
 
 **Уточнение 2026-08-17 (поток):** сортировка `#/timeline` и `#/events` по разобранной GEDCOM-дате, не `localeCompare` строки; умолчание старые→новые; без даты всегда в хвосте. Лента — вехи-годы и вертикальная ось, полная дата только на карточке события. Brief: `exchange/architecture/20260817-timeline-flow-design.md`.
+
+**Уточнение 2026-08-18:** тот же `sortEvents` на списках `#/person`, `#/place/:id`, `#/churches/:id` (смешанные личные+брак; refs места; обряды). Select направления туда не копировать. Brief: `exchange/architecture/20260818-event-list-chrono-design.md`.
 
 ## 2026-08-16 — Records: только позитивные именованные экстремумы
 
@@ -121,7 +125,7 @@ Brief: `exchange/architecture/20260816-records-design.md`. Очередь develo
 - На `#/map` храм не отдельный пин (правило gazetteer).
 - Не дубль `#/places` и не архивные дела.
 
-Brief: `exchange/architecture/20260816-churches-design.md`. `paths` и `media` без ТЗ не проектируем.
+Brief: `exchange/architecture/20260816-churches-design.md`. Галерея `#/media` без ТЗ не проектируем. **Слоты фото на карточках** (заглушки, не архив) — `exchange/architecture/20260817-card-photo-slots-design.md`.
 
 ## 2026-08-16 — Узкий экран: fitView и сжимаемые контролы
 
@@ -149,6 +153,39 @@ Brief: `exchange/architecture/20260816-mobile-layout-design.md`.
 - Нет текста — секции на карточке нет. Длинные — «Читать далее». Нет редактора в браузере.
 
 Brief: `exchange/architecture/20260817-editorial-person-design.md`.
+
+## 2026-08-17 — Агент `art`
+
+Картинки книги (заглушки слотов, иллюстрации, обложки) — роль **`art`**: зона `art/`, rule `.cursor/rules/art.mdc`. Не путать с `design` (chooser тем). Геометрические PNG из stdlib-скрипта не канон; канон — книжная иллюстрация. В `site/media/` копирует только `developer`. Community-фото запрещены.
+
+## 2026-08-17 — Имя семьи из супругов, не F-номер
+
+Видимый UI не показывает xref `F23`. Hash `#/family/F23` остаётся. Заголовок **считается** из супругов (`familyTitle`), не пишется в CORE.
+
+Одна фамилия-корень → «Имя Отчество и Имя Отчество Петровы». Коллизия — год брака, не номер.
+
+Brief: `exchange/architecture/20260817-family-title-design.md`.
+
+## 2026-08-18 — Главная = обложка, не пустой герой
+
+`#/` — паспорт + фронтиспис (`place.png`, не портрет) + крупные входы из ORDER. Дубль текстового nav убрать. На телефоне не повторять h1 шапки.
+
+Brief: `exchange/architecture/20260818-home-cover-design.md`.
+
+## 2026-08-18 — Круги в списках, слоты на карточках без изменений
+
+Списки людей / мест / церквей — круглая миниатюра слева. Семьи — оба супруга. Карточки `#/person` `#/place` `#/churches/:id` остаются квадрат / 4:3. Те же PNG, CSS `border-radius`.
+
+Brief: `exchange/architecture/20260818-list-avatars-design.md`.
+
+## 2026-08-18 — Меню слева, не CSS static
+
+≥720px: пункты в левой колонке, колонка `sticky`/`fixed` (не `position: static`). ≤720px: верхняя полоса с переносом, без сайдбара и без бургера. Состав nav — ORDER. Камера древа/карты от ширины **правой** колонки.
+
+Brief: `exchange/architecture/20260818-nav-sidebar-design.md`.
+
+
+
 
 
 

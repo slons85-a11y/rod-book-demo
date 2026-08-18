@@ -21,8 +21,9 @@
 | 2026-08-16 | [20260816-tz-map-ui.md](20260816-tz-map-ui.md) | ТЗ UI атласа (сдано в код: клик = выбор, чипы, легенда) |
 | 2026-08-17 | [20260817-tz-map-readability.md](20260817-tz-map-readability.md) | ТЗ читаемости: подписи, «Родные края», список, камера |
 | 2026-08-17 | [20260817-tz-map-arcs.md](20260817-tz-map-arcs.md) | ТЗ дуг G9: переезды, тумблер выкл. по умолчанию |
+| 2026-08-18 | [20260818-backdrop-illustrator-brief.md](20260818-backdrop-illustrator-brief.md) | Промпт иллюстратору: нейтральная историческая подложка (не OSM) |
 
-Handoff: `exchange/outbox/20260817-map-readability-arcs-tz.md` → architect (сначала читаемость).
+Handoff подложки: `exchange/outbox/20260818-map-backdrop-illustrator.md`.
 
 ## Границы
 

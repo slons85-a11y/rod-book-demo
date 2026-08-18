@@ -79,6 +79,9 @@
 .map-viz-ground {
   fill: #efe8d8;
 }
+.map-viz-plate {
+  pointer-events: none;
+}
 .map-pin {
   cursor: pointer;
 }
@@ -222,7 +225,9 @@
   .map-viz-chips,
   .map-viz-chips-label,
   .map-viz-hint,
-  .nav {
+  .nav,
+  .chrome,
+  .topbar {
     display: none;
   }
 }

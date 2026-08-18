@@ -10,7 +10,7 @@
 
 - [ ] `#/person`: пары событий рождение+крещение, смерть+погребение
 - [ ] `#/person`: опциональная биография, длинное — «читать дальше» — тексты: `fixtures/demo-rod/vault/`; UI → architect `exchange/inbox/20260817-architect-editorial-bios.md`
-- [ ] `#/person`: фото, если есть в сборке
+- [ ] `#/person`: фото, если есть в сборке; пока слот + рисованные заглушки. Architect: `exchange/inbox/20260817-architect-card-photos.md`. Ассеты: `fixtures/demo-rod/media/placeholders/`
 - [ ] Карточка / события: пометка «спорно / описка» если поле есть
 - [ ] Главная: тон «снимок для родственников», не редактор; повторная сборка из нового GEDCOM; не ждать конца всего поиска
 - [ ] Две аудитории: себе полный граф (не выкидывать); родственникам — прямые / мало персон с рассказом. Переключатели прямые / кровные / все → tree-viz + architect; дефолт hourglass
@@ -29,3 +29,4 @@
 
 - [x] Тексты биографий демо-рода: 50 файлов в `fixtures/demo-rod/vault/people/` (UI ещё нет)
 - [x] Каталог и раскладка событий: `fixtures/demo-rod/vault/events/` (types + 112 assignments; в GEDCOM/UI ещё нет)
+- [x] Рисованные заглушки фото: `fixtures/demo-rod/media/placeholders/`

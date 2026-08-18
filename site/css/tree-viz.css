@@ -198,6 +198,8 @@
   .tree-viz-hint,
   .tree-outline,
   .nav,
+  .chrome,
+  .topbar,
   .footer-note {
     display: none;
   }
